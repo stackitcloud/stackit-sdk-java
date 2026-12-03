@@ -1,3 +1,22 @@
+## v1.7.0
+- **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.8` to `0.2.12`
+- `v1api`:
+  - **Feature:** Add attribute `description` to model `CreateNetworkPayload`, `Network` and `PartialUpdateNetworkPayload`.
+  - **Feature:** Add attribute `createdAt` and `updatedAt` to model `CreateNicPayload`, `NIC`, `ServerNetwork`, `CreatePublicIPPayload`, `UpdatePublicIPPayload` and `PublicIp`.
+  - **Feature:** Add attribute `encrypted` to model `CreateSnapshotPayload` and `Snapshot`.
+  - **Feature:** Add attribute `vmMonitoring` to model `ServerAgent`.
+- `v2api`:
+  - **Feature:** Add attribute `createdAt` and `updatedAt` to model `CreateNicPayload`, `NIC`, `ServerNetwork`, `CreatePublicIPPayload`, `UpdatePublicIPPayload` and `PublicIp`.
+  - **Feature:** Add attribute `encrypted` to model `CreateSnapshotPayload` and `Snapshot`.
+  - **Feature:** Add new model `DestinationPrefixList`
+  - **Feature:** Add `DestinationPrefixList` as a oneOf option in `RouteDestination`
+  - **Feature:** Add attribute `vmMonitoring` to model `ServerAgent`.
+- `v2beta1api`:
+  - **Feature:** Add attribute `createdAt` and `updatedAt` to model `CreateNicPayload`, `NIC`, `ServerNetwork`, `CreatePublicIPPayload`, `UpdatePublicIPPayload` and `PublicIp`.
+  - **Feature:** Add new model `DestinationPrefixList`
+  - **Feature:** Add `DestinationPrefixList` as a oneOf option in `RouteDestination`
+  - **Feature:** Add attribute `vmMonitoring` to model `ServerAgent`.
+
 ## v1.6.0
 - `v2alpha1api`:
   - **Breaking Change:** In `DestinationCIDRv4`, `DestinationCIDRv6`, `NexthopBlackhole`, `NexthopIPv4`, `NexthopIPv6`, and `NexthopInternet`, changed `type` field from `String` to enum `TypeEnum`.
