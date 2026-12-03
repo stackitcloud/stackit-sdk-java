@@ -7,6 +7,11 @@
   - [v0.1.0](services/kms/CHANGELOG.md#v010)
     - Initial onboarding of STACKIT Java SDK for STACKIT Key Management Service (KMS)
 - `objectstorage`:
+  - [v0.6.0](services/objectstorage/CHANGELOG.md#v060)
+    - `v1api`:
+      - **Feature:** New field `TrustPolicy` in `CreateCredentialsGroupPayload` model struct
+    - `v2api`:
+      - **Feature:** New field `TrustPolicy` in `CreateCredentialsGroupPayload` model struct
   - [v0.5.0](services/objectstorage/CHANGELOG.md#v050)
     - **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.8` to `0.2.12`
     - `v1api`:
