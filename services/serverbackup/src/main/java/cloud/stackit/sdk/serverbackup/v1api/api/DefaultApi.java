@@ -1,6 +1,6 @@
 /*
  * STACKIT Server Backup Management API
- * API endpoints for Server Backup Operations on STACKIT Servers.
+ * # DEPRECATION NOTICE > **WARNING:** This API version (v1) is deprecated. Please migrate to the STACKIT Server Backup API v2.  API endpoints for Server Backup Operations on STACKIT Servers.
  *
  * The version of the OpenAPI document: 1.0
  * Contact: support@stackit.de
@@ -136,7 +136,10 @@ class DefaultApi {
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * <tr><td> 409 </td><td> Backup already running </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call createBackupCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -202,6 +205,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call createBackupValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -242,7 +246,10 @@ class DefaultApi {
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * <tr><td> 409 </td><td> Backup already running </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public BackupJob createBackup(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -271,7 +278,10 @@ class DefaultApi {
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * <tr><td> 409 </td><td> Backup already running </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<BackupJob> createBackupWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -302,7 +312,10 @@ class DefaultApi {
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * <tr><td> 409 </td><td> Backup already running </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call createBackupAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -334,7 +347,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call createBackupScheduleCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -400,6 +416,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call createBackupScheduleValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -440,7 +457,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public BackupSchedule createBackupSchedule(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -468,7 +488,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<BackupSchedule> createBackupScheduleWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -499,7 +522,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call createBackupScheduleAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -532,7 +558,10 @@ class DefaultApi {
 	 * <tr><td> 202 </td><td> Request is accepted, but processing may take some time. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | backup job not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call deleteBackupCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -606,6 +635,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call deleteBackupValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -651,7 +681,10 @@ class DefaultApi {
 	 * <tr><td> 202 </td><td> Request is accepted, but processing may take some time. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | backup job not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public void deleteBackup(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -678,7 +711,10 @@ class DefaultApi {
 	 * <tr><td> 202 </td><td> Request is accepted, but processing may take some time. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | backup job not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<Void> deleteBackupWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -708,7 +744,10 @@ class DefaultApi {
 	 * <tr><td> 202 </td><td> Request is accepted, but processing may take some time. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | backup job not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call deleteBackupAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -739,7 +778,10 @@ class DefaultApi {
 	 * <tr><td> 204 </td><td> backup schedule successfully deleted </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call deleteBackupScheduleCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -808,6 +850,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call deleteBackupScheduleValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -851,7 +894,10 @@ class DefaultApi {
 	 * <tr><td> 204 </td><td> backup schedule successfully deleted </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public void deleteBackupSchedule(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -876,7 +922,10 @@ class DefaultApi {
 	 * <tr><td> 204 </td><td> backup schedule successfully deleted </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<Void> deleteBackupScheduleWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -904,7 +953,10 @@ class DefaultApi {
 	 * <tr><td> 204 </td><td> backup schedule successfully deleted </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call deleteBackupScheduleAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -937,7 +989,10 @@ class DefaultApi {
 	 * <tr><td> 202 </td><td> Request is accepted, but processing may take some time. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | volume backup not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call deleteVolumeBackupCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1015,6 +1070,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call deleteVolumeBackupValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -1069,7 +1125,10 @@ class DefaultApi {
 	 * <tr><td> 202 </td><td> Request is accepted, but processing may take some time. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | volume backup not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public void deleteVolumeBackup(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1098,7 +1157,10 @@ class DefaultApi {
 	 * <tr><td> 202 </td><td> Request is accepted, but processing may take some time. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | volume backup not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<Void> deleteVolumeBackupWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1131,7 +1193,10 @@ class DefaultApi {
 	 * <tr><td> 202 </td><td> Request is accepted, but processing may take some time. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | volume backup not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call deleteVolumeBackupAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1355,7 +1420,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call disableServiceResourceCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1420,6 +1488,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call disableServiceResourceValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -1456,7 +1525,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public void disableServiceResource(
 			@javax.annotation.Nonnull String projectId, @javax.annotation.Nonnull String serverId)
 			throws ApiException {
@@ -1479,7 +1551,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<Void> disableServiceResourceWithHttpInfo(
 			@javax.annotation.Nonnull String projectId, @javax.annotation.Nonnull String serverId)
 			throws ApiException {
@@ -1505,7 +1580,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call disableServiceResourceAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1739,7 +1817,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call enableServiceResourceCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1805,6 +1886,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call enableServiceResourceValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -1844,7 +1926,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public void enableServiceResource(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1870,7 +1955,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<Void> enableServiceResourceWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1900,7 +1988,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call enableServiceResourceAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1931,7 +2022,10 @@ class DefaultApi {
 	 * <tr><td> 200 </td><td> backup response </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | backup job not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getBackupCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2000,6 +2094,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call getBackupValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -2044,7 +2139,10 @@ class DefaultApi {
 	 * <tr><td> 200 </td><td> backup response </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | backup job not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public Backup getBackup(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2070,7 +2168,10 @@ class DefaultApi {
 	 * <tr><td> 200 </td><td> backup response </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | backup job not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<Backup> getBackupWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2099,7 +2200,10 @@ class DefaultApi {
 	 * <tr><td> 200 </td><td> backup response </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | backup job not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getBackupAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2130,7 +2234,10 @@ class DefaultApi {
 	 * <tr><td> 200 </td><td> backup schedule response </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | backup schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getBackupScheduleCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2199,6 +2306,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call getBackupScheduleValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -2243,7 +2351,10 @@ class DefaultApi {
 	 * <tr><td> 200 </td><td> backup schedule response </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | backup schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public BackupSchedule getBackupSchedule(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2270,7 +2381,10 @@ class DefaultApi {
 	 * <tr><td> 200 </td><td> backup schedule response </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | backup schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<BackupSchedule> getBackupScheduleWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2299,7 +2413,10 @@ class DefaultApi {
 	 * <tr><td> 200 </td><td> backup schedule response </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | backup schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getBackupScheduleAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2331,7 +2448,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server, or service, Not Found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getServiceResourceCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2396,6 +2516,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call getServiceResourceValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -2433,7 +2554,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server, or service, Not Found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public GetBackupServiceResponse getServiceResource(
 			@javax.annotation.Nonnull String projectId, @javax.annotation.Nonnull String serverId)
 			throws ApiException {
@@ -2458,7 +2582,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server, or service, Not Found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<GetBackupServiceResponse> getServiceResourceWithHttpInfo(
 			@javax.annotation.Nonnull String projectId, @javax.annotation.Nonnull String serverId)
 			throws ApiException {
@@ -2484,7 +2611,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server, or service, Not Found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getServiceResourceAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2513,7 +2643,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Project Not Found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listBackupPoliciesCall(
 			@javax.annotation.Nonnull String projectId, final ApiCallback _callback)
 			throws ApiException {
@@ -2573,6 +2706,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call listBackupPoliciesValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId, final ApiCallback _callback)
@@ -2601,7 +2735,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Project Not Found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public GetBackupPoliciesResponse listBackupPolicies(@javax.annotation.Nonnull String projectId)
 			throws ApiException {
 		ApiResponse<GetBackupPoliciesResponse> localVarResp =
@@ -2624,7 +2761,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Project Not Found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<GetBackupPoliciesResponse> listBackupPoliciesWithHttpInfo(
 			@javax.annotation.Nonnull String projectId) throws ApiException {
 		okhttp3.Call localVarCall = listBackupPoliciesValidateBeforeCall(projectId, null);
@@ -2648,7 +2788,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Project Not Found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listBackupPoliciesAsync(
 			@javax.annotation.Nonnull String projectId,
 			final ApiCallback<GetBackupPoliciesResponse> _callback)
@@ -2675,7 +2818,10 @@ class DefaultApi {
 	 * <tr><td> 200 </td><td> schedule list response </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listBackupSchedulesCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2740,6 +2886,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call listBackupSchedulesValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -2776,7 +2923,10 @@ class DefaultApi {
 	 * <tr><td> 200 </td><td> schedule list response </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public GetBackupSchedulesResponse listBackupSchedules(
 			@javax.annotation.Nonnull String projectId, @javax.annotation.Nonnull String serverId)
 			throws ApiException {
@@ -2800,7 +2950,10 @@ class DefaultApi {
 	 * <tr><td> 200 </td><td> schedule list response </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<GetBackupSchedulesResponse> listBackupSchedulesWithHttpInfo(
 			@javax.annotation.Nonnull String projectId, @javax.annotation.Nonnull String serverId)
 			throws ApiException {
@@ -2826,7 +2979,10 @@ class DefaultApi {
 	 * <tr><td> 200 </td><td> schedule list response </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listBackupSchedulesAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2855,7 +3011,10 @@ class DefaultApi {
 	 * <tr><td> 200 </td><td> backup list response </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listBackupsCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2920,6 +3079,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call listBackupsValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -2956,7 +3116,10 @@ class DefaultApi {
 	 * <tr><td> 200 </td><td> backup list response </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public GetBackupsListResponse listBackups(
 			@javax.annotation.Nonnull String projectId, @javax.annotation.Nonnull String serverId)
 			throws ApiException {
@@ -2980,7 +3143,10 @@ class DefaultApi {
 	 * <tr><td> 200 </td><td> backup list response </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<GetBackupsListResponse> listBackupsWithHttpInfo(
 			@javax.annotation.Nonnull String projectId, @javax.annotation.Nonnull String serverId)
 			throws ApiException {
@@ -3005,7 +3171,10 @@ class DefaultApi {
 	 * <tr><td> 200 </td><td> backup list response </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listBackupsAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -3037,7 +3206,10 @@ class DefaultApi {
 	 * <tr><td> 404 </td><td> Server | backup not found </td><td>  -  </td></tr>
 	 * <tr><td> 409 </td><td> Restore already running </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call restoreBackupCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -3107,6 +3279,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call restoreBackupValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -3154,7 +3327,10 @@ class DefaultApi {
 	 * <tr><td> 404 </td><td> Server | backup not found </td><td>  -  </td></tr>
 	 * <tr><td> 409 </td><td> Restore already running </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public void restoreBackup(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -3183,7 +3359,10 @@ class DefaultApi {
 	 * <tr><td> 404 </td><td> Server | backup not found </td><td>  -  </td></tr>
 	 * <tr><td> 409 </td><td> Restore already running </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<Void> restoreBackupWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -3216,7 +3395,10 @@ class DefaultApi {
 	 * <tr><td> 404 </td><td> Server | backup not found </td><td>  -  </td></tr>
 	 * <tr><td> 409 </td><td> Restore already running </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call restoreBackupAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -3251,7 +3433,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | backup not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call restoreVolumeBackupCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -3325,6 +3510,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call restoreVolumeBackupValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -3385,7 +3571,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | backup not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public void restoreVolumeBackup(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -3416,7 +3605,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | backup not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<Void> restoreVolumeBackupWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -3455,7 +3647,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | backup not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call restoreVolumeBackupAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -3495,7 +3690,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call updateBackupScheduleCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -3565,6 +3763,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call updateBackupScheduleValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -3613,7 +3812,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public BackupSchedule updateBackupSchedule(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -3644,7 +3846,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<BackupSchedule> updateBackupScheduleWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -3677,7 +3882,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call updateBackupScheduleAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
