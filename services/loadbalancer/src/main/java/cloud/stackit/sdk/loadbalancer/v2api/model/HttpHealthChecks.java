@@ -15,6 +15,7 @@ package cloud.stackit.sdk.loadbalancer.v2api.model;
 import cloud.stackit.sdk.loadbalancer.v2api.JSON;
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
+import com.google.gson.JsonNull;
 import com.google.gson.JsonObject;
 import com.google.gson.TypeAdapter;
 import com.google.gson.TypeAdapterFactory;
@@ -32,8 +33,13 @@ import java.util.Map;
 import java.util.Objects;
 
 /** Options for the HTTP health checking. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.19.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
 public class HttpHealthChecks {
+	public static final String SERIALIZED_NAME_DISABLE_CONNECTION_REUSE = "disableConnectionReuse";
+
+	@SerializedName(SERIALIZED_NAME_DISABLE_CONNECTION_REUSE)
+	@javax.annotation.Nullable private Boolean disableConnectionReuse;
+
 	public static final String SERIALIZED_NAME_OK_STATUSES = "okStatuses";
 
 	@SerializedName(SERIALIZED_NAME_OK_STATUSES)
@@ -50,6 +56,27 @@ public class HttpHealthChecks {
 	@javax.annotation.Nullable private TlsConfig tls;
 
 	public HttpHealthChecks() {}
+
+	public HttpHealthChecks disableConnectionReuse(
+			@javax.annotation.Nullable Boolean disableConnectionReuse) {
+		this.disableConnectionReuse = disableConnectionReuse;
+		return this;
+	}
+
+	/**
+	 * If true, each HTTP health check probe opens a new TCP connection instead of reusing an
+	 * existing one. Defaults to false (connections are reused across consecutive probes).
+	 *
+	 * @return disableConnectionReuse
+	 */
+	@javax.annotation.Nullable public Boolean getDisableConnectionReuse() {
+		return disableConnectionReuse;
+	}
+
+	public void setDisableConnectionReuse(
+			@javax.annotation.Nullable Boolean disableConnectionReuse) {
+		this.disableConnectionReuse = disableConnectionReuse;
+	}
 
 	public HttpHealthChecks okStatuses(@javax.annotation.Nullable List<String> okStatuses) {
 		this.okStatuses = okStatuses;
@@ -166,7 +193,8 @@ public class HttpHealthChecks {
 			return false;
 		}
 		HttpHealthChecks httpHealthChecks = (HttpHealthChecks) o;
-		return Objects.equals(this.okStatuses, httpHealthChecks.okStatuses)
+		return Objects.equals(this.disableConnectionReuse, httpHealthChecks.disableConnectionReuse)
+				&& Objects.equals(this.okStatuses, httpHealthChecks.okStatuses)
 				&& Objects.equals(this.path, httpHealthChecks.path)
 				&& Objects.equals(this.tls, httpHealthChecks.tls)
 				&& Objects.equals(this.additionalProperties, httpHealthChecks.additionalProperties);
@@ -174,13 +202,16 @@ public class HttpHealthChecks {
 
 	@Override
 	public int hashCode() {
-		return Objects.hash(okStatuses, path, tls, additionalProperties);
+		return Objects.hash(disableConnectionReuse, okStatuses, path, tls, additionalProperties);
 	}
 
 	@Override
 	public String toString() {
 		StringBuilder sb = new StringBuilder();
 		sb.append("class HttpHealthChecks {\n");
+		sb.append("    disableConnectionReuse: ")
+				.append(toIndentedString(disableConnectionReuse))
+				.append("\n");
 		sb.append("    okStatuses: ").append(toIndentedString(okStatuses)).append("\n");
 		sb.append("    path: ").append(toIndentedString(path)).append("\n");
 		sb.append("    tls: ").append(toIndentedString(tls)).append("\n");
@@ -196,10 +227,7 @@ public class HttpHealthChecks {
 	 * line).
 	 */
 	private String toIndentedString(Object o) {
-		if (o == null) {
-			return "null";
-		}
-		return o.toString().replace("\n", "\n    ");
+		return o == null ? "null" : o.toString().replace("\n", "\n    ");
 	}
 
 	public static HashSet<String> openapiFields;
@@ -207,7 +235,9 @@ public class HttpHealthChecks {
 
 	static {
 		// a set of all properties/fields (JSON key names)
-		openapiFields = new HashSet<String>(Arrays.asList("okStatuses", "path", "tls"));
+		openapiFields =
+				new HashSet<String>(
+						Arrays.asList("disableConnectionReuse", "okStatuses", "path", "tls"));
 
 		// a set of required properties/fields (JSON key names)
 		openapiRequiredFields = new HashSet<String>(0);
@@ -288,7 +318,9 @@ public class HttpHealthChecks {
 												entry.getKey(), (Character) entry.getValue());
 									else {
 										JsonElement jsonElement = gson.toJsonTree(entry.getValue());
-										if (jsonElement.isJsonArray()) {
+										if (jsonElement.isJsonNull()) {
+											obj.add(entry.getKey(), JsonNull.INSTANCE);
+										} else if (jsonElement.isJsonArray()) {
 											obj.add(entry.getKey(), jsonElement.getAsJsonArray());
 										} else {
 											obj.add(entry.getKey(), jsonElement.getAsJsonObject());
