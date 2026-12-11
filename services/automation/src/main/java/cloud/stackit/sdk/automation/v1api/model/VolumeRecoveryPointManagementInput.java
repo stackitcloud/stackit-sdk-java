@@ -50,6 +50,11 @@ public class VolumeRecoveryPointManagementInput {
 	@SerializedName(SERIALIZED_NAME_RECOVERY_POINT_LABELS)
 	@javax.annotation.Nullable private Map<String, String> recoveryPointLabels = new HashMap<>();
 
+	public static final String SERIALIZED_NAME_RECOVERY_POINT_NAME = "recoveryPointName";
+
+	@SerializedName(SERIALIZED_NAME_RECOVERY_POINT_NAME)
+	@javax.annotation.Nullable private String recoveryPointName;
+
 	public static final String SERIALIZED_NAME_SNAPSHOT_RETENTION_POLICY =
 			"snapshotRetentionPolicy";
 
@@ -129,6 +134,25 @@ public class VolumeRecoveryPointManagementInput {
 	public void setRecoveryPointLabels(
 			@javax.annotation.Nullable Map<String, String> recoveryPointLabels) {
 		this.recoveryPointLabels = recoveryPointLabels;
+	}
+
+	public VolumeRecoveryPointManagementInput recoveryPointName(
+			@javax.annotation.Nullable String recoveryPointName) {
+		this.recoveryPointName = recoveryPointName;
+		return this;
+	}
+
+	/**
+	 * Get recoveryPointName
+	 *
+	 * @return recoveryPointName
+	 */
+	@javax.annotation.Nullable public String getRecoveryPointName() {
+		return recoveryPointName;
+	}
+
+	public void setRecoveryPointName(@javax.annotation.Nullable String recoveryPointName) {
+		this.recoveryPointName = recoveryPointName;
 	}
 
 	public VolumeRecoveryPointManagementInput snapshotRetentionPolicy(
@@ -233,6 +257,9 @@ public class VolumeRecoveryPointManagementInput {
 						this.recoveryPointLabels,
 						volumeRecoveryPointManagementInput.recoveryPointLabels)
 				&& Objects.equals(
+						this.recoveryPointName,
+						volumeRecoveryPointManagementInput.recoveryPointName)
+				&& Objects.equals(
 						this.snapshotRetentionPolicy,
 						volumeRecoveryPointManagementInput.snapshotRetentionPolicy)
 				&& Objects.equals(
@@ -249,6 +276,7 @@ public class VolumeRecoveryPointManagementInput {
 				inheritVolumeLabels,
 				kind,
 				recoveryPointLabels,
+				recoveryPointName,
 				snapshotRetentionPolicy,
 				volumeLabelSelector,
 				additionalProperties);
@@ -264,6 +292,9 @@ public class VolumeRecoveryPointManagementInput {
 		sb.append("    kind: ").append(toIndentedString(kind)).append("\n");
 		sb.append("    recoveryPointLabels: ")
 				.append(toIndentedString(recoveryPointLabels))
+				.append("\n");
+		sb.append("    recoveryPointName: ")
+				.append(toIndentedString(recoveryPointName))
 				.append("\n");
 		sb.append("    snapshotRetentionPolicy: ")
 				.append(toIndentedString(snapshotRetentionPolicy))
@@ -297,6 +328,7 @@ public class VolumeRecoveryPointManagementInput {
 								"inheritVolumeLabels",
 								"kind",
 								"recoveryPointLabels",
+								"recoveryPointName",
 								"snapshotRetentionPolicy",
 								"volumeLabelSelector"));
 
@@ -343,6 +375,15 @@ public class VolumeRecoveryPointManagementInput {
 							java.util.Locale.ROOT,
 							"Expected the field `kind` to be a primitive type in the JSON string but got `%s`",
 							jsonObj.get("kind").toString()));
+		}
+		if ((jsonObj.get("recoveryPointName") != null
+						&& !jsonObj.get("recoveryPointName").isJsonNull())
+				&& !jsonObj.get("recoveryPointName").isJsonPrimitive()) {
+			throw new IllegalArgumentException(
+					String.format(
+							java.util.Locale.ROOT,
+							"Expected the field `recoveryPointName` to be a primitive type in the JSON string but got `%s`",
+							jsonObj.get("recoveryPointName").toString()));
 		}
 		if ((jsonObj.get("volumeLabelSelector") != null
 						&& !jsonObj.get("volumeLabelSelector").isJsonNull())
