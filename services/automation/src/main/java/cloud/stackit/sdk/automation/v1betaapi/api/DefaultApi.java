@@ -1,6 +1,6 @@
 /*
  * STACKIT Automation Service API
- * API endpoints for automation management .
+ * # DEPRECATION NOTICE > **WARNING:** This API version (v1beta) is deprecated. Please migrate to the STACKIT Automation Service API v1 (GA).  API endpoints for automation management.
  *
  * The version of the OpenAPI document: 1beta.0
  * Contact: support@stackit.de
@@ -131,7 +131,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call createVolumeAutomationCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -197,6 +200,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call createVolumeAutomationValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -239,7 +243,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public VolumeAutomation createVolumeAutomation(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -270,7 +277,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<VolumeAutomation> createVolumeAutomationWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -303,7 +313,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call createVolumeAutomationAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -338,7 +351,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call createVolumeExecutionCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -407,6 +423,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call createVolumeExecutionValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -454,7 +471,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public VolumeExecutionResponse createVolumeExecution(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -484,7 +504,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<VolumeExecutionResponse> createVolumeExecutionWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -517,7 +540,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call createVolumeExecutionAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -551,7 +577,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call deleteVolumeAutomationCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -620,6 +649,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call deleteVolumeAutomationValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -666,7 +696,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public void deleteVolumeAutomation(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -694,7 +727,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<Void> deleteVolumeAutomationWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -725,7 +761,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call deleteVolumeAutomationAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -759,7 +798,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getVolumeAutomationCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -828,6 +870,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call getVolumeAutomationValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -875,7 +918,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public VolumeAutomation getVolumeAutomation(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -905,7 +951,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<VolumeAutomation> getVolumeAutomationWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -937,7 +986,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getVolumeAutomationAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -972,7 +1024,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getVolumeExecutionCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1045,6 +1100,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call getVolumeExecutionValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -1101,7 +1157,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public VolumeExecutionResponse getVolumeExecution(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1134,7 +1193,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<VolumeExecutionResponse> getVolumeExecutionWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1170,7 +1232,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getVolumeExecutionAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1206,7 +1271,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getVolumeTemplateCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1275,6 +1343,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call getVolumeTemplateValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -1322,7 +1391,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public GetVolumeTemplateResponse getVolumeTemplate(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1352,7 +1424,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<GetVolumeTemplateResponse> getVolumeTemplateWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1384,7 +1459,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getVolumeTemplateAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1422,7 +1500,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listVolumeAutomationsCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1497,6 +1578,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call listVolumeAutomationsValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -1543,7 +1625,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ListAutomationsResponse listVolumeAutomations(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1578,7 +1663,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<ListAutomationsResponse> listVolumeAutomationsWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1616,7 +1704,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listVolumeAutomationsAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1657,7 +1748,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listVolumeExecutionsCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1736,6 +1830,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call listVolumeExecutionsValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -1792,7 +1887,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ListExecutionsResponse listVolumeExecutions(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1831,7 +1929,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<ListExecutionsResponse> listVolumeExecutionsWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1872,7 +1973,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listVolumeExecutionsAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1913,7 +2017,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listVolumeTemplatesCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -1988,6 +2095,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call listVolumeTemplatesValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -2034,7 +2142,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ListTemplatesResponse listVolumeTemplates(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -2069,7 +2180,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<ListTemplatesResponse> listVolumeTemplatesWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -2106,7 +2220,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listVolumeTemplatesAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -2145,7 +2262,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call partialUpdateVolumeAutomationCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -2220,6 +2340,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call partialUpdateVolumeAutomationValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -2279,7 +2400,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public VolumeAutomation partialUpdateVolumeAutomation(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -2320,7 +2444,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<VolumeAutomation> partialUpdateVolumeAutomationWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
@@ -2364,7 +2491,10 @@ class DefaultApi {
 	 * <tr><td> 403 </td><td> Not found </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call partialUpdateVolumeAutomationAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String region,
