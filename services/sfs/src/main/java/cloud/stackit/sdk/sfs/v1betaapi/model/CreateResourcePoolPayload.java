@@ -33,7 +33,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** CreateResourcePoolPayload */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class CreateResourcePoolPayload {
 	public static final String SERIALIZED_NAME_AVAILABILITY_ZONE = "availabilityZone";
 
