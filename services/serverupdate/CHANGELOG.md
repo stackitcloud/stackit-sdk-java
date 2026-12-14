@@ -1,3 +1,7 @@
+## v0.3.0
+- `v1api`:
+  - **Deprecated:** The API version `v1api` is deprecated and will be removed in future releases. Please migrate to `v2api`.
+
 ## v0.2.2
 - **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.8` to `0.2.12`
 
