@@ -33,7 +33,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** CreateBackupPayload */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class CreateBackupPayload {
 	public static final String SERIALIZED_NAME_NAME = "name";
 
