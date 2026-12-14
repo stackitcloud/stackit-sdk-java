@@ -24,6 +24,7 @@ import cloud.stackit.sdk.objectstorage.v2api.model.CreateAccessKeyResponse;
 import cloud.stackit.sdk.objectstorage.v2api.model.CreateBucketResponse;
 import cloud.stackit.sdk.objectstorage.v2api.model.CreateCredentialsGroupPayload;
 import cloud.stackit.sdk.objectstorage.v2api.model.CreateCredentialsGroupResponse;
+import cloud.stackit.sdk.objectstorage.v2api.model.CreateTrustPolicyPayload;
 import cloud.stackit.sdk.objectstorage.v2api.model.DefaultRetentionResponse;
 import cloud.stackit.sdk.objectstorage.v2api.model.DeleteAccessKeyResponse;
 import cloud.stackit.sdk.objectstorage.v2api.model.DeleteBucketResponse;
@@ -31,11 +32,13 @@ import cloud.stackit.sdk.objectstorage.v2api.model.DeleteCredentialsGroupRespons
 import cloud.stackit.sdk.objectstorage.v2api.model.DeleteDefaultRetentionResponse;
 import cloud.stackit.sdk.objectstorage.v2api.model.GetBucketResponse;
 import cloud.stackit.sdk.objectstorage.v2api.model.GetCredentialsGroupResponse;
+import cloud.stackit.sdk.objectstorage.v2api.model.GetTrustPolicyResponse;
 import cloud.stackit.sdk.objectstorage.v2api.model.ListAccessKeysResponse;
 import cloud.stackit.sdk.objectstorage.v2api.model.ListBucketsResponse;
 import cloud.stackit.sdk.objectstorage.v2api.model.ListCredentialsGroupsResponse;
 import cloud.stackit.sdk.objectstorage.v2api.model.ProjectStatus;
 import cloud.stackit.sdk.objectstorage.v2api.model.SetDefaultRetentionPayload;
+import cloud.stackit.sdk.objectstorage.v2api.model.TrustPolicyResponse;
 import cloud.stackit.sdk.objectstorage.v2api.model.UpdateServicePayload;
 import com.google.gson.reflect.TypeToken;
 import java.io.IOException;
@@ -1013,6 +1016,247 @@ class DefaultApi {
 				createCredentialsGroupValidateBeforeCall(
 						projectId, region, createCredentialsGroupPayload, _callback);
 		Type localVarReturnType = new TypeToken<CreateCredentialsGroupResponse>() {}.getType();
+		localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+		return localVarCall;
+	}
+
+	/**
+	 * Build call for createTrustPolicy
+	 *
+	 * @param projectId STACKIT project ID (required)
+	 * @param region STACKIT Region (required)
+	 * @param groupId Id of the credentials group (required)
+	 * @param createTrustPolicyPayload (required)
+	 * @param _callback Callback for upload/download progress
+	 * @return Call to execute
+	 * @throws ApiException If fail to serialize the request body object
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 201 </td><td> Successful Response </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> Forbidden </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> Not Found </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> Conflict </td><td>  -  </td></tr>
+	 * <tr><td> 422 </td><td> Unprocessable Content </td><td>  -  </td></tr>
+	 * <tr><td> 429 </td><td> Too Many Requests </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public okhttp3.Call createTrustPolicyCall(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId,
+			@javax.annotation.Nonnull CreateTrustPolicyPayload createTrustPolicyPayload,
+			final ApiCallback _callback)
+			throws ApiException {
+		String basePath = null;
+		// Operation Servers
+		String[] localBasePaths = new String[] {};
+
+		// Determine Base Path to Use
+		if (localCustomBaseUrl != null) {
+			basePath = localCustomBaseUrl;
+		} else if (localBasePaths.length > 0) {
+			basePath = localBasePaths[localHostIndex];
+		} else {
+			basePath = null;
+		}
+
+		Object localVarPostBody = createTrustPolicyPayload;
+
+		// create path and map variables
+		String localVarPath =
+				"/v2/project/{projectId}/regions/{region}/credentials-group/{groupId}/trust-policy"
+						.replace(
+								"{" + "projectId" + "}",
+								localVarApiClient.escapeString(projectId.toString()))
+						.replace(
+								"{" + "region" + "}",
+								localVarApiClient.escapeString(region.toString()))
+						.replace(
+								"{" + "groupId" + "}",
+								localVarApiClient.escapeString(groupId.toString()));
+
+		List<Pair> localVarQueryParams = new ArrayList<Pair>();
+		List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+		Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+		Map<String, String> localVarCookieParams = new HashMap<String, String>();
+		Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+		final String[] localVarAccepts = {"application/json"};
+		final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+		if (localVarAccept != null) {
+			localVarHeaderParams.put("Accept", localVarAccept);
+		}
+
+		final String[] localVarContentTypes = {"application/json"};
+		final String localVarContentType =
+				localVarApiClient.selectHeaderContentType(localVarContentTypes);
+		if (localVarContentType != null) {
+			localVarHeaderParams.put("Content-Type", localVarContentType);
+		}
+
+		String[] localVarAuthNames = new String[] {};
+		return localVarApiClient.buildCall(
+				basePath,
+				localVarPath,
+				"POST",
+				localVarQueryParams,
+				localVarCollectionQueryParams,
+				localVarPostBody,
+				localVarHeaderParams,
+				localVarCookieParams,
+				localVarFormParams,
+				localVarAuthNames,
+				_callback);
+	}
+
+	@SuppressWarnings("rawtypes")
+	private okhttp3.Call createTrustPolicyValidateBeforeCall(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId,
+			@javax.annotation.Nonnull CreateTrustPolicyPayload createTrustPolicyPayload,
+			final ApiCallback _callback)
+			throws ApiException {
+		// verify the required parameter 'projectId' is set
+		if (projectId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'projectId' when calling createTrustPolicy(Async)");
+		}
+
+		// verify the required parameter 'region' is set
+		if (region == null) {
+			throw new ApiException(
+					"Missing the required parameter 'region' when calling createTrustPolicy(Async)");
+		}
+
+		// verify the required parameter 'groupId' is set
+		if (groupId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'groupId' when calling createTrustPolicy(Async)");
+		}
+
+		// verify the required parameter 'createTrustPolicyPayload' is set
+		if (createTrustPolicyPayload == null) {
+			throw new ApiException(
+					"Missing the required parameter 'createTrustPolicyPayload' when calling createTrustPolicy(Async)");
+		}
+
+		return createTrustPolicyCall(
+				projectId, region, groupId, createTrustPolicyPayload, _callback);
+	}
+
+	/**
+	 * Create Trust Policy Create a trust policy for a credentials group. Fails if a trust policy
+	 * already exists. Use PUT to update an existing policy.
+	 *
+	 * @param projectId STACKIT project ID (required)
+	 * @param region STACKIT Region (required)
+	 * @param groupId Id of the credentials group (required)
+	 * @param createTrustPolicyPayload (required)
+	 * @return TrustPolicyResponse
+	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+	 *     response body
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 201 </td><td> Successful Response </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> Forbidden </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> Not Found </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> Conflict </td><td>  -  </td></tr>
+	 * <tr><td> 422 </td><td> Unprocessable Content </td><td>  -  </td></tr>
+	 * <tr><td> 429 </td><td> Too Many Requests </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public TrustPolicyResponse createTrustPolicy(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId,
+			@javax.annotation.Nonnull CreateTrustPolicyPayload createTrustPolicyPayload)
+			throws ApiException {
+		ApiResponse<TrustPolicyResponse> localVarResp =
+				createTrustPolicyWithHttpInfo(projectId, region, groupId, createTrustPolicyPayload);
+		return localVarResp.getData();
+	}
+
+	/**
+	 * Create Trust Policy Create a trust policy for a credentials group. Fails if a trust policy
+	 * already exists. Use PUT to update an existing policy.
+	 *
+	 * @param projectId STACKIT project ID (required)
+	 * @param region STACKIT Region (required)
+	 * @param groupId Id of the credentials group (required)
+	 * @param createTrustPolicyPayload (required)
+	 * @return ApiResponse&lt;TrustPolicyResponse&gt;
+	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+	 *     response body
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 201 </td><td> Successful Response </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> Forbidden </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> Not Found </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> Conflict </td><td>  -  </td></tr>
+	 * <tr><td> 422 </td><td> Unprocessable Content </td><td>  -  </td></tr>
+	 * <tr><td> 429 </td><td> Too Many Requests </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public ApiResponse<TrustPolicyResponse> createTrustPolicyWithHttpInfo(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId,
+			@javax.annotation.Nonnull CreateTrustPolicyPayload createTrustPolicyPayload)
+			throws ApiException {
+		okhttp3.Call localVarCall =
+				createTrustPolicyValidateBeforeCall(
+						projectId, region, groupId, createTrustPolicyPayload, null);
+		Type localVarReturnType = new TypeToken<TrustPolicyResponse>() {}.getType();
+		return localVarApiClient.execute(localVarCall, localVarReturnType);
+	}
+
+	/**
+	 * Create Trust Policy (asynchronously) Create a trust policy for a credentials group. Fails if
+	 * a trust policy already exists. Use PUT to update an existing policy.
+	 *
+	 * @param projectId STACKIT project ID (required)
+	 * @param region STACKIT Region (required)
+	 * @param groupId Id of the credentials group (required)
+	 * @param createTrustPolicyPayload (required)
+	 * @param _callback The callback to be executed when the API call finishes
+	 * @return The request call
+	 * @throws ApiException If fail to process the API call, e.g. serializing the request body
+	 *     object
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 201 </td><td> Successful Response </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> Forbidden </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> Not Found </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> Conflict </td><td>  -  </td></tr>
+	 * <tr><td> 422 </td><td> Unprocessable Content </td><td>  -  </td></tr>
+	 * <tr><td> 429 </td><td> Too Many Requests </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public okhttp3.Call createTrustPolicyAsync(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId,
+			@javax.annotation.Nonnull CreateTrustPolicyPayload createTrustPolicyPayload,
+			final ApiCallback<TrustPolicyResponse> _callback)
+			throws ApiException {
+
+		okhttp3.Call localVarCall =
+				createTrustPolicyValidateBeforeCall(
+						projectId, region, groupId, createTrustPolicyPayload, _callback);
+		Type localVarReturnType = new TypeToken<TrustPolicyResponse>() {}.getType();
 		localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
 		return localVarCall;
 	}
@@ -2093,6 +2337,218 @@ class DefaultApi {
 		okhttp3.Call localVarCall =
 				deleteDefaultRetentionValidateBeforeCall(projectId, region, bucketName, _callback);
 		Type localVarReturnType = new TypeToken<DeleteDefaultRetentionResponse>() {}.getType();
+		localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+		return localVarCall;
+	}
+
+	/**
+	 * Build call for deleteTrustPolicy
+	 *
+	 * @param projectId STACKIT project ID (required)
+	 * @param region STACKIT Region (required)
+	 * @param groupId Id of the credentials group (required)
+	 * @param _callback Callback for upload/download progress
+	 * @return Call to execute
+	 * @throws ApiException If fail to serialize the request body object
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> Successful Response </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> Forbidden </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> Not Found </td><td>  -  </td></tr>
+	 * <tr><td> 429 </td><td> Too Many Requests </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public okhttp3.Call deleteTrustPolicyCall(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId,
+			final ApiCallback _callback)
+			throws ApiException {
+		String basePath = null;
+		// Operation Servers
+		String[] localBasePaths = new String[] {};
+
+		// Determine Base Path to Use
+		if (localCustomBaseUrl != null) {
+			basePath = localCustomBaseUrl;
+		} else if (localBasePaths.length > 0) {
+			basePath = localBasePaths[localHostIndex];
+		} else {
+			basePath = null;
+		}
+
+		Object localVarPostBody = null;
+
+		// create path and map variables
+		String localVarPath =
+				"/v2/project/{projectId}/regions/{region}/credentials-group/{groupId}/trust-policy"
+						.replace(
+								"{" + "projectId" + "}",
+								localVarApiClient.escapeString(projectId.toString()))
+						.replace(
+								"{" + "region" + "}",
+								localVarApiClient.escapeString(region.toString()))
+						.replace(
+								"{" + "groupId" + "}",
+								localVarApiClient.escapeString(groupId.toString()));
+
+		List<Pair> localVarQueryParams = new ArrayList<Pair>();
+		List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+		Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+		Map<String, String> localVarCookieParams = new HashMap<String, String>();
+		Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+		final String[] localVarAccepts = {"application/json"};
+		final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+		if (localVarAccept != null) {
+			localVarHeaderParams.put("Accept", localVarAccept);
+		}
+
+		final String[] localVarContentTypes = {};
+		final String localVarContentType =
+				localVarApiClient.selectHeaderContentType(localVarContentTypes);
+		if (localVarContentType != null) {
+			localVarHeaderParams.put("Content-Type", localVarContentType);
+		}
+
+		String[] localVarAuthNames = new String[] {};
+		return localVarApiClient.buildCall(
+				basePath,
+				localVarPath,
+				"DELETE",
+				localVarQueryParams,
+				localVarCollectionQueryParams,
+				localVarPostBody,
+				localVarHeaderParams,
+				localVarCookieParams,
+				localVarFormParams,
+				localVarAuthNames,
+				_callback);
+	}
+
+	@SuppressWarnings("rawtypes")
+	private okhttp3.Call deleteTrustPolicyValidateBeforeCall(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId,
+			final ApiCallback _callback)
+			throws ApiException {
+		// verify the required parameter 'projectId' is set
+		if (projectId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'projectId' when calling deleteTrustPolicy(Async)");
+		}
+
+		// verify the required parameter 'region' is set
+		if (region == null) {
+			throw new ApiException(
+					"Missing the required parameter 'region' when calling deleteTrustPolicy(Async)");
+		}
+
+		// verify the required parameter 'groupId' is set
+		if (groupId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'groupId' when calling deleteTrustPolicy(Async)");
+		}
+
+		return deleteTrustPolicyCall(projectId, region, groupId, _callback);
+	}
+
+	/**
+	 * Delete Trust Policy Delete the trust policy for a credentials group
+	 *
+	 * @param projectId STACKIT project ID (required)
+	 * @param region STACKIT Region (required)
+	 * @param groupId Id of the credentials group (required)
+	 * @return TrustPolicyResponse
+	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+	 *     response body
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> Successful Response </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> Forbidden </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> Not Found </td><td>  -  </td></tr>
+	 * <tr><td> 429 </td><td> Too Many Requests </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public TrustPolicyResponse deleteTrustPolicy(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId)
+			throws ApiException {
+		ApiResponse<TrustPolicyResponse> localVarResp =
+				deleteTrustPolicyWithHttpInfo(projectId, region, groupId);
+		return localVarResp.getData();
+	}
+
+	/**
+	 * Delete Trust Policy Delete the trust policy for a credentials group
+	 *
+	 * @param projectId STACKIT project ID (required)
+	 * @param region STACKIT Region (required)
+	 * @param groupId Id of the credentials group (required)
+	 * @return ApiResponse&lt;TrustPolicyResponse&gt;
+	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+	 *     response body
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> Successful Response </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> Forbidden </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> Not Found </td><td>  -  </td></tr>
+	 * <tr><td> 429 </td><td> Too Many Requests </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public ApiResponse<TrustPolicyResponse> deleteTrustPolicyWithHttpInfo(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId)
+			throws ApiException {
+		okhttp3.Call localVarCall =
+				deleteTrustPolicyValidateBeforeCall(projectId, region, groupId, null);
+		Type localVarReturnType = new TypeToken<TrustPolicyResponse>() {}.getType();
+		return localVarApiClient.execute(localVarCall, localVarReturnType);
+	}
+
+	/**
+	 * Delete Trust Policy (asynchronously) Delete the trust policy for a credentials group
+	 *
+	 * @param projectId STACKIT project ID (required)
+	 * @param region STACKIT Region (required)
+	 * @param groupId Id of the credentials group (required)
+	 * @param _callback The callback to be executed when the API call finishes
+	 * @return The request call
+	 * @throws ApiException If fail to process the API call, e.g. serializing the request body
+	 *     object
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> Successful Response </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> Forbidden </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> Not Found </td><td>  -  </td></tr>
+	 * <tr><td> 429 </td><td> Too Many Requests </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public okhttp3.Call deleteTrustPolicyAsync(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId,
+			final ApiCallback<TrustPolicyResponse> _callback)
+			throws ApiException {
+
+		okhttp3.Call localVarCall =
+				deleteTrustPolicyValidateBeforeCall(projectId, region, groupId, _callback);
+		Type localVarReturnType = new TypeToken<TrustPolicyResponse>() {}.getType();
 		localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
 		return localVarCall;
 	}
@@ -3536,6 +3992,218 @@ class DefaultApi {
 	}
 
 	/**
+	 * Build call for getTrustPolicy
+	 *
+	 * @param projectId STACKIT project ID (required)
+	 * @param region STACKIT Region (required)
+	 * @param groupId Id of the credentials group (required)
+	 * @param _callback Callback for upload/download progress
+	 * @return Call to execute
+	 * @throws ApiException If fail to serialize the request body object
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> Successful Response </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> Forbidden </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> Not Found </td><td>  -  </td></tr>
+	 * <tr><td> 429 </td><td> Too Many Requests </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public okhttp3.Call getTrustPolicyCall(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId,
+			final ApiCallback _callback)
+			throws ApiException {
+		String basePath = null;
+		// Operation Servers
+		String[] localBasePaths = new String[] {};
+
+		// Determine Base Path to Use
+		if (localCustomBaseUrl != null) {
+			basePath = localCustomBaseUrl;
+		} else if (localBasePaths.length > 0) {
+			basePath = localBasePaths[localHostIndex];
+		} else {
+			basePath = null;
+		}
+
+		Object localVarPostBody = null;
+
+		// create path and map variables
+		String localVarPath =
+				"/v2/project/{projectId}/regions/{region}/credentials-group/{groupId}/trust-policy"
+						.replace(
+								"{" + "projectId" + "}",
+								localVarApiClient.escapeString(projectId.toString()))
+						.replace(
+								"{" + "region" + "}",
+								localVarApiClient.escapeString(region.toString()))
+						.replace(
+								"{" + "groupId" + "}",
+								localVarApiClient.escapeString(groupId.toString()));
+
+		List<Pair> localVarQueryParams = new ArrayList<Pair>();
+		List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+		Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+		Map<String, String> localVarCookieParams = new HashMap<String, String>();
+		Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+		final String[] localVarAccepts = {"application/json"};
+		final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+		if (localVarAccept != null) {
+			localVarHeaderParams.put("Accept", localVarAccept);
+		}
+
+		final String[] localVarContentTypes = {};
+		final String localVarContentType =
+				localVarApiClient.selectHeaderContentType(localVarContentTypes);
+		if (localVarContentType != null) {
+			localVarHeaderParams.put("Content-Type", localVarContentType);
+		}
+
+		String[] localVarAuthNames = new String[] {};
+		return localVarApiClient.buildCall(
+				basePath,
+				localVarPath,
+				"GET",
+				localVarQueryParams,
+				localVarCollectionQueryParams,
+				localVarPostBody,
+				localVarHeaderParams,
+				localVarCookieParams,
+				localVarFormParams,
+				localVarAuthNames,
+				_callback);
+	}
+
+	@SuppressWarnings("rawtypes")
+	private okhttp3.Call getTrustPolicyValidateBeforeCall(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId,
+			final ApiCallback _callback)
+			throws ApiException {
+		// verify the required parameter 'projectId' is set
+		if (projectId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'projectId' when calling getTrustPolicy(Async)");
+		}
+
+		// verify the required parameter 'region' is set
+		if (region == null) {
+			throw new ApiException(
+					"Missing the required parameter 'region' when calling getTrustPolicy(Async)");
+		}
+
+		// verify the required parameter 'groupId' is set
+		if (groupId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'groupId' when calling getTrustPolicy(Async)");
+		}
+
+		return getTrustPolicyCall(projectId, region, groupId, _callback);
+	}
+
+	/**
+	 * Get Trust Policy Get the trust policy for a credentials group
+	 *
+	 * @param projectId STACKIT project ID (required)
+	 * @param region STACKIT Region (required)
+	 * @param groupId Id of the credentials group (required)
+	 * @return GetTrustPolicyResponse
+	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+	 *     response body
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> Successful Response </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> Forbidden </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> Not Found </td><td>  -  </td></tr>
+	 * <tr><td> 429 </td><td> Too Many Requests </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public GetTrustPolicyResponse getTrustPolicy(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId)
+			throws ApiException {
+		ApiResponse<GetTrustPolicyResponse> localVarResp =
+				getTrustPolicyWithHttpInfo(projectId, region, groupId);
+		return localVarResp.getData();
+	}
+
+	/**
+	 * Get Trust Policy Get the trust policy for a credentials group
+	 *
+	 * @param projectId STACKIT project ID (required)
+	 * @param region STACKIT Region (required)
+	 * @param groupId Id of the credentials group (required)
+	 * @return ApiResponse&lt;GetTrustPolicyResponse&gt;
+	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+	 *     response body
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> Successful Response </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> Forbidden </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> Not Found </td><td>  -  </td></tr>
+	 * <tr><td> 429 </td><td> Too Many Requests </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public ApiResponse<GetTrustPolicyResponse> getTrustPolicyWithHttpInfo(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId)
+			throws ApiException {
+		okhttp3.Call localVarCall =
+				getTrustPolicyValidateBeforeCall(projectId, region, groupId, null);
+		Type localVarReturnType = new TypeToken<GetTrustPolicyResponse>() {}.getType();
+		return localVarApiClient.execute(localVarCall, localVarReturnType);
+	}
+
+	/**
+	 * Get Trust Policy (asynchronously) Get the trust policy for a credentials group
+	 *
+	 * @param projectId STACKIT project ID (required)
+	 * @param region STACKIT Region (required)
+	 * @param groupId Id of the credentials group (required)
+	 * @param _callback The callback to be executed when the API call finishes
+	 * @return The request call
+	 * @throws ApiException If fail to process the API call, e.g. serializing the request body
+	 *     object
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> Successful Response </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> Forbidden </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> Not Found </td><td>  -  </td></tr>
+	 * <tr><td> 429 </td><td> Too Many Requests </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public okhttp3.Call getTrustPolicyAsync(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId,
+			final ApiCallback<GetTrustPolicyResponse> _callback)
+			throws ApiException {
+
+		okhttp3.Call localVarCall =
+				getTrustPolicyValidateBeforeCall(projectId, region, groupId, _callback);
+		Type localVarReturnType = new TypeToken<GetTrustPolicyResponse>() {}.getType();
+		localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+		return localVarCall;
+	}
+
+	/**
 	 * Build call for listAccessKeys
 	 *
 	 * @param projectId STACKIT project ID (required)
@@ -4593,6 +5261,240 @@ class DefaultApi {
 		okhttp3.Call localVarCall =
 				updateServiceValidateBeforeCall(projectId, region, updateServicePayload, _callback);
 		Type localVarReturnType = new TypeToken<ProjectStatus>() {}.getType();
+		localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+		return localVarCall;
+	}
+
+	/**
+	 * Build call for updateTrustPolicy
+	 *
+	 * @param projectId STACKIT project ID (required)
+	 * @param region STACKIT Region (required)
+	 * @param groupId Id of the credentials group (required)
+	 * @param createTrustPolicyPayload (required)
+	 * @param _callback Callback for upload/download progress
+	 * @return Call to execute
+	 * @throws ApiException If fail to serialize the request body object
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> Successful Response </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> Forbidden </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> Not Found </td><td>  -  </td></tr>
+	 * <tr><td> 422 </td><td> Unprocessable Content </td><td>  -  </td></tr>
+	 * <tr><td> 429 </td><td> Too Many Requests </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public okhttp3.Call updateTrustPolicyCall(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId,
+			@javax.annotation.Nonnull CreateTrustPolicyPayload createTrustPolicyPayload,
+			final ApiCallback _callback)
+			throws ApiException {
+		String basePath = null;
+		// Operation Servers
+		String[] localBasePaths = new String[] {};
+
+		// Determine Base Path to Use
+		if (localCustomBaseUrl != null) {
+			basePath = localCustomBaseUrl;
+		} else if (localBasePaths.length > 0) {
+			basePath = localBasePaths[localHostIndex];
+		} else {
+			basePath = null;
+		}
+
+		Object localVarPostBody = createTrustPolicyPayload;
+
+		// create path and map variables
+		String localVarPath =
+				"/v2/project/{projectId}/regions/{region}/credentials-group/{groupId}/trust-policy"
+						.replace(
+								"{" + "projectId" + "}",
+								localVarApiClient.escapeString(projectId.toString()))
+						.replace(
+								"{" + "region" + "}",
+								localVarApiClient.escapeString(region.toString()))
+						.replace(
+								"{" + "groupId" + "}",
+								localVarApiClient.escapeString(groupId.toString()));
+
+		List<Pair> localVarQueryParams = new ArrayList<Pair>();
+		List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+		Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+		Map<String, String> localVarCookieParams = new HashMap<String, String>();
+		Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+		final String[] localVarAccepts = {"application/json"};
+		final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+		if (localVarAccept != null) {
+			localVarHeaderParams.put("Accept", localVarAccept);
+		}
+
+		final String[] localVarContentTypes = {"application/json"};
+		final String localVarContentType =
+				localVarApiClient.selectHeaderContentType(localVarContentTypes);
+		if (localVarContentType != null) {
+			localVarHeaderParams.put("Content-Type", localVarContentType);
+		}
+
+		String[] localVarAuthNames = new String[] {};
+		return localVarApiClient.buildCall(
+				basePath,
+				localVarPath,
+				"PUT",
+				localVarQueryParams,
+				localVarCollectionQueryParams,
+				localVarPostBody,
+				localVarHeaderParams,
+				localVarCookieParams,
+				localVarFormParams,
+				localVarAuthNames,
+				_callback);
+	}
+
+	@SuppressWarnings("rawtypes")
+	private okhttp3.Call updateTrustPolicyValidateBeforeCall(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId,
+			@javax.annotation.Nonnull CreateTrustPolicyPayload createTrustPolicyPayload,
+			final ApiCallback _callback)
+			throws ApiException {
+		// verify the required parameter 'projectId' is set
+		if (projectId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'projectId' when calling updateTrustPolicy(Async)");
+		}
+
+		// verify the required parameter 'region' is set
+		if (region == null) {
+			throw new ApiException(
+					"Missing the required parameter 'region' when calling updateTrustPolicy(Async)");
+		}
+
+		// verify the required parameter 'groupId' is set
+		if (groupId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'groupId' when calling updateTrustPolicy(Async)");
+		}
+
+		// verify the required parameter 'createTrustPolicyPayload' is set
+		if (createTrustPolicyPayload == null) {
+			throw new ApiException(
+					"Missing the required parameter 'createTrustPolicyPayload' when calling updateTrustPolicy(Async)");
+		}
+
+		return updateTrustPolicyCall(
+				projectId, region, groupId, createTrustPolicyPayload, _callback);
+	}
+
+	/**
+	 * Update Trust Policy Set or update the trust policy for a credentials group
+	 *
+	 * @param projectId STACKIT project ID (required)
+	 * @param region STACKIT Region (required)
+	 * @param groupId Id of the credentials group (required)
+	 * @param createTrustPolicyPayload (required)
+	 * @return TrustPolicyResponse
+	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+	 *     response body
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> Successful Response </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> Forbidden </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> Not Found </td><td>  -  </td></tr>
+	 * <tr><td> 422 </td><td> Unprocessable Content </td><td>  -  </td></tr>
+	 * <tr><td> 429 </td><td> Too Many Requests </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public TrustPolicyResponse updateTrustPolicy(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId,
+			@javax.annotation.Nonnull CreateTrustPolicyPayload createTrustPolicyPayload)
+			throws ApiException {
+		ApiResponse<TrustPolicyResponse> localVarResp =
+				updateTrustPolicyWithHttpInfo(projectId, region, groupId, createTrustPolicyPayload);
+		return localVarResp.getData();
+	}
+
+	/**
+	 * Update Trust Policy Set or update the trust policy for a credentials group
+	 *
+	 * @param projectId STACKIT project ID (required)
+	 * @param region STACKIT Region (required)
+	 * @param groupId Id of the credentials group (required)
+	 * @param createTrustPolicyPayload (required)
+	 * @return ApiResponse&lt;TrustPolicyResponse&gt;
+	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+	 *     response body
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> Successful Response </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> Forbidden </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> Not Found </td><td>  -  </td></tr>
+	 * <tr><td> 422 </td><td> Unprocessable Content </td><td>  -  </td></tr>
+	 * <tr><td> 429 </td><td> Too Many Requests </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public ApiResponse<TrustPolicyResponse> updateTrustPolicyWithHttpInfo(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId,
+			@javax.annotation.Nonnull CreateTrustPolicyPayload createTrustPolicyPayload)
+			throws ApiException {
+		okhttp3.Call localVarCall =
+				updateTrustPolicyValidateBeforeCall(
+						projectId, region, groupId, createTrustPolicyPayload, null);
+		Type localVarReturnType = new TypeToken<TrustPolicyResponse>() {}.getType();
+		return localVarApiClient.execute(localVarCall, localVarReturnType);
+	}
+
+	/**
+	 * Update Trust Policy (asynchronously) Set or update the trust policy for a credentials group
+	 *
+	 * @param projectId STACKIT project ID (required)
+	 * @param region STACKIT Region (required)
+	 * @param groupId Id of the credentials group (required)
+	 * @param createTrustPolicyPayload (required)
+	 * @param _callback The callback to be executed when the API call finishes
+	 * @return The request call
+	 * @throws ApiException If fail to process the API call, e.g. serializing the request body
+	 *     object
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> Successful Response </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> Forbidden </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> Not Found </td><td>  -  </td></tr>
+	 * <tr><td> 422 </td><td> Unprocessable Content </td><td>  -  </td></tr>
+	 * <tr><td> 429 </td><td> Too Many Requests </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public okhttp3.Call updateTrustPolicyAsync(
+			@javax.annotation.Nonnull String projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull String groupId,
+			@javax.annotation.Nonnull CreateTrustPolicyPayload createTrustPolicyPayload,
+			final ApiCallback<TrustPolicyResponse> _callback)
+			throws ApiException {
+
+		okhttp3.Call localVarCall =
+				updateTrustPolicyValidateBeforeCall(
+						projectId, region, groupId, createTrustPolicyPayload, _callback);
+		Type localVarReturnType = new TypeToken<TrustPolicyResponse>() {}.getType();
 		localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
 		return localVarCall;
 	}

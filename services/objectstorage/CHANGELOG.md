@@ -1,3 +1,9 @@
+## v0.7.0
+- `v1api`:
+  - **Feature** Add new methods `CreateTrustPolicy`, `DeleteTrustPolicy`, `GetTrustPolicy` and `UpdateTrustPolicy` to manage trust policies
+- `v2api`:
+  - **Feature** Add new methods `CreateTrustPolicy`, `DeleteTrustPolicy`, `GetTrustPolicy` and `UpdateTrustPolicy` to manage trust policies
+
 ## v0.6.0
 - `v1api`:
   - **Feature:** New field `TrustPolicy` in `CreateCredentialsGroupPayload` model struct

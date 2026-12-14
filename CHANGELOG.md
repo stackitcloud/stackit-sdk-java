@@ -31,6 +31,11 @@
   - [v0.1.0](services/kms/CHANGELOG.md#v010)
     - Initial onboarding of STACKIT Java SDK for STACKIT Key Management Service (KMS)
 - `objectstorage`:
+  - [v0.7.0](services/objectstorage/CHANGELOG.md#v070)
+    - `v1api`:
+      - **Feature** Add new methods `CreateTrustPolicy`, `DeleteTrustPolicy`, `GetTrustPolicy` and `UpdateTrustPolicy` to manage trust policies
+    - `v2api`:
+      - **Feature** Add new methods `CreateTrustPolicy`, `DeleteTrustPolicy`, `GetTrustPolicy` and `UpdateTrustPolicy` to manage trust policies
   - [v0.6.0](services/objectstorage/CHANGELOG.md#v060)
     - `v1api`:
       - **Feature:** New field `TrustPolicy` in `CreateCredentialsGroupPayload` model struct
