@@ -33,7 +33,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** SnapshotRetentionPolicyCount */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class SnapshotRetentionPolicyCount {
 	/** Gets or Sets kind */
 	@JsonAdapter(KindEnum.Adapter.class)
@@ -274,15 +274,6 @@ public class SnapshotRetentionPolicyCount {
 							"Expected the field `kind` to be a primitive type in the JSON string but got `%s`",
 							jsonObj.get("kind").toString()));
 		}
-		// OVERRIDE START: this if block fixes oneOf issues
-		if (!"count".equals(jsonObj.get("kind").getAsString())) {
-			throw new IllegalArgumentException(
-					String.format(
-							java.util.Locale.ROOT,
-							"Expected the field `kind` to have value `count` but got `%s`",
-							jsonObj.get("kind").toString()));
-		}
-		// OVERRIDE END: this if block fixes oneOf issues
 		// validate the required field `kind`
 		KindEnum.validateJsonElement(jsonObj.get("kind"));
 	}

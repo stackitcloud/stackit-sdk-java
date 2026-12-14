@@ -32,7 +32,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** VolumeExecutionDetails */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class VolumeExecutionDetails {
 	public static final String SERIALIZED_NAME_CONFIG = "config";
 

@@ -34,7 +34,7 @@ import java.util.Objects;
 import java.util.UUID;
 
 /** CreateSnapshotsResult */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class CreateSnapshotsResult {
 	public static final String SERIALIZED_NAME_CREATED_SNAPSHOT_I_DS = "createdSnapshotIDs";
 
@@ -240,15 +240,6 @@ public class CreateSnapshotsResult {
 							"Expected the field `kind` to be a primitive type in the JSON string but got `%s`",
 							jsonObj.get("kind").toString()));
 		}
-		// OVERRIDE START: this if block fixes oneOf issues
-		if (!"CreateSnapshotsResult".equals(jsonObj.get("kind").getAsString())) {
-			throw new IllegalArgumentException(
-					String.format(
-							java.util.Locale.ROOT,
-							"Expected the field `kind` to have value `CreateSnapshotsResult` but got `%s`",
-							jsonObj.get("kind").toString()));
-		}
-		// OVERRIDE END: this if block fixes oneOf issues
 	}
 
 	public static class CustomTypeAdapterFactory implements TypeAdapterFactory {
