@@ -34,7 +34,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** GetUpdateSchedulesResponse */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class GetUpdateSchedulesResponse {
 	public static final String SERIALIZED_NAME_ITEMS = "items";
 
