@@ -32,7 +32,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** Optional BGP attributes to apply when &#39;action&#39; is PERMIT. Ignored for DENY rules. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class UpdateGatewayBGPFilterRulePayloadSet {
 	public static final String SERIALIZED_NAME_LOCAL_PREFERENCE = "localPreference";
 

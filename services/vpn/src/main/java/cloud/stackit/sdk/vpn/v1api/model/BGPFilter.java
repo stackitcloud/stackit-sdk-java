@@ -40,7 +40,7 @@ import java.util.UUID;
  * denies every route. Resource limits: the maximum number of filters per gateway equals the gateway
  * plan&#39;s maxConnections value; the maximum number of rules per filter is 10.
  */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class BGPFilter {
 	public static final String SERIALIZED_NAME_DISPLAY_NAME = "displayName";
 
