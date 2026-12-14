@@ -35,7 +35,7 @@ import java.util.UUID;
 import org.openapitools.jackson.nullable.JsonNullable;
 
 /** The create request for an IPv6 network with a specified prefix. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class CreateNetworkIPv6WithPrefix {
 	public static final String SERIALIZED_NAME_GATEWAY = "gateway";
 
