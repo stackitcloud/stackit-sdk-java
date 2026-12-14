@@ -1,3 +1,9 @@
+## v0.2.0
+- `v1api`:
+  - Add new field `recoveryPointName` to `VolumeRecoveryPointManagementInput` model
+- `v1betaapi`:
+  - The API version `v1betaapi` is deprecated and will be removed in future releases. Please migrate to `v1api`.
+
 ## v0.1.1
 - **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.8` to `0.2.12`
 
