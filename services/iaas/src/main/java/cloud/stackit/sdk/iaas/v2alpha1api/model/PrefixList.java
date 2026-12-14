@@ -15,6 +15,7 @@ package cloud.stackit.sdk.iaas.v2alpha1api.model;
 import cloud.stackit.sdk.iaas.v2alpha1api.JSON;
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
+import com.google.gson.JsonNull;
 import com.google.gson.JsonObject;
 import com.google.gson.TypeAdapter;
 import com.google.gson.TypeAdapterFactory;
@@ -24,7 +25,6 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
 import java.time.OffsetDateTime;
-import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -34,7 +34,7 @@ import java.util.Objects;
 import java.util.UUID;
 
 /** Object that represents a prefix list. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.19.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class PrefixList {
 	public static final String SERIALIZED_NAME_CREATED_AT = "createdAt";
 
@@ -45,11 +45,6 @@ public class PrefixList {
 
 	@SerializedName(SERIALIZED_NAME_DESCRIPTION)
 	@javax.annotation.Nullable private String description;
-
-	public static final String SERIALIZED_NAME_ENTRIES = "entries";
-
-	@SerializedName(SERIALIZED_NAME_ENTRIES)
-	@javax.annotation.Nullable private List<String> entries = new ArrayList<>();
 
 	public static final String SERIALIZED_NAME_ETHERTYPE = "ethertype";
 
@@ -71,7 +66,7 @@ public class PrefixList {
 
 	@SerializedName(SERIALIZED_NAME_MAX_ENTRIES)
 	@javax.annotation.Nonnull
-	private Long maxEntries;
+	private Integer maxEntries;
 
 	public static final String SERIALIZED_NAME_NAME = "name";
 
@@ -124,32 +119,6 @@ public class PrefixList {
 
 	public void setDescription(@javax.annotation.Nullable String description) {
 		this.description = description;
-	}
-
-	public PrefixList entries(@javax.annotation.Nullable List<String> entries) {
-		this.entries = entries;
-		return this;
-	}
-
-	public PrefixList addEntriesItem(String entriesItem) {
-		if (this.entries == null) {
-			this.entries = new ArrayList<>();
-		}
-		this.entries.add(entriesItem);
-		return this;
-	}
-
-	/**
-	 * The list of CIDR blocks contained in this prefix list.
-	 *
-	 * @return entries
-	 */
-	@javax.annotation.Nullable public List<String> getEntries() {
-		return entries;
-	}
-
-	public void setEntries(@javax.annotation.Nullable List<String> entries) {
-		this.entries = entries;
 	}
 
 	public PrefixList ethertype(@javax.annotation.Nonnull String ethertype) {
@@ -212,7 +181,7 @@ public class PrefixList {
 		this.labels = labels;
 	}
 
-	public PrefixList maxEntries(@javax.annotation.Nonnull Long maxEntries) {
+	public PrefixList maxEntries(@javax.annotation.Nonnull Integer maxEntries) {
 		this.maxEntries = maxEntries;
 		return this;
 	}
@@ -223,11 +192,11 @@ public class PrefixList {
 	 * @return maxEntries
 	 */
 	@javax.annotation.Nonnull
-	public Long getMaxEntries() {
+	public Integer getMaxEntries() {
 		return maxEntries;
 	}
 
-	public void setMaxEntries(@javax.annotation.Nonnull Long maxEntries) {
+	public void setMaxEntries(@javax.annotation.Nonnull Integer maxEntries) {
 		this.maxEntries = maxEntries;
 	}
 
@@ -325,7 +294,6 @@ public class PrefixList {
 		PrefixList prefixList = (PrefixList) o;
 		return Objects.equals(this.createdAt, prefixList.createdAt)
 				&& Objects.equals(this.description, prefixList.description)
-				&& Objects.equals(this.entries, prefixList.entries)
 				&& Objects.equals(this.ethertype, prefixList.ethertype)
 				&& Objects.equals(this.id, prefixList.id)
 				&& Objects.equals(this.labels, prefixList.labels)
@@ -341,7 +309,6 @@ public class PrefixList {
 		return Objects.hash(
 				createdAt,
 				description,
-				entries,
 				ethertype,
 				id,
 				labels,
@@ -358,7 +325,6 @@ public class PrefixList {
 		sb.append("class PrefixList {\n");
 		sb.append("    createdAt: ").append(toIndentedString(createdAt)).append("\n");
 		sb.append("    description: ").append(toIndentedString(description)).append("\n");
-		sb.append("    entries: ").append(toIndentedString(entries)).append("\n");
 		sb.append("    ethertype: ").append(toIndentedString(ethertype)).append("\n");
 		sb.append("    id: ").append(toIndentedString(id)).append("\n");
 		sb.append("    labels: ").append(toIndentedString(labels)).append("\n");
@@ -378,10 +344,7 @@ public class PrefixList {
 	 * line).
 	 */
 	private String toIndentedString(Object o) {
-		if (o == null) {
-			return "null";
-		}
-		return o.toString().replace("\n", "\n    ");
+		return o == null ? "null" : o.toString().replace("\n", "\n    ");
 	}
 
 	public static HashSet<String> openapiFields;
@@ -394,7 +357,6 @@ public class PrefixList {
 						Arrays.asList(
 								"createdAt",
 								"description",
-								"entries",
 								"ethertype",
 								"id",
 								"labels",
@@ -445,16 +407,6 @@ public class PrefixList {
 							java.util.Locale.ROOT,
 							"Expected the field `description` to be a primitive type in the JSON string but got `%s`",
 							jsonObj.get("description").toString()));
-		}
-		// ensure the optional json data is an array if present
-		if (jsonObj.get("entries") != null
-				&& !jsonObj.get("entries").isJsonNull()
-				&& !jsonObj.get("entries").isJsonArray()) {
-			throw new IllegalArgumentException(
-					String.format(
-							java.util.Locale.ROOT,
-							"Expected the field `entries` to be an array in the JSON string but got `%s`",
-							jsonObj.get("entries").toString()));
 		}
 		if (!jsonObj.get("ethertype").isJsonPrimitive()) {
 			throw new IllegalArgumentException(
@@ -520,7 +472,9 @@ public class PrefixList {
 												entry.getKey(), (Character) entry.getValue());
 									else {
 										JsonElement jsonElement = gson.toJsonTree(entry.getValue());
-										if (jsonElement.isJsonArray()) {
+										if (jsonElement.isJsonNull()) {
+											obj.add(entry.getKey(), JsonNull.INSTANCE);
+										} else if (jsonElement.isJsonArray()) {
 											obj.add(entry.getKey(), jsonElement.getAsJsonArray());
 										} else {
 											obj.add(entry.getKey(), jsonElement.getAsJsonObject());

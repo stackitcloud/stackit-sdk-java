@@ -38,7 +38,7 @@ import java.util.UUID;
  * STACKIT-KMS. These parameter never leave the backend again. So these parameters are not in the
  * responses.
  */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class VolumeEncryptionParameter {
 	public static final String SERIALIZED_NAME_KEK_KEY_ID = "kekKeyId";
 
