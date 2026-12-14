@@ -36,7 +36,7 @@ import java.util.UUID;
 import org.openapitools.jackson.nullable.JsonNullable;
 
 /** Object that represents a network. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class Network {
 	public static final String SERIALIZED_NAME_CREATED_AT = "createdAt";
 
