@@ -36,7 +36,7 @@ import java.util.Objects;
  * Optional matching criteria. If omitted entirely, the rule acts as match-all. All non-empty fields
  * in this block must match (logical AND).
  */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class UpdateGatewayBGPFilterRulePayloadMatch {
 	public static final String SERIALIZED_NAME_AS_PATH_CONTAINS_ANY = "asPathContainsAny";
 

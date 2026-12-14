@@ -33,7 +33,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** Describes the status of the VPN itself. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class TunnelStatus {
 	public static final String SERIALIZED_NAME_ESTABLISHED = "established";
 
