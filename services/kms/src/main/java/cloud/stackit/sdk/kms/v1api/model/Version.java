@@ -35,7 +35,7 @@ import java.util.Objects;
 import java.util.UUID;
 
 /** Version */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class Version {
 	public static final String SERIALIZED_NAME_CREATED_AT = "createdAt";
 

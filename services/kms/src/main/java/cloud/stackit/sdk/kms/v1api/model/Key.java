@@ -35,7 +35,7 @@ import java.util.Objects;
 import java.util.UUID;
 
 /** Key */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class Key {
 	public static final String SERIALIZED_NAME_ACCESS_SCOPE = "access_scope";
 
