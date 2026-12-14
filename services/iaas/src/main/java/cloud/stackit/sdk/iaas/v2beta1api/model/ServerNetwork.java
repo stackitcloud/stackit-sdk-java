@@ -36,7 +36,7 @@ import java.util.Objects;
 import java.util.UUID;
 
 /** Describes the object that matches servers to its networks. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class ServerNetwork {
 	public static final String SERIALIZED_NAME_ALLOWED_ADDRESSES = "allowedAddresses";
 
