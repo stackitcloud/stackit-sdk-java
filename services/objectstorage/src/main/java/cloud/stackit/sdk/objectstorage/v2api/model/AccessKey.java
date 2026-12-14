@@ -32,7 +32,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** AccessKey */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class AccessKey {
 	public static final String SERIALIZED_NAME_DISPLAY_NAME = "displayName";
 

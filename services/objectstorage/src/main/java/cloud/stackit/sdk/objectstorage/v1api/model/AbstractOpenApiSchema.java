@@ -16,7 +16,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** Abstract class for oneOf,anyOf schemas defined in OpenAPI spec */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public abstract class AbstractOpenApiSchema {
 
 	// store the actual instance of the schema/object
