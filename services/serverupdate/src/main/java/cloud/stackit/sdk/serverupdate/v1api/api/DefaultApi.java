@@ -1,6 +1,6 @@
 /*
  * STACKIT Server Update Management API
- * API endpoints for Server Update Operations on STACKIT Servers.
+ * # DEPRECATION NOTICE > **WARNING:** This API version (v1) is deprecated. Please migrate to the STACKIT Server Update API v2.  API endpoints for Server Update Operations on STACKIT Servers.
  *
  * The version of the OpenAPI document: 1.0
  * Contact: support@stackit.de
@@ -134,7 +134,10 @@ class DefaultApi {
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * <tr><td> 409 </td><td> Update already running </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call createUpdateCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -200,6 +203,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call createUpdateValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -241,7 +245,10 @@ class DefaultApi {
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * <tr><td> 409 </td><td> Update already running </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public Update createUpdate(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -271,7 +278,10 @@ class DefaultApi {
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * <tr><td> 409 </td><td> Update already running </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<Update> createUpdateWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -303,7 +313,10 @@ class DefaultApi {
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * <tr><td> 409 </td><td> Update already running </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call createUpdateAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -336,7 +349,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call createUpdateScheduleCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -402,6 +418,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call createUpdateScheduleValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -443,7 +460,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public UpdateSchedule createUpdateSchedule(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -472,7 +492,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<UpdateSchedule> createUpdateScheduleWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -504,7 +527,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call createUpdateScheduleAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -538,7 +564,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call deleteUpdateScheduleCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -607,6 +636,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call deleteUpdateScheduleValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -652,7 +682,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public void deleteUpdateSchedule(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -679,7 +712,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<Void> deleteUpdateScheduleWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -709,7 +745,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call deleteUpdateScheduleAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -935,7 +974,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call disableServiceResourceCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1000,6 +1042,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call disableServiceResourceValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -1037,7 +1080,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public void disableServiceResource(
 			@javax.annotation.Nonnull String projectId, @javax.annotation.Nonnull String serverId)
 			throws ApiException {
@@ -1061,7 +1107,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<Void> disableServiceResourceWithHttpInfo(
 			@javax.annotation.Nonnull String projectId, @javax.annotation.Nonnull String serverId)
 			throws ApiException {
@@ -1088,7 +1137,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call disableServiceResourceAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1327,7 +1379,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call enableServiceResourceCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1393,6 +1448,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call enableServiceResourceValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -1433,7 +1489,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public void enableServiceResource(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1460,7 +1519,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<Void> enableServiceResourceWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1491,7 +1553,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call enableServiceResourceAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1523,7 +1588,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server, or service, Not Found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getServiceResourceCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1588,6 +1656,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call getServiceResourceValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -1626,7 +1695,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server, or service, Not Found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public GetUpdateServiceResponse getServiceResource(
 			@javax.annotation.Nonnull String projectId, @javax.annotation.Nonnull String serverId)
 			throws ApiException {
@@ -1652,7 +1724,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server, or service, Not Found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<GetUpdateServiceResponse> getServiceResourceWithHttpInfo(
 			@javax.annotation.Nonnull String projectId, @javax.annotation.Nonnull String serverId)
 			throws ApiException {
@@ -1679,7 +1754,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server, or service, Not Found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getServiceResourceAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1711,7 +1789,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | update job not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getUpdateCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1780,6 +1861,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call getUpdateValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -1826,7 +1908,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | update job not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public Update getUpdate(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1854,7 +1939,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | update job not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<Update> getUpdateWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1885,7 +1973,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | update job not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getUpdateAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1918,7 +2009,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | update schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getUpdateScheduleCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -1987,6 +2081,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call getUpdateScheduleValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -2033,7 +2128,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | update schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public UpdateSchedule getUpdateSchedule(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2062,7 +2160,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | update schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<UpdateSchedule> getUpdateScheduleWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2093,7 +2194,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | update schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call getUpdateScheduleAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2123,7 +2227,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Project Not Found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listUpdatePoliciesCall(
 			@javax.annotation.Nonnull String projectId, final ApiCallback _callback)
 			throws ApiException {
@@ -2183,6 +2290,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call listUpdatePoliciesValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId, final ApiCallback _callback)
@@ -2211,7 +2319,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Project Not Found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public GetUpdatePoliciesResponse listUpdatePolicies(@javax.annotation.Nonnull String projectId)
 			throws ApiException {
 		ApiResponse<GetUpdatePoliciesResponse> localVarResp =
@@ -2234,7 +2345,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Project Not Found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<GetUpdatePoliciesResponse> listUpdatePoliciesWithHttpInfo(
 			@javax.annotation.Nonnull String projectId) throws ApiException {
 		okhttp3.Call localVarCall = listUpdatePoliciesValidateBeforeCall(projectId, null);
@@ -2258,7 +2372,10 @@ class DefaultApi {
 	 * <tr><td> 400 </td><td> Bad Request </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Project Not Found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listUpdatePoliciesAsync(
 			@javax.annotation.Nonnull String projectId,
 			final ApiCallback<GetUpdatePoliciesResponse> _callback)
@@ -2287,7 +2404,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listUpdateSchedulesCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2352,6 +2472,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call listUpdateSchedulesValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -2390,7 +2511,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public GetUpdateSchedulesResponse listUpdateSchedules(
 			@javax.annotation.Nonnull String projectId, @javax.annotation.Nonnull String serverId)
 			throws ApiException {
@@ -2416,7 +2540,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<GetUpdateSchedulesResponse> listUpdateSchedulesWithHttpInfo(
 			@javax.annotation.Nonnull String projectId, @javax.annotation.Nonnull String serverId)
 			throws ApiException {
@@ -2444,7 +2571,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listUpdateSchedulesAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2475,7 +2605,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listUpdatesCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2540,6 +2673,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call listUpdatesValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -2578,7 +2712,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public GetUpdatesListResponse listUpdates(
 			@javax.annotation.Nonnull String projectId, @javax.annotation.Nonnull String serverId)
 			throws ApiException {
@@ -2604,7 +2741,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<GetUpdatesListResponse> listUpdatesWithHttpInfo(
 			@javax.annotation.Nonnull String projectId, @javax.annotation.Nonnull String serverId)
 			throws ApiException {
@@ -2631,7 +2771,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call listUpdatesAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2663,7 +2806,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call updateUpdateScheduleCall(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2733,6 +2879,7 @@ class DefaultApi {
 				_callback);
 	}
 
+	@Deprecated
 	@SuppressWarnings("rawtypes")
 	private okhttp3.Call updateUpdateScheduleValidateBeforeCall(
 			@javax.annotation.Nonnull String projectId,
@@ -2782,7 +2929,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public UpdateSchedule updateUpdateSchedule(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2814,7 +2964,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public ApiResponse<UpdateSchedule> updateUpdateScheduleWithHttpInfo(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
@@ -2848,7 +3001,10 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> Unauthorized </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> Server | schedule not found </td><td>  -  </td></tr>
 	 * </table>
+	 *
+	 * @deprecated
 	 */
+	@Deprecated
 	public okhttp3.Call updateUpdateScheduleAsync(
 			@javax.annotation.Nonnull String projectId,
 			@javax.annotation.Nonnull String serverId,
