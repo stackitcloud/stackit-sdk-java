@@ -3,10 +3,34 @@
 - `automation`:
   - [v0.1.1](services/automation/CHANGELOG.md#v011)
     - **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.8` to `0.2.12`
+- `iaas`:
+  - [v1.7.0](services/iaas/CHANGELOG.md#v170)
+    - **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.8` to `0.2.12`
+    - `v1api`:
+      - **Feature:** Add attribute `description` to model `CreateNetworkPayload`, `Network` and `PartialUpdateNetworkPayload`.
+      - **Feature:** Add attribute `createdAt` and `updatedAt` to model `CreateNicPayload`, `NIC`, `ServerNetwork`, `CreatePublicIPPayload`, `UpdatePublicIPPayload` and `PublicIp`.
+      - **Feature:** Add attribute `encrypted` to model `CreateSnapshotPayload` and `Snapshot`.
+      - **Feature:** Add attribute `vmMonitoring` to model `ServerAgent`.
+    - `v2api`:
+      - **Feature:** Add attribute `createdAt` and `updatedAt` to model `CreateNicPayload`, `NIC`, `ServerNetwork`, `CreatePublicIPPayload`, `UpdatePublicIPPayload` and `PublicIp`.
+      - **Feature:** Add attribute `encrypted` to model `CreateSnapshotPayload` and `Snapshot`.
+      - **Feature:** Add new model `DestinationPrefixList`
+      - **Feature:** Add `DestinationPrefixList` as a oneOf option in `RouteDestination`
+      - **Feature:** Add attribute `vmMonitoring` to model `ServerAgent`.
+    - `v2beta1api`:
+      - **Feature:** Add attribute `createdAt` and `updatedAt` to model `CreateNicPayload`, `NIC`, `ServerNetwork`, `CreatePublicIPPayload`, `UpdatePublicIPPayload` and `PublicIp`.
+      - **Feature:** Add new model `DestinationPrefixList`
+      - **Feature:** Add `DestinationPrefixList` as a oneOf option in `RouteDestination`
+      - **Feature:** Add attribute `vmMonitoring` to model `ServerAgent`.
 - `kms`:
   - [v0.1.0](services/kms/CHANGELOG.md#v010)
     - Initial onboarding of STACKIT Java SDK for STACKIT Key Management Service (KMS)
 - `objectstorage`:
+  - [v0.6.0](services/objectstorage/CHANGELOG.md#v060)
+    - `v1api`:
+      - **Feature:** New field `TrustPolicy` in `CreateCredentialsGroupPayload` model struct
+    - `v2api`:
+      - **Feature:** New field `TrustPolicy` in `CreateCredentialsGroupPayload` model struct
   - [v0.5.0](services/objectstorage/CHANGELOG.md#v050)
     - **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.8` to `0.2.12`
     - `v1api`:
@@ -33,6 +57,10 @@
       - **Feature:** Add new `ConflictError` model for responses with 409 status code
     - `v1betaapi`:
       - **Feature:** Add new `ConflictError` model for responses with 409 status code
+- `vpn`:
+  - [v0.1.0](services/vpn/CHANGELOG.md#v010)
+    - Initial onboarding of STACKIT Java SDK for STACKIT VPN service
+
 
 ## Release (2026-10-16)
 
@@ -369,4 +397,3 @@
   - Initial onboarding of STACKIT Java SDK for IaaS service
 - `resourcemanger`: [v0.1.0](services/resourcemanager/CHANGELOG.md#v010)
   - Initial onboarding of STACKIT Java SDK for Resourcemanager service
-

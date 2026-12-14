@@ -1,3 +1,9 @@
+## v0.6.0
+- `v1api`:
+  - **Feature:** New field `TrustPolicy` in `CreateCredentialsGroupPayload` model struct
+- `v2api`:
+  - **Feature:** New field `TrustPolicy` in `CreateCredentialsGroupPayload` model struct
+
 ## v0.5.0
 - **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.8` to `0.2.12`
 - `v1api`:

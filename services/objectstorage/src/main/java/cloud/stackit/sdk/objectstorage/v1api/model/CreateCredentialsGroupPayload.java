@@ -40,6 +40,11 @@ public class CreateCredentialsGroupPayload {
 	@javax.annotation.Nonnull
 	private String displayName;
 
+	public static final String SERIALIZED_NAME_TRUST_POLICY = "trustPolicy";
+
+	@SerializedName(SERIALIZED_NAME_TRUST_POLICY)
+	@javax.annotation.Nullable private Object trustPolicy;
+
 	public CreateCredentialsGroupPayload() {}
 
 	public CreateCredentialsGroupPayload displayName(@javax.annotation.Nonnull String displayName) {
@@ -59,6 +64,25 @@ public class CreateCredentialsGroupPayload {
 
 	public void setDisplayName(@javax.annotation.Nonnull String displayName) {
 		this.displayName = displayName;
+	}
+
+	public CreateCredentialsGroupPayload trustPolicy(
+			@javax.annotation.Nullable Object trustPolicy) {
+		this.trustPolicy = trustPolicy;
+		return this;
+	}
+
+	/**
+	 * Trust policy for cross-account access
+	 *
+	 * @return trustPolicy
+	 */
+	@javax.annotation.Nullable public Object getTrustPolicy() {
+		return trustPolicy;
+	}
+
+	public void setTrustPolicy(@javax.annotation.Nullable Object trustPolicy) {
+		this.trustPolicy = trustPolicy;
 	}
 
 	/**
@@ -116,6 +140,7 @@ public class CreateCredentialsGroupPayload {
 		CreateCredentialsGroupPayload createCredentialsGroupPayload =
 				(CreateCredentialsGroupPayload) o;
 		return Objects.equals(this.displayName, createCredentialsGroupPayload.displayName)
+				&& Objects.equals(this.trustPolicy, createCredentialsGroupPayload.trustPolicy)
 				&& Objects.equals(
 						this.additionalProperties,
 						createCredentialsGroupPayload.additionalProperties);
@@ -123,7 +148,7 @@ public class CreateCredentialsGroupPayload {
 
 	@Override
 	public int hashCode() {
-		return Objects.hash(displayName, additionalProperties);
+		return Objects.hash(displayName, trustPolicy, additionalProperties);
 	}
 
 	@Override
@@ -131,6 +156,7 @@ public class CreateCredentialsGroupPayload {
 		StringBuilder sb = new StringBuilder();
 		sb.append("class CreateCredentialsGroupPayload {\n");
 		sb.append("    displayName: ").append(toIndentedString(displayName)).append("\n");
+		sb.append("    trustPolicy: ").append(toIndentedString(trustPolicy)).append("\n");
 		sb.append("    additionalProperties: ")
 				.append(toIndentedString(additionalProperties))
 				.append("\n");
@@ -151,7 +177,7 @@ public class CreateCredentialsGroupPayload {
 
 	static {
 		// a set of all properties/fields (JSON key names)
-		openapiFields = new HashSet<String>(Arrays.asList("displayName"));
+		openapiFields = new HashSet<String>(Arrays.asList("displayName", "trustPolicy"));
 
 		// a set of required properties/fields (JSON key names)
 		openapiRequiredFields = new HashSet<String>(Arrays.asList("displayName"));
