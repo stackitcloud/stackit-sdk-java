@@ -74,6 +74,8 @@
   - [v0.2.2](services/serverupdate/CHANGELOG.md#v022)
     - **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.8` to `0.2.12`
 - `sfs`:
+  - [v0.6.1](services/sfs/CHANGELOG.md#v061)
+    - **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.12` to `0.2.13`
   - [v0.6.0](services/sfs/CHANGELOG.md#v060)
     - **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.8` to `0.2.12`
     - `v1api`:

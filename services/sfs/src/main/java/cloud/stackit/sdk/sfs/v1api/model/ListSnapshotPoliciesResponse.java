@@ -34,7 +34,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** ListSnapshotPoliciesResponse */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class ListSnapshotPoliciesResponse {
 	public static final String SERIALIZED_NAME_SNAPSHOT_POLICIES = "snapshotPolicies";
 

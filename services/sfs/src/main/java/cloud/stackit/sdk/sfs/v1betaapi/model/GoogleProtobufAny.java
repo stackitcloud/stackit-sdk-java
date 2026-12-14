@@ -35,7 +35,7 @@ import java.util.Objects;
  * Contains an arbitrary serialized message along with a @type that describes the type of the
  * serialized message.
  */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class GoogleProtobufAny {
 	public static final String SERIALIZED_NAME_AT_TYPE = "@type";
 
