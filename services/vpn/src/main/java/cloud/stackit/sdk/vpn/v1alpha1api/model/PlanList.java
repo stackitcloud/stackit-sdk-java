@@ -34,7 +34,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** PlanList */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class PlanList {
 	public static final String SERIALIZED_NAME_DEFAULT_PLAN_ID = "defaultPlanId";
 
