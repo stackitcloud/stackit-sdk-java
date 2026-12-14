@@ -60,6 +60,8 @@
     - **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.8` to `0.2.12`
     - **Feature:** The `members` attribute in the `CreateProjectPayload` model class is now optional (previously required) and therefore changed from `@javax.annotation.Nonnull` to `@javax.annotation.Nullable`
 - `serverbackup`:
+  - [v0.3.1](services/serverbackup/CHANGELOG.md#v031)
+    - **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.12` to `0.2.13`
   - [v0.3.0](services/serverbackup/CHANGELOG.md#v030)
     - `v1api`:
       - **Deprecated:** The API version `v1api` is deprecated and will be removed in future releases. Please migrate to `v2api`.
