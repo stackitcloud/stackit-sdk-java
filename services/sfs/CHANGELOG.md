@@ -1,3 +1,6 @@
+## v0.6.1
+- **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.12` to `0.2.13`
+
 ## v0.6.0
 - **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.8` to `0.2.12`
 - `v1api`:
