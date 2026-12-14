@@ -34,7 +34,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** ListPerformanceClassesResponse */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class ListPerformanceClassesResponse {
 	public static final String SERIALIZED_NAME_PERFORMANCE_CLASSES = "performanceClasses";
 

@@ -39,7 +39,7 @@ import java.util.Objects;
  * error code, error message, and error details. You can find out more about this error model and
  * how to work with it in the [API Design Guide](https://cloud.google.com/apis/design/errors).
  */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class Status {
 	public static final String SERIALIZED_NAME_CODE = "code";
 

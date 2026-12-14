@@ -35,7 +35,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** ShareExportPolicy */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class ShareExportPolicy {
 	public static final String SERIALIZED_NAME_CREATED_AT = "createdAt";
 
