@@ -1,6 +1,9 @@
 ## Release (2026-MM-DD)
 
 - `automation`:
+  - [v0.2.1](services/automation/CHANGELOG.md#v021)
+    - **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.12` to `0.2.13`
+    - **Internal:** Use discriminator for oneOf lookup and validation
   - [v0.2.0](services/automation/CHANGELOG.md#v020)
     - `v1api`:
       - Add new field `recoveryPointName` to `VolumeRecoveryPointManagementInput` model

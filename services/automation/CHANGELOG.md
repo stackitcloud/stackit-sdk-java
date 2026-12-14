@@ -1,3 +1,7 @@
+## v0.2.1
+- **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.12` to `0.2.13`
+- **Internal:** Use discriminator for oneOf lookup and validation
+
 ## v0.2.0
 - `v1api`:
   - Add new field `recoveryPointName` to `VolumeRecoveryPointManagementInput` model
