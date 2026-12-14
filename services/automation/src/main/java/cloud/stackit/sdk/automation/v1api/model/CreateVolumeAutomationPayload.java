@@ -34,7 +34,7 @@ import java.util.UUID;
 import org.openapitools.jackson.nullable.JsonNullable;
 
 /** CreateVolumeAutomationPayload */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class CreateVolumeAutomationPayload {
 	public static final String SERIALIZED_NAME_DESCRIPTION = "description";
 

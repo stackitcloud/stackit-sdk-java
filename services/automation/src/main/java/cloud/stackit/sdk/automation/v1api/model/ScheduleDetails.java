@@ -32,7 +32,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** ScheduleDetails */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class ScheduleDetails {
 	public static final String SERIALIZED_NAME_ID = "id";
 

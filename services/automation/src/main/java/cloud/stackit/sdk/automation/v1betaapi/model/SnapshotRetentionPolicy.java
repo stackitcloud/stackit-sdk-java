@@ -15,6 +15,7 @@ package cloud.stackit.sdk.automation.v1betaapi.model;
 import cloud.stackit.sdk.automation.v1betaapi.JSON;
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
 import com.google.gson.TypeAdapter;
 import com.google.gson.TypeAdapterFactory;
 import com.google.gson.reflect.TypeToken;
@@ -27,7 +28,7 @@ import java.util.Map;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class SnapshotRetentionPolicy extends AbstractOpenApiSchema {
 	private static final Logger log = Logger.getLogger(SnapshotRetentionPolicy.class.getName());
 
@@ -87,6 +88,40 @@ public class SnapshotRetentionPolicy extends AbstractOpenApiSchema {
 						public SnapshotRetentionPolicy read(JsonReader in) throws IOException {
 							Object deserialized = null;
 							JsonElement jsonElement = elementAdapter.read(in);
+
+							JsonObject jsonObject = jsonElement.getAsJsonObject();
+
+							// use discriminator value for faster oneOf lookup
+							SnapshotRetentionPolicy newSnapshotRetentionPolicy =
+									new SnapshotRetentionPolicy();
+							if (jsonObject.get("kind") == null) {
+								log.log(
+										Level.WARNING,
+										"Failed to lookup discriminator value for SnapshotRetentionPolicy as `kind` was not found in the payload or the payload is empty.");
+							} else {
+								// look up the discriminator value in the field `kind`
+								switch (jsonObject.get("kind").getAsString()) {
+									case "count":
+										deserialized =
+												adapterSnapshotRetentionPolicyCount.fromJsonTree(
+														jsonObject);
+										newSnapshotRetentionPolicy.setActualInstance(deserialized);
+										return newSnapshotRetentionPolicy;
+									case "indefinitely":
+										deserialized =
+												adapterSnapshotRetentionPolicyIndefinitely
+														.fromJsonTree(jsonObject);
+										newSnapshotRetentionPolicy.setActualInstance(deserialized);
+										return newSnapshotRetentionPolicy;
+									default:
+										log.log(
+												Level.WARNING,
+												String.format(
+														java.util.Locale.ROOT,
+														"Failed to lookup discriminator value `%s` for SnapshotRetentionPolicy. Possible values: count indefinitely",
+														jsonObject.get("kind").getAsString()));
+								}
+							}
 
 							int match = 0;
 							ArrayList<String> errorMessages = new ArrayList<>();
@@ -249,6 +284,37 @@ public class SnapshotRetentionPolicy extends AbstractOpenApiSchema {
 		// validate oneOf schemas one by one
 		int validCount = 0;
 		ArrayList<String> errorMessages = new ArrayList<>();
+		if (jsonElement.isJsonObject()) {
+			JsonObject jsonObject = jsonElement.getAsJsonObject();
+			JsonElement discriminatorElement = jsonObject.get("kind");
+			if (discriminatorElement != null && discriminatorElement.isJsonPrimitive()) {
+				String discriminatorValue = discriminatorElement.getAsString();
+				if ("count".equals(discriminatorValue)) {
+					try {
+						SnapshotRetentionPolicyCount.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'SnapshotRetentionPolicyCount'",
+								e);
+					}
+				}
+				if ("indefinitely".equals(discriminatorValue)) {
+					try {
+						SnapshotRetentionPolicyIndefinitely.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'SnapshotRetentionPolicyIndefinitely'",
+								e);
+					}
+				}
+			}
+		}
 		// validate the json string with SnapshotRetentionPolicyCount
 		try {
 			SnapshotRetentionPolicyCount.validateJsonElement(jsonElement);

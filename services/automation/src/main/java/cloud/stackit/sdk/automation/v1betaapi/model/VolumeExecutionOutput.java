@@ -34,7 +34,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** VolumeExecutionOutput */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class VolumeExecutionOutput {
 	public static final String SERIALIZED_NAME_STEPS = "steps";
 

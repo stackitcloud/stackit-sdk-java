@@ -33,7 +33,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** VolumeTemplateAutomationInput */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class VolumeTemplateAutomationInput {
 	/** Gets or Sets kind */
 	@JsonAdapter(KindEnum.Adapter.class)

@@ -15,6 +15,7 @@ package cloud.stackit.sdk.automation.v1betaapi.model;
 import cloud.stackit.sdk.automation.v1betaapi.JSON;
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
 import com.google.gson.TypeAdapter;
 import com.google.gson.TypeAdapterFactory;
 import com.google.gson.reflect.TypeToken;
@@ -27,7 +28,7 @@ import java.util.Map;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class VolumeOutputStepResult extends AbstractOpenApiSchema {
 	private static final Logger log = Logger.getLogger(VolumeOutputStepResult.class.getName());
 
@@ -78,6 +79,39 @@ public class VolumeOutputStepResult extends AbstractOpenApiSchema {
 						public VolumeOutputStepResult read(JsonReader in) throws IOException {
 							Object deserialized = null;
 							JsonElement jsonElement = elementAdapter.read(in);
+
+							JsonObject jsonObject = jsonElement.getAsJsonObject();
+
+							// use discriminator value for faster oneOf lookup
+							VolumeOutputStepResult newVolumeOutputStepResult =
+									new VolumeOutputStepResult();
+							if (jsonObject.get("kind") == null) {
+								log.log(
+										Level.WARNING,
+										"Failed to lookup discriminator value for VolumeOutputStepResult as `kind` was not found in the payload or the payload is empty.");
+							} else {
+								// look up the discriminator value in the field `kind`
+								switch (jsonObject.get("kind").getAsString()) {
+									case "CreateSnapshotsResult":
+										deserialized =
+												adapterCreateSnapshotsResult.fromJsonTree(
+														jsonObject);
+										newVolumeOutputStepResult.setActualInstance(deserialized);
+										return newVolumeOutputStepResult;
+									case "GetVolumeIDsResult":
+										deserialized =
+												adapterGetVolumeIDsResult.fromJsonTree(jsonObject);
+										newVolumeOutputStepResult.setActualInstance(deserialized);
+										return newVolumeOutputStepResult;
+									default:
+										log.log(
+												Level.WARNING,
+												String.format(
+														java.util.Locale.ROOT,
+														"Failed to lookup discriminator value `%s` for VolumeOutputStepResult. Possible values: CreateSnapshotsResult GetVolumeIDsResult",
+														jsonObject.get("kind").getAsString()));
+								}
+							}
 
 							int match = 0;
 							ArrayList<String> errorMessages = new ArrayList<>();
@@ -234,6 +268,37 @@ public class VolumeOutputStepResult extends AbstractOpenApiSchema {
 		// validate oneOf schemas one by one
 		int validCount = 0;
 		ArrayList<String> errorMessages = new ArrayList<>();
+		if (jsonElement.isJsonObject()) {
+			JsonObject jsonObject = jsonElement.getAsJsonObject();
+			JsonElement discriminatorElement = jsonObject.get("kind");
+			if (discriminatorElement != null && discriminatorElement.isJsonPrimitive()) {
+				String discriminatorValue = discriminatorElement.getAsString();
+				if ("CreateSnapshotsResult".equals(discriminatorValue)) {
+					try {
+						CreateSnapshotsResult.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'CreateSnapshotsResult'",
+								e);
+					}
+				}
+				if ("GetVolumeIDsResult".equals(discriminatorValue)) {
+					try {
+						GetVolumeIDsResult.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'GetVolumeIDsResult'",
+								e);
+					}
+				}
+			}
+		}
 		// validate the json string with GetVolumeIDsResult
 		try {
 			GetVolumeIDsResult.validateJsonElement(jsonElement);

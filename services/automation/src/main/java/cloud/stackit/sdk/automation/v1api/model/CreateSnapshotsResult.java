@@ -34,7 +34,7 @@ import java.util.Objects;
 import java.util.UUID;
 
 /** CreateSnapshotsResult */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class CreateSnapshotsResult {
 	public static final String SERIALIZED_NAME_CREATED_SNAPSHOT_I_DS = "createdSnapshotIDs";
 
