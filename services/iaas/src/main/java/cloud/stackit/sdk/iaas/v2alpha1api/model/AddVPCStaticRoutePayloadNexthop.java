@@ -15,6 +15,7 @@ package cloud.stackit.sdk.iaas.v2alpha1api.model;
 import cloud.stackit.sdk.iaas.v2alpha1api.JSON;
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
 import com.google.gson.TypeAdapter;
 import com.google.gson.TypeAdapterFactory;
 import com.google.gson.reflect.TypeToken;
@@ -27,7 +28,7 @@ import java.util.Map;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.19.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class AddVPCStaticRoutePayloadNexthop extends AbstractOpenApiSchema {
 	private static final Logger log =
 			Logger.getLogger(AddVPCStaticRoutePayloadNexthop.class.getName());
@@ -101,6 +102,50 @@ public class AddVPCStaticRoutePayloadNexthop extends AbstractOpenApiSchema {
 								throws IOException {
 							Object deserialized = null;
 							JsonElement jsonElement = elementAdapter.read(in);
+
+							JsonObject jsonObject = jsonElement.getAsJsonObject();
+
+							// use discriminator value for faster oneOf lookup
+							AddVPCStaticRoutePayloadNexthop newAddVPCStaticRoutePayloadNexthop =
+									new AddVPCStaticRoutePayloadNexthop();
+							if (jsonObject.get("type") == null) {
+								log.log(
+										Level.WARNING,
+										"Failed to lookup discriminator value for AddVPCStaticRoutePayloadNexthop as `type` was not found in the payload or the payload is empty.");
+							} else {
+								// look up the discriminator value in the field `type`
+								switch (jsonObject.get("type").getAsString()) {
+									case "blackhole":
+										deserialized =
+												adapterNexthopBlackhole.fromJsonTree(jsonObject);
+										newAddVPCStaticRoutePayloadNexthop.setActualInstance(
+												deserialized);
+										return newAddVPCStaticRoutePayloadNexthop;
+									case "internet":
+										deserialized =
+												adapterNexthopInternet.fromJsonTree(jsonObject);
+										newAddVPCStaticRoutePayloadNexthop.setActualInstance(
+												deserialized);
+										return newAddVPCStaticRoutePayloadNexthop;
+									case "ipv4":
+										deserialized = adapterNexthopIPv4.fromJsonTree(jsonObject);
+										newAddVPCStaticRoutePayloadNexthop.setActualInstance(
+												deserialized);
+										return newAddVPCStaticRoutePayloadNexthop;
+									case "ipv6":
+										deserialized = adapterNexthopIPv6.fromJsonTree(jsonObject);
+										newAddVPCStaticRoutePayloadNexthop.setActualInstance(
+												deserialized);
+										return newAddVPCStaticRoutePayloadNexthop;
+									default:
+										log.log(
+												Level.WARNING,
+												String.format(
+														java.util.Locale.ROOT,
+														"Failed to lookup discriminator value `%s` for AddVPCStaticRoutePayloadNexthop. Possible values: blackhole internet ipv4 ipv6",
+														jsonObject.get("type").getAsString()));
+								}
+							}
 
 							int match = 0;
 							ArrayList<String> errorMessages = new ArrayList<>();
@@ -279,6 +324,7 @@ public class AddVPCStaticRoutePayloadNexthop extends AbstractOpenApiSchema {
 	 * @return The actual instance of `NexthopIPv4`
 	 * @throws ClassCastException if the instance is not `NexthopIPv4`
 	 */
+	@SuppressWarnings("unchecked")
 	public NexthopIPv4 getNexthopIPv4() throws ClassCastException {
 		return (NexthopIPv4) super.getActualInstance();
 	}
@@ -290,6 +336,7 @@ public class AddVPCStaticRoutePayloadNexthop extends AbstractOpenApiSchema {
 	 * @return The actual instance of `NexthopIPv6`
 	 * @throws ClassCastException if the instance is not `NexthopIPv6`
 	 */
+	@SuppressWarnings("unchecked")
 	public NexthopIPv6 getNexthopIPv6() throws ClassCastException {
 		return (NexthopIPv6) super.getActualInstance();
 	}
@@ -301,6 +348,7 @@ public class AddVPCStaticRoutePayloadNexthop extends AbstractOpenApiSchema {
 	 * @return The actual instance of `NexthopInternet`
 	 * @throws ClassCastException if the instance is not `NexthopInternet`
 	 */
+	@SuppressWarnings("unchecked")
 	public NexthopInternet getNexthopInternet() throws ClassCastException {
 		return (NexthopInternet) super.getActualInstance();
 	}
@@ -312,6 +360,7 @@ public class AddVPCStaticRoutePayloadNexthop extends AbstractOpenApiSchema {
 	 * @return The actual instance of `NexthopBlackhole`
 	 * @throws ClassCastException if the instance is not `NexthopBlackhole`
 	 */
+	@SuppressWarnings("unchecked")
 	public NexthopBlackhole getNexthopBlackhole() throws ClassCastException {
 		return (NexthopBlackhole) super.getActualInstance();
 	}
@@ -327,6 +376,61 @@ public class AddVPCStaticRoutePayloadNexthop extends AbstractOpenApiSchema {
 		// validate oneOf schemas one by one
 		int validCount = 0;
 		ArrayList<String> errorMessages = new ArrayList<>();
+		if (jsonElement.isJsonObject()) {
+			JsonObject jsonObject = jsonElement.getAsJsonObject();
+			JsonElement discriminatorElement = jsonObject.get("type");
+			if (discriminatorElement != null && discriminatorElement.isJsonPrimitive()) {
+				String discriminatorValue = discriminatorElement.getAsString();
+				if ("blackhole".equals(discriminatorValue)) {
+					try {
+						NexthopBlackhole.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'NexthopBlackhole'",
+								e);
+					}
+				}
+				if ("internet".equals(discriminatorValue)) {
+					try {
+						NexthopInternet.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'NexthopInternet'",
+								e);
+					}
+				}
+				if ("ipv4".equals(discriminatorValue)) {
+					try {
+						NexthopIPv4.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'NexthopIPv4'",
+								e);
+					}
+				}
+				if ("ipv6".equals(discriminatorValue)) {
+					try {
+						NexthopIPv6.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'NexthopIPv6'",
+								e);
+					}
+				}
+			}
+		}
 		// validate the json string with NexthopIPv4
 		try {
 			NexthopIPv4.validateJsonElement(jsonElement);

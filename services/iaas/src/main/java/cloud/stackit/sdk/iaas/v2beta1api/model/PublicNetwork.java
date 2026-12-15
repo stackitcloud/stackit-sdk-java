@@ -32,7 +32,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** Public network. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class PublicNetwork {
 	public static final String SERIALIZED_NAME_CIDR = "cidr";
 
