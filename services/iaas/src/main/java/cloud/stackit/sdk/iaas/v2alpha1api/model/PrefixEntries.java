@@ -14,7 +14,9 @@ package cloud.stackit.sdk.iaas.v2alpha1api.model;
 
 import cloud.stackit.sdk.iaas.v2alpha1api.JSON;
 import com.google.gson.Gson;
+import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
+import com.google.gson.JsonNull;
 import com.google.gson.JsonObject;
 import com.google.gson.TypeAdapter;
 import com.google.gson.TypeAdapterFactory;
@@ -32,22 +34,23 @@ import java.util.Map;
 import java.util.Objects;
 
 /** Object containing all CIDR entries of a prefix list. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.19.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class PrefixEntries {
 	public static final String SERIALIZED_NAME_ENTRIES = "entries";
 
 	@SerializedName(SERIALIZED_NAME_ENTRIES)
 	@javax.annotation.Nonnull
-	private List<String> entries = new ArrayList<>();
+	private List<PrefixEntriesEntriesInner> entries = new ArrayList<>();
 
 	public PrefixEntries() {}
 
-	public PrefixEntries entries(@javax.annotation.Nonnull List<String> entries) {
+	public PrefixEntries entries(
+			@javax.annotation.Nonnull List<PrefixEntriesEntriesInner> entries) {
 		this.entries = entries;
 		return this;
 	}
 
-	public PrefixEntries addEntriesItem(String entriesItem) {
+	public PrefixEntries addEntriesItem(PrefixEntriesEntriesInner entriesItem) {
 		if (this.entries == null) {
 			this.entries = new ArrayList<>();
 		}
@@ -61,11 +64,11 @@ public class PrefixEntries {
 	 * @return entries
 	 */
 	@javax.annotation.Nonnull
-	public List<String> getEntries() {
+	public List<PrefixEntriesEntriesInner> getEntries() {
 		return entries;
 	}
 
-	public void setEntries(@javax.annotation.Nonnull List<String> entries) {
+	public void setEntries(@javax.annotation.Nonnull List<PrefixEntriesEntriesInner> entries) {
 		this.entries = entries;
 	}
 
@@ -148,10 +151,7 @@ public class PrefixEntries {
 	 * line).
 	 */
 	private String toIndentedString(Object o) {
-		if (o == null) {
-			return "null";
-		}
-		return o.toString().replace("\n", "\n    ");
+		return o == null ? "null" : o.toString().replace("\n", "\n    ");
 	}
 
 	public static HashSet<String> openapiFields;
@@ -195,16 +195,19 @@ public class PrefixEntries {
 			}
 		}
 		JsonObject jsonObj = jsonElement.getAsJsonObject();
-		// ensure the required json array is present
-		if (jsonObj.get("entries") == null) {
-			throw new IllegalArgumentException(
-					"Expected the field `linkedContent` to be an array in the JSON string but got `null`");
-		} else if (!jsonObj.get("entries").isJsonArray()) {
-			throw new IllegalArgumentException(
-					String.format(
-							java.util.Locale.ROOT,
-							"Expected the field `entries` to be an array in the JSON string but got `%s`",
-							jsonObj.get("entries").toString()));
+		if (jsonObj.get("entries") != null) {
+			if (!jsonObj.get("entries").isJsonArray()) {
+				throw new IllegalArgumentException(
+						String.format(
+								java.util.Locale.ROOT,
+								"Expected the field `entries` to be an array in the JSON string but got `%s`",
+								jsonObj.get("entries").toString()));
+			}
+			JsonArray jsonArrayentries = jsonObj.getAsJsonArray("entries");
+			// validate the required field `entries` (array)
+			for (int i = 0; i < jsonArrayentries.size(); i++) {
+				PrefixEntriesEntriesInner.validateJsonElement(jsonArrayentries.get(i));
+			}
 		}
 	}
 
@@ -240,7 +243,9 @@ public class PrefixEntries {
 												entry.getKey(), (Character) entry.getValue());
 									else {
 										JsonElement jsonElement = gson.toJsonTree(entry.getValue());
-										if (jsonElement.isJsonArray()) {
+										if (jsonElement.isJsonNull()) {
+											obj.add(entry.getKey(), JsonNull.INSTANCE);
+										} else if (jsonElement.isJsonArray()) {
 											obj.add(entry.getKey(), jsonElement.getAsJsonArray());
 										} else {
 											obj.add(entry.getKey(), jsonElement.getAsJsonObject());
