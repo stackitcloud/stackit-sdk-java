@@ -33,7 +33,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** IPv6 Classless Inter-Domain Routing (CIDR) Object. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class DestinationCIDRv6 {
 	/** Gets or Sets type */
 	@JsonAdapter(TypeEnum.Adapter.class)
@@ -270,14 +270,6 @@ public class DestinationCIDRv6 {
 							java.util.Locale.ROOT,
 							"Expected the field `type` to be a primitive type in the JSON string but got `%s`",
 							jsonObj.get("type").toString()));
-		}
-		// OVERRIDE: this if block fixes oneOf issues
-		if (!"cidrv6".equals(jsonObj.get("type").getAsString())) {
-			throw new IllegalArgumentException(
-					String.format(
-							java.util.Locale.ROOT,
-							"Expectd the field `type` to have value `cidrv6` but got `%s`",
-							jsonObj.get("type")));
 		}
 		// validate the required field `type`
 		TypeEnum.validateJsonElement(jsonObj.get("type"));
