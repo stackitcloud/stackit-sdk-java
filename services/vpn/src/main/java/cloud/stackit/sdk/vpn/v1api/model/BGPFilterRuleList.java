@@ -34,7 +34,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** Response wrapper for listing rules within a BGP filter. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class BGPFilterRuleList {
 	public static final String SERIALIZED_NAME_RULES = "rules";
 
