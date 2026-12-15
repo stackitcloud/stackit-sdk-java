@@ -36,7 +36,7 @@ import java.util.Objects;
  * addresses serve as next-hop identifiers and are used for BGP peering sessions and can be used in
  * Static Route-Based connectivity.
  */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class PeeringConfig {
 	public static final String SERIALIZED_NAME_LOCAL_ADDRESS = "localAddress";
 
