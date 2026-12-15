@@ -15,6 +15,7 @@ package cloud.stackit.sdk.iaas.v2alpha1api.model;
 import cloud.stackit.sdk.iaas.v2alpha1api.JSON;
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
 import com.google.gson.TypeAdapter;
 import com.google.gson.TypeAdapterFactory;
 import com.google.gson.reflect.TypeToken;
@@ -27,7 +28,7 @@ import java.util.Map;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.19.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class VPCNetworkRange extends AbstractOpenApiSchema {
 	private static final Logger log = Logger.getLogger(VPCNetworkRange.class.getName());
 
@@ -78,6 +79,37 @@ public class VPCNetworkRange extends AbstractOpenApiSchema {
 						public VPCNetworkRange read(JsonReader in) throws IOException {
 							Object deserialized = null;
 							JsonElement jsonElement = elementAdapter.read(in);
+
+							JsonObject jsonObject = jsonElement.getAsJsonObject();
+
+							// use discriminator value for faster oneOf lookup
+							VPCNetworkRange newVPCNetworkRange = new VPCNetworkRange();
+							if (jsonObject.get("ipVersion") == null) {
+								log.log(
+										Level.WARNING,
+										"Failed to lookup discriminator value for VPCNetworkRange as `ipVersion` was not found in the payload or the payload is empty.");
+							} else {
+								// look up the discriminator value in the field `ipVersion`
+								switch (jsonObject.get("ipVersion").getAsString()) {
+									case "ipv4":
+										deserialized =
+												adapterVPCNetworkRangeIPv4.fromJsonTree(jsonObject);
+										newVPCNetworkRange.setActualInstance(deserialized);
+										return newVPCNetworkRange;
+									case "ipv6":
+										deserialized =
+												adapterVPCNetworkRangeIPv6.fromJsonTree(jsonObject);
+										newVPCNetworkRange.setActualInstance(deserialized);
+										return newVPCNetworkRange;
+									default:
+										log.log(
+												Level.WARNING,
+												String.format(
+														java.util.Locale.ROOT,
+														"Failed to lookup discriminator value `%s` for VPCNetworkRange. Possible values: ipv4 ipv6",
+														jsonObject.get("ipVersion").getAsString()));
+								}
+							}
 
 							int match = 0;
 							ArrayList<String> errorMessages = new ArrayList<>();
@@ -206,6 +238,7 @@ public class VPCNetworkRange extends AbstractOpenApiSchema {
 	 * @return The actual instance of `VPCNetworkRangeIPv4`
 	 * @throws ClassCastException if the instance is not `VPCNetworkRangeIPv4`
 	 */
+	@SuppressWarnings("unchecked")
 	public VPCNetworkRangeIPv4 getVPCNetworkRangeIPv4() throws ClassCastException {
 		return (VPCNetworkRangeIPv4) super.getActualInstance();
 	}
@@ -217,6 +250,7 @@ public class VPCNetworkRange extends AbstractOpenApiSchema {
 	 * @return The actual instance of `VPCNetworkRangeIPv6`
 	 * @throws ClassCastException if the instance is not `VPCNetworkRangeIPv6`
 	 */
+	@SuppressWarnings("unchecked")
 	public VPCNetworkRangeIPv6 getVPCNetworkRangeIPv6() throws ClassCastException {
 		return (VPCNetworkRangeIPv6) super.getActualInstance();
 	}
@@ -231,6 +265,37 @@ public class VPCNetworkRange extends AbstractOpenApiSchema {
 		// validate oneOf schemas one by one
 		int validCount = 0;
 		ArrayList<String> errorMessages = new ArrayList<>();
+		if (jsonElement.isJsonObject()) {
+			JsonObject jsonObject = jsonElement.getAsJsonObject();
+			JsonElement discriminatorElement = jsonObject.get("ipVersion");
+			if (discriminatorElement != null && discriminatorElement.isJsonPrimitive()) {
+				String discriminatorValue = discriminatorElement.getAsString();
+				if ("ipv4".equals(discriminatorValue)) {
+					try {
+						VPCNetworkRangeIPv4.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'VPCNetworkRangeIPv4'",
+								e);
+					}
+				}
+				if ("ipv6".equals(discriminatorValue)) {
+					try {
+						VPCNetworkRangeIPv6.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'VPCNetworkRangeIPv6'",
+								e);
+					}
+				}
+			}
+		}
 		// validate the json string with VPCNetworkRangeIPv4
 		try {
 			VPCNetworkRangeIPv4.validateJsonElement(jsonElement);

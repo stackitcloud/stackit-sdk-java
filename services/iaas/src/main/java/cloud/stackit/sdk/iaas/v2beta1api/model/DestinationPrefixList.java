@@ -34,7 +34,7 @@ import java.util.Objects;
 import java.util.UUID;
 
 /** Prefix List destination reference object. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class DestinationPrefixList {
 	/** Gets or Sets type */
 	@JsonAdapter(TypeEnum.Adapter.class)

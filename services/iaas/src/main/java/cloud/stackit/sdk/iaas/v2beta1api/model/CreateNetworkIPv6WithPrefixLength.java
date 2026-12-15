@@ -34,7 +34,7 @@ import java.util.Objects;
 import java.util.UUID;
 
 /** The create request for an IPv6 network with a wanted prefix length. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class CreateNetworkIPv6WithPrefixLength {
 	public static final String SERIALIZED_NAME_NAMESERVERS = "nameservers";
 

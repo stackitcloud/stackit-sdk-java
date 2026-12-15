@@ -32,7 +32,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** Object that represents the request body for a routing table update. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class UpdateRoutingTableOfAreaPayload {
 	public static final String SERIALIZED_NAME_DESCRIPTION = "description";
 
