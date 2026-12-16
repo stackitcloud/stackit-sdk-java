@@ -31,6 +31,8 @@
       - **Feature:** Add `DestinationPrefixList` as a oneOf option in `RouteDestination`
       - **Feature:** Add attribute `vmMonitoring` to model `ServerAgent`.
 - `kms`:
+  - [v0.1.1](services/kms/CHANGELOG.md#v011)
+    - **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.12` to `0.2.13`
   - [v0.1.0](services/kms/CHANGELOG.md#v010)
     - Initial onboarding of STACKIT Java SDK for STACKIT Key Management Service (KMS)
 - `objectstorage`:
