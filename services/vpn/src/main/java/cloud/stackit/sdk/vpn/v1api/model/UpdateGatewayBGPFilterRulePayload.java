@@ -38,7 +38,7 @@ import java.util.UUID;
  * AND-combined. Rules within a filter are evaluated in &#39;sequence&#39; order; the first matching
  * rule decides the outcome (logical OR across rules). An implicit DENY follows the last rule.
  */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class UpdateGatewayBGPFilterRulePayload {
 	/** The action to take if the route matches all criteria. Case-sensitive. */
 	@JsonAdapter(ActionEnum.Adapter.class)
