@@ -32,7 +32,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** VerifyPayload */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class VerifyPayload {
 	public static final String SERIALIZED_NAME_DATA = "data";
 
