@@ -32,7 +32,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** Object that represents a server console URL. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class ServerConsoleUrl {
 	public static final String SERIALIZED_NAME_URL = "url";
 

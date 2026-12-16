@@ -37,7 +37,7 @@ import java.util.UUID;
  * An object representing a routing table. Filterable Fields: &#x60;dynamicRoutes&#x60;,
  * &#x60;systemRoutes&#x60;.
  */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class AddRoutingTableToAreaPayload {
 	public static final String SERIALIZED_NAME_CREATED_AT = "createdAt";
 

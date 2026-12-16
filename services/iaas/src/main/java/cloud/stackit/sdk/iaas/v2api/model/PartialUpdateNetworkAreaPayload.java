@@ -32,7 +32,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** Object that represents the network area update request. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class PartialUpdateNetworkAreaPayload {
 	public static final String SERIALIZED_NAME_LABELS = "labels";
 

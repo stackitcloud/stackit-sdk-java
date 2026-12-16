@@ -36,7 +36,7 @@ import java.util.UUID;
 /**
  * Share details of an Image. For requests ParentOrganization and Projects are mutually exclusive.
  */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class UpdateImageSharePayload {
 	public static final String SERIALIZED_NAME_PARENT_ORGANIZATION = "parentOrganization";
 

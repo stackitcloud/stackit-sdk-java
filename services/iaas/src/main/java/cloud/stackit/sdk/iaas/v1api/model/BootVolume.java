@@ -33,7 +33,7 @@ import java.util.Objects;
 import java.util.UUID;
 
 /** The boot device for the server. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class BootVolume {
 	public static final String SERIALIZED_NAME_DELETE_ON_TERMINATION = "deleteOnTermination";
 
