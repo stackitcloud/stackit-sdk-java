@@ -34,7 +34,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** The IPv4 properties of a network area. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class NetworkAreaIPv4 {
 	public static final String SERIALIZED_NAME_DEFAULT_NAMESERVERS = "defaultNameservers";
 
