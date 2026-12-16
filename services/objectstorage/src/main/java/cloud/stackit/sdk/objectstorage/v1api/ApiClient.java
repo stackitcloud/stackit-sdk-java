@@ -52,7 +52,7 @@ import okio.Okio;
 /** ApiClient class. */
 public class ApiClient {
 
-	protected String basePath = "https://object-storage.api.eu01.stackit.cloud";
+	protected String basePath = "https://object-storage.api.de02.stackit.cloud";
 	protected List<ServerConfiguration> servers =
 			new ArrayList<ServerConfiguration>(
 					Arrays.asList(
@@ -65,9 +65,11 @@ public class ApiClient {
 													"region",
 													new ServerVariable(
 															"No description provided",
-															"eu01.",
+															"de02.",
 															new HashSet<String>(
-																	Arrays.asList("eu01."))));
+																	Arrays.asList(
+																			"de02.", "eu01.",
+																			"eu02."))));
 										}
 									})));
 	protected Integer serverIndex = 0;
@@ -191,7 +193,7 @@ public class ApiClient {
 	/**
 	 * Set base path
 	 *
-	 * @param basePath Base path of the URL (e.g https://object-storage.api.eu01.stackit.cloud)
+	 * @param basePath Base path of the URL (e.g https://object-storage.api.de02.stackit.cloud)
 	 * @return An instance of ApiClient
 	 */
 	public ApiClient setBasePath(String basePath) {
