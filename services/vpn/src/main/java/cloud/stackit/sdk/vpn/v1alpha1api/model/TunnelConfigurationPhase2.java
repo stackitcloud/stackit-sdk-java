@@ -34,7 +34,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** TunnelConfigurationPhase2 */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class TunnelConfigurationPhase2 {
 	/** Gets or Sets dhGroups */
 	@JsonAdapter(DhGroupsEnum.Adapter.class)
