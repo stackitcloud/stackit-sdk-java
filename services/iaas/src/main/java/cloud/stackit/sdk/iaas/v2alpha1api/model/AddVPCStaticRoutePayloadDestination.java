@@ -15,6 +15,7 @@ package cloud.stackit.sdk.iaas.v2alpha1api.model;
 import cloud.stackit.sdk.iaas.v2alpha1api.JSON;
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
 import com.google.gson.TypeAdapter;
 import com.google.gson.TypeAdapterFactory;
 import com.google.gson.reflect.TypeToken;
@@ -27,7 +28,7 @@ import java.util.Map;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.19.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class AddVPCStaticRoutePayloadDestination extends AbstractOpenApiSchema {
 	private static final Logger log =
 			Logger.getLogger(AddVPCStaticRoutePayloadDestination.class.getName());
@@ -45,6 +46,8 @@ public class AddVPCStaticRoutePayloadDestination extends AbstractOpenApiSchema {
 					gson.getDelegateAdapter(this, TypeToken.get(DestinationCIDRv4.class));
 			final TypeAdapter<DestinationCIDRv6> adapterDestinationCIDRv6 =
 					gson.getDelegateAdapter(this, TypeToken.get(DestinationCIDRv6.class));
+			final TypeAdapter<DestinationPrefixList> adapterDestinationPrefixList =
+					gson.getDelegateAdapter(this, TypeToken.get(DestinationPrefixList.class));
 
 			return (TypeAdapter<T>)
 					new TypeAdapter<AddVPCStaticRoutePayloadDestination>() {
@@ -72,8 +75,16 @@ public class AddVPCStaticRoutePayloadDestination extends AbstractOpenApiSchema {
 								elementAdapter.write(out, element);
 								return;
 							}
+							// check if the actual instance is of the type `DestinationPrefixList`
+							if (value.getActualInstance() instanceof DestinationPrefixList) {
+								JsonElement element =
+										adapterDestinationPrefixList.toJsonTree(
+												(DestinationPrefixList) value.getActualInstance());
+								elementAdapter.write(out, element);
+								return;
+							}
 							throw new IOException(
-									"Failed to serialize as the type doesn't match oneOf schemas: DestinationCIDRv4, DestinationCIDRv6");
+									"Failed to serialize as the type doesn't match oneOf schemas: DestinationCIDRv4, DestinationCIDRv6, DestinationPrefixList");
 						}
 
 						@Override
@@ -81,6 +92,48 @@ public class AddVPCStaticRoutePayloadDestination extends AbstractOpenApiSchema {
 								throws IOException {
 							Object deserialized = null;
 							JsonElement jsonElement = elementAdapter.read(in);
+
+							JsonObject jsonObject = jsonElement.getAsJsonObject();
+
+							// use discriminator value for faster oneOf lookup
+							AddVPCStaticRoutePayloadDestination
+									newAddVPCStaticRoutePayloadDestination =
+											new AddVPCStaticRoutePayloadDestination();
+							if (jsonObject.get("type") == null) {
+								log.log(
+										Level.WARNING,
+										"Failed to lookup discriminator value for AddVPCStaticRoutePayloadDestination as `type` was not found in the payload or the payload is empty.");
+							} else {
+								// look up the discriminator value in the field `type`
+								switch (jsonObject.get("type").getAsString()) {
+									case "cidrv4":
+										deserialized =
+												adapterDestinationCIDRv4.fromJsonTree(jsonObject);
+										newAddVPCStaticRoutePayloadDestination.setActualInstance(
+												deserialized);
+										return newAddVPCStaticRoutePayloadDestination;
+									case "cidrv6":
+										deserialized =
+												adapterDestinationCIDRv6.fromJsonTree(jsonObject);
+										newAddVPCStaticRoutePayloadDestination.setActualInstance(
+												deserialized);
+										return newAddVPCStaticRoutePayloadDestination;
+									case "prefixlist":
+										deserialized =
+												adapterDestinationPrefixList.fromJsonTree(
+														jsonObject);
+										newAddVPCStaticRoutePayloadDestination.setActualInstance(
+												deserialized);
+										return newAddVPCStaticRoutePayloadDestination;
+									default:
+										log.log(
+												Level.WARNING,
+												String.format(
+														java.util.Locale.ROOT,
+														"Failed to lookup discriminator value `%s` for AddVPCStaticRoutePayloadDestination. Possible values: cidrv4 cidrv6 prefixlist",
+														jsonObject.get("type").getAsString()));
+								}
+							}
 
 							int match = 0;
 							ArrayList<String> errorMessages = new ArrayList<>();
@@ -128,6 +181,27 @@ public class AddVPCStaticRoutePayloadDestination extends AbstractOpenApiSchema {
 										"Input data does not match schema 'DestinationCIDRv6'",
 										e);
 							}
+							// deserialize DestinationPrefixList
+							try {
+								// validate the JSON object to see if any exception is thrown
+								DestinationPrefixList.validateJsonElement(jsonElement);
+								actualAdapter = adapterDestinationPrefixList;
+								match++;
+								log.log(
+										Level.FINER,
+										"Input data matches schema 'DestinationPrefixList'");
+							} catch (Exception e) {
+								// deserialization failed, continue
+								errorMessages.add(
+										String.format(
+												java.util.Locale.ROOT,
+												"Deserialization for DestinationPrefixList failed with `%s`.",
+												e.getMessage()));
+								log.log(
+										Level.FINER,
+										"Input data does not match schema 'DestinationPrefixList'",
+										e);
+							}
 
 							if (match == 1) {
 								AddVPCStaticRoutePayloadDestination ret =
@@ -163,6 +237,7 @@ public class AddVPCStaticRoutePayloadDestination extends AbstractOpenApiSchema {
 	static {
 		schemas.put("DestinationCIDRv4", DestinationCIDRv4.class);
 		schemas.put("DestinationCIDRv6", DestinationCIDRv6.class);
+		schemas.put("DestinationPrefixList", DestinationPrefixList.class);
 	}
 
 	@Override
@@ -172,7 +247,7 @@ public class AddVPCStaticRoutePayloadDestination extends AbstractOpenApiSchema {
 
 	/**
 	 * Set the instance that matches the oneOf child schema, check the instance parameter is valid
-	 * against the oneOf child schemas: DestinationCIDRv4, DestinationCIDRv6
+	 * against the oneOf child schemas: DestinationCIDRv4, DestinationCIDRv6, DestinationPrefixList
 	 *
 	 * <p>It could be an instance of the 'oneOf' schemas.
 	 */
@@ -188,14 +263,20 @@ public class AddVPCStaticRoutePayloadDestination extends AbstractOpenApiSchema {
 			return;
 		}
 
+		if (instance instanceof DestinationPrefixList) {
+			super.setActualInstance(instance);
+			return;
+		}
+
 		throw new RuntimeException(
-				"Invalid instance type. Must be DestinationCIDRv4, DestinationCIDRv6");
+				"Invalid instance type. Must be DestinationCIDRv4, DestinationCIDRv6, DestinationPrefixList");
 	}
 
 	/**
-	 * Get the actual instance, which can be the following: DestinationCIDRv4, DestinationCIDRv6
+	 * Get the actual instance, which can be the following: DestinationCIDRv4, DestinationCIDRv6,
+	 * DestinationPrefixList
 	 *
-	 * @return The actual instance (DestinationCIDRv4, DestinationCIDRv6)
+	 * @return The actual instance (DestinationCIDRv4, DestinationCIDRv6, DestinationPrefixList)
 	 */
 	@SuppressWarnings("unchecked")
 	@Override
@@ -210,6 +291,7 @@ public class AddVPCStaticRoutePayloadDestination extends AbstractOpenApiSchema {
 	 * @return The actual instance of `DestinationCIDRv4`
 	 * @throws ClassCastException if the instance is not `DestinationCIDRv4`
 	 */
+	@SuppressWarnings("unchecked")
 	public DestinationCIDRv4 getDestinationCIDRv4() throws ClassCastException {
 		return (DestinationCIDRv4) super.getActualInstance();
 	}
@@ -221,8 +303,21 @@ public class AddVPCStaticRoutePayloadDestination extends AbstractOpenApiSchema {
 	 * @return The actual instance of `DestinationCIDRv6`
 	 * @throws ClassCastException if the instance is not `DestinationCIDRv6`
 	 */
+	@SuppressWarnings("unchecked")
 	public DestinationCIDRv6 getDestinationCIDRv6() throws ClassCastException {
 		return (DestinationCIDRv6) super.getActualInstance();
+	}
+
+	/**
+	 * Get the actual instance of `DestinationPrefixList`. If the actual instance is not
+	 * `DestinationPrefixList`, the ClassCastException will be thrown.
+	 *
+	 * @return The actual instance of `DestinationPrefixList`
+	 * @throws ClassCastException if the instance is not `DestinationPrefixList`
+	 */
+	@SuppressWarnings("unchecked")
+	public DestinationPrefixList getDestinationPrefixList() throws ClassCastException {
+		return (DestinationPrefixList) super.getActualInstance();
 	}
 
 	/**
@@ -236,6 +331,49 @@ public class AddVPCStaticRoutePayloadDestination extends AbstractOpenApiSchema {
 		// validate oneOf schemas one by one
 		int validCount = 0;
 		ArrayList<String> errorMessages = new ArrayList<>();
+		if (jsonElement.isJsonObject()) {
+			JsonObject jsonObject = jsonElement.getAsJsonObject();
+			JsonElement discriminatorElement = jsonObject.get("type");
+			if (discriminatorElement != null && discriminatorElement.isJsonPrimitive()) {
+				String discriminatorValue = discriminatorElement.getAsString();
+				if ("cidrv4".equals(discriminatorValue)) {
+					try {
+						DestinationCIDRv4.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'DestinationCIDRv4'",
+								e);
+					}
+				}
+				if ("cidrv6".equals(discriminatorValue)) {
+					try {
+						DestinationCIDRv6.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'DestinationCIDRv6'",
+								e);
+					}
+				}
+				if ("prefixlist".equals(discriminatorValue)) {
+					try {
+						DestinationPrefixList.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'DestinationPrefixList'",
+								e);
+					}
+				}
+			}
+		}
 		// validate the json string with DestinationCIDRv4
 		try {
 			DestinationCIDRv4.validateJsonElement(jsonElement);
@@ -260,11 +398,23 @@ public class AddVPCStaticRoutePayloadDestination extends AbstractOpenApiSchema {
 							e.getMessage()));
 			// continue to the next one
 		}
+		// validate the json string with DestinationPrefixList
+		try {
+			DestinationPrefixList.validateJsonElement(jsonElement);
+			validCount++;
+		} catch (Exception e) {
+			errorMessages.add(
+					String.format(
+							java.util.Locale.ROOT,
+							"Deserialization for DestinationPrefixList failed with `%s`.",
+							e.getMessage()));
+			// continue to the next one
+		}
 		if (validCount != 1) {
 			throw new IOException(
 					String.format(
 							java.util.Locale.ROOT,
-							"The JSON string is invalid for AddVPCStaticRoutePayloadDestination with oneOf schemas: DestinationCIDRv4, DestinationCIDRv6. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s",
+							"The JSON string is invalid for AddVPCStaticRoutePayloadDestination with oneOf schemas: DestinationCIDRv4, DestinationCIDRv6, DestinationPrefixList. %d class(es) match the result, expected 1. Detailed failure message for oneOf schemas: %s. JSON: %s",
 							validCount,
 							errorMessages,
 							jsonElement.toString()));
