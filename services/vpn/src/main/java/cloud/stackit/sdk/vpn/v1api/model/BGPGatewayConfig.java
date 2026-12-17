@@ -33,7 +33,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** BGP configuration effects all connections. (only for routingMode&#x3D;BGP_ROUTE_BASED) */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class BGPGatewayConfig {
 	public static final String SERIALIZED_NAME_LOCAL_ASN = "localAsn";
 
