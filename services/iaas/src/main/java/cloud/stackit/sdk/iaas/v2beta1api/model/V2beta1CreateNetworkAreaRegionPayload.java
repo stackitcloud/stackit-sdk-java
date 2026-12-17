@@ -32,7 +32,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** The basic properties of a regional network area. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class V2beta1CreateNetworkAreaRegionPayload {
 	public static final String SERIALIZED_NAME_IPV4 = "ipv4";
 
