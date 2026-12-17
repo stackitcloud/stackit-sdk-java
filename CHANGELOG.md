@@ -87,6 +87,8 @@
     - `v1betaapi`:
       - **Feature:** Add new `ConflictError` model for responses with 409 status code
 - `vpn`:
+  - [v0.1.1](services/vpn/CHANGELOG.md#v011)
+    - **Dependencies:** Bump `org.openapitools:jackson-databind-nullable` from `0.2.12` to `0.2.13`
   - [v0.1.0](services/vpn/CHANGELOG.md#v010)
     - Initial onboarding of STACKIT Java SDK for STACKIT VPN service
 
