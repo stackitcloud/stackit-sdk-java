@@ -29,7 +29,7 @@ import java.util.UUID;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.19.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class AnyRouteSourceId extends AbstractOpenApiSchema {
 	private static final Logger log = Logger.getLogger(AnyRouteSourceId.class.getName());
 
