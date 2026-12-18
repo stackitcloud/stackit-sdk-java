@@ -16,6 +16,7 @@ import cloud.stackit.sdk.alb.v2api.JSON;
 import com.google.gson.Gson;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
+import com.google.gson.JsonNull;
 import com.google.gson.JsonObject;
 import com.google.gson.TypeAdapter;
 import com.google.gson.TypeAdapterFactory;
@@ -33,7 +34,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** UpdateTargetPoolPayload */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.19.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class UpdateTargetPoolPayload {
 	public static final String SERIALIZED_NAME_ACTIVE_HEALTH_CHECK = "activeHealthCheck";
 
@@ -133,7 +134,8 @@ public class UpdateTargetPoolPayload {
 	}
 
 	/**
-	 * List of all targets which will be used in the pool. Limited to 250.
+	 * List of all targets which will be used in the pool. Limited to 250 per pool and 5000 in total
+	 * across all target pools.
 	 *
 	 * @return targets
 	 */
@@ -254,10 +256,7 @@ public class UpdateTargetPoolPayload {
 	 * line).
 	 */
 	private String toIndentedString(Object o) {
-		if (o == null) {
-			return "null";
-		}
-		return o.toString().replace("\n", "\n    ");
+		return o == null ? "null" : o.toString().replace("\n", "\n    ");
 	}
 
 	public static HashSet<String> openapiFields;
@@ -364,7 +363,9 @@ public class UpdateTargetPoolPayload {
 												entry.getKey(), (Character) entry.getValue());
 									else {
 										JsonElement jsonElement = gson.toJsonTree(entry.getValue());
-										if (jsonElement.isJsonArray()) {
+										if (jsonElement.isJsonNull()) {
+											obj.add(entry.getKey(), JsonNull.INSTANCE);
+										} else if (jsonElement.isJsonArray()) {
 											obj.add(entry.getKey(), jsonElement.getAsJsonArray());
 										} else {
 											obj.add(entry.getKey(), jsonElement.getAsJsonObject());
