@@ -154,7 +154,9 @@ public class CreateWrappingKeyPayload {
 
 	/**
 	 * The underlying system that is responsible for protecting the key material. Possible values
-	 * are \&quot;software\&quot; or \&quot;hsm\&quot;
+	 * are \&quot;software\&quot; or \&quot;hsm\&quot;. ⚠️ Note: Protection value &#39;hsm&#39; is
+	 * in private preview. Supplying this object is only permitted for enabled accounts. If your
+	 * account does not have access, the request will be rejected.
 	 *
 	 * @return protection
 	 */
