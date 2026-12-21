@@ -33,7 +33,7 @@ import java.util.Objects;
 import java.util.UUID;
 
 /** Object that represents a Volume attachment to a server. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class AddVolumeToServerPayload {
 	public static final String SERIALIZED_NAME_DELETE_ON_TERMINATION = "deleteOnTermination";
 
