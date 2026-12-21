@@ -31,9 +31,10 @@ import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 import java.util.UUID;
+import org.openapitools.jackson.nullable.JsonNullable;
 
 /** Object that represents the request body for a network update. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class PartialUpdateNetworkPayload {
 	public static final String SERIALIZED_NAME_DESCRIPTION = "description";
 
@@ -83,7 +84,8 @@ public class PartialUpdateNetworkPayload {
 	}
 
 	/**
-	 * Description Object. Allows string up to 255 Characters.
+	 * Description Object. Allows string up to 255 Characters. If &#39;null&#39; or an empty string
+	 * is sent, the description will be removed.
 	 *
 	 * @return description
 	 */
@@ -302,6 +304,15 @@ public class PartialUpdateNetworkPayload {
 						partialUpdateNetworkPayload.additionalProperties);
 	}
 
+	private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
+		return a == b
+				|| (a != null
+						&& b != null
+						&& a.isPresent()
+						&& b.isPresent()
+						&& Objects.deepEquals(a.get(), b.get()));
+	}
+
 	@Override
 	public int hashCode() {
 		return Objects.hash(
@@ -314,6 +325,13 @@ public class PartialUpdateNetworkPayload {
 				routed,
 				routingTableId,
 				additionalProperties);
+	}
+
+	private static <T> int hashCodeNullable(JsonNullable<T> a) {
+		if (a == null) {
+			return 1;
+		}
+		return a.isPresent() ? Arrays.deepHashCode(new Object[] {a.get()}) : 31;
 	}
 
 	@Override

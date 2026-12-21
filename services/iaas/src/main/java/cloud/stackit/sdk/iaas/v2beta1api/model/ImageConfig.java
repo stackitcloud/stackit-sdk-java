@@ -33,7 +33,7 @@ import java.util.Objects;
 import org.openapitools.jackson.nullable.JsonNullable;
 
 /** Properties to set hardware and scheduling settings for an Image. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class ImageConfig {
 	public static final String SERIALIZED_NAME_ARCHITECTURE = "architecture";
 

@@ -33,7 +33,7 @@ import java.util.Objects;
 import java.util.UUID;
 
 /** The source object of a boot volume. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class BootVolumeSource {
 	public static final String SERIALIZED_NAME_ID = "id";
 

@@ -15,6 +15,7 @@ package cloud.stackit.sdk.iaas.v2beta1api.model;
 import cloud.stackit.sdk.iaas.v2beta1api.JSON;
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
 import com.google.gson.TypeAdapter;
 import com.google.gson.TypeAdapterFactory;
 import com.google.gson.reflect.TypeToken;
@@ -27,7 +28,7 @@ import java.util.Map;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class RouteDestination extends AbstractOpenApiSchema {
 	private static final Logger log = Logger.getLogger(RouteDestination.class.getName());
 
@@ -88,6 +89,43 @@ public class RouteDestination extends AbstractOpenApiSchema {
 						public RouteDestination read(JsonReader in) throws IOException {
 							Object deserialized = null;
 							JsonElement jsonElement = elementAdapter.read(in);
+
+							JsonObject jsonObject = jsonElement.getAsJsonObject();
+
+							// use discriminator value for faster oneOf lookup
+							RouteDestination newRouteDestination = new RouteDestination();
+							if (jsonObject.get("type") == null) {
+								log.log(
+										Level.WARNING,
+										"Failed to lookup discriminator value for RouteDestination as `type` was not found in the payload or the payload is empty.");
+							} else {
+								// look up the discriminator value in the field `type`
+								switch (jsonObject.get("type").getAsString()) {
+									case "cidrv4":
+										deserialized =
+												adapterDestinationCIDRv4.fromJsonTree(jsonObject);
+										newRouteDestination.setActualInstance(deserialized);
+										return newRouteDestination;
+									case "cidrv6":
+										deserialized =
+												adapterDestinationCIDRv6.fromJsonTree(jsonObject);
+										newRouteDestination.setActualInstance(deserialized);
+										return newRouteDestination;
+									case "prefixlist":
+										deserialized =
+												adapterDestinationPrefixList.fromJsonTree(
+														jsonObject);
+										newRouteDestination.setActualInstance(deserialized);
+										return newRouteDestination;
+									default:
+										log.log(
+												Level.WARNING,
+												String.format(
+														java.util.Locale.ROOT,
+														"Failed to lookup discriminator value `%s` for RouteDestination. Possible values: cidrv4 cidrv6 prefixlist",
+														jsonObject.get("type").getAsString()));
+								}
+							}
 
 							int match = 0;
 							ArrayList<String> errorMessages = new ArrayList<>();
@@ -283,6 +321,49 @@ public class RouteDestination extends AbstractOpenApiSchema {
 		// validate oneOf schemas one by one
 		int validCount = 0;
 		ArrayList<String> errorMessages = new ArrayList<>();
+		if (jsonElement.isJsonObject()) {
+			JsonObject jsonObject = jsonElement.getAsJsonObject();
+			JsonElement discriminatorElement = jsonObject.get("type");
+			if (discriminatorElement != null && discriminatorElement.isJsonPrimitive()) {
+				String discriminatorValue = discriminatorElement.getAsString();
+				if ("cidrv4".equals(discriminatorValue)) {
+					try {
+						DestinationCIDRv4.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'DestinationCIDRv4'",
+								e);
+					}
+				}
+				if ("cidrv6".equals(discriminatorValue)) {
+					try {
+						DestinationCIDRv6.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'DestinationCIDRv6'",
+								e);
+					}
+				}
+				if ("prefixlist".equals(discriminatorValue)) {
+					try {
+						DestinationPrefixList.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'DestinationPrefixList'",
+								e);
+					}
+				}
+			}
+		}
 		// validate the json string with DestinationCIDRv4
 		try {
 			DestinationCIDRv4.validateJsonElement(jsonElement);
