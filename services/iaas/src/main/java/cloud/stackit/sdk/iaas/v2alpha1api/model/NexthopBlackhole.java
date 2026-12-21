@@ -15,6 +15,7 @@ package cloud.stackit.sdk.iaas.v2alpha1api.model;
 import cloud.stackit.sdk.iaas.v2alpha1api.JSON;
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
+import com.google.gson.JsonNull;
 import com.google.gson.JsonObject;
 import com.google.gson.TypeAdapter;
 import com.google.gson.TypeAdapterFactory;
@@ -32,7 +33,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** Object that represents a blackhole route. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.19.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class NexthopBlackhole {
 	/** Gets or Sets type */
 	@JsonAdapter(TypeEnum.Adapter.class)
@@ -191,10 +192,7 @@ public class NexthopBlackhole {
 	 * line).
 	 */
 	private String toIndentedString(Object o) {
-		if (o == null) {
-			return "null";
-		}
-		return o.toString().replace("\n", "\n    ");
+		return o == null ? "null" : o.toString().replace("\n", "\n    ");
 	}
 
 	public static HashSet<String> openapiFields;
@@ -245,14 +243,6 @@ public class NexthopBlackhole {
 							"Expected the field `type` to be a primitive type in the JSON string but got `%s`",
 							jsonObj.get("type").toString()));
 		}
-		// OVERRIDE: this if block fixes oneOf issues
-		if (!"blackhole".equals(jsonObj.get("type").getAsString())) {
-			throw new IllegalArgumentException(
-					String.format(
-							java.util.Locale.ROOT,
-							"Expectd the field `type` to have value `blackhole` but got `%s`",
-							jsonObj.get("type")));
-		}
 		// validate the required field `type`
 		TypeEnum.validateJsonElement(jsonObj.get("type"));
 	}
@@ -290,7 +280,9 @@ public class NexthopBlackhole {
 												entry.getKey(), (Character) entry.getValue());
 									else {
 										JsonElement jsonElement = gson.toJsonTree(entry.getValue());
-										if (jsonElement.isJsonArray()) {
+										if (jsonElement.isJsonNull()) {
+											obj.add(entry.getKey(), JsonNull.INSTANCE);
+										} else if (jsonElement.isJsonArray()) {
 											obj.add(entry.getKey(), jsonElement.getAsJsonArray());
 										} else {
 											obj.add(entry.getKey(), jsonElement.getAsJsonObject());

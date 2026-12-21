@@ -34,7 +34,7 @@ import java.util.Objects;
 import org.openapitools.jackson.nullable.JsonNullable;
 
 /** The config object for a IPv6 network update. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class UpdateNetworkIPv6Body {
 	public static final String SERIALIZED_NAME_GATEWAY = "gateway";
 
