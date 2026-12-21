@@ -15,6 +15,7 @@ package cloud.stackit.sdk.iaas.v2alpha1api.model;
 import cloud.stackit.sdk.iaas.v2alpha1api.JSON;
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
 import com.google.gson.TypeAdapter;
 import com.google.gson.TypeAdapterFactory;
 import com.google.gson.reflect.TypeToken;
@@ -27,7 +28,7 @@ import java.util.Map;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.19.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class CreateVPCNetworkRangePayload extends AbstractOpenApiSchema {
 	private static final Logger log =
 			Logger.getLogger(CreateVPCNetworkRangePayload.class.getName());
@@ -71,6 +72,35 @@ public class CreateVPCNetworkRangePayload extends AbstractOpenApiSchema {
 						public CreateVPCNetworkRangePayload read(JsonReader in) throws IOException {
 							Object deserialized = null;
 							JsonElement jsonElement = elementAdapter.read(in);
+
+							JsonObject jsonObject = jsonElement.getAsJsonObject();
+
+							// use discriminator value for faster oneOf lookup
+							CreateVPCNetworkRangePayload newCreateVPCNetworkRangePayload =
+									new CreateVPCNetworkRangePayload();
+							if (jsonObject.get("ipVersion") == null) {
+								log.log(
+										Level.WARNING,
+										"Failed to lookup discriminator value for CreateVPCNetworkRangePayload as `ipVersion` was not found in the payload or the payload is empty.");
+							} else {
+								// look up the discriminator value in the field `ipVersion`
+								switch (jsonObject.get("ipVersion").getAsString()) {
+									case "ipv4":
+										deserialized =
+												adapterNetworkRangeIPv4Request.fromJsonTree(
+														jsonObject);
+										newCreateVPCNetworkRangePayload.setActualInstance(
+												deserialized);
+										return newCreateVPCNetworkRangePayload;
+									default:
+										log.log(
+												Level.WARNING,
+												String.format(
+														java.util.Locale.ROOT,
+														"Failed to lookup discriminator value `%s` for CreateVPCNetworkRangePayload. Possible values: ipv4",
+														jsonObject.get("ipVersion").getAsString()));
+								}
+							}
 
 							int match = 0;
 							ArrayList<String> errorMessages = new ArrayList<>();
@@ -172,6 +202,7 @@ public class CreateVPCNetworkRangePayload extends AbstractOpenApiSchema {
 	 * @return The actual instance of `NetworkRangeIPv4Request`
 	 * @throws ClassCastException if the instance is not `NetworkRangeIPv4Request`
 	 */
+	@SuppressWarnings("unchecked")
 	public NetworkRangeIPv4Request getNetworkRangeIPv4Request() throws ClassCastException {
 		return (NetworkRangeIPv4Request) super.getActualInstance();
 	}
@@ -187,6 +218,25 @@ public class CreateVPCNetworkRangePayload extends AbstractOpenApiSchema {
 		// validate oneOf schemas one by one
 		int validCount = 0;
 		ArrayList<String> errorMessages = new ArrayList<>();
+		if (jsonElement.isJsonObject()) {
+			JsonObject jsonObject = jsonElement.getAsJsonObject();
+			JsonElement discriminatorElement = jsonObject.get("ipVersion");
+			if (discriminatorElement != null && discriminatorElement.isJsonPrimitive()) {
+				String discriminatorValue = discriminatorElement.getAsString();
+				if ("ipv4".equals(discriminatorValue)) {
+					try {
+						NetworkRangeIPv4Request.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'NetworkRangeIPv4Request'",
+								e);
+					}
+				}
+			}
+		}
 		// validate the json string with NetworkRangeIPv4Request
 		try {
 			NetworkRangeIPv4Request.validateJsonElement(jsonElement);

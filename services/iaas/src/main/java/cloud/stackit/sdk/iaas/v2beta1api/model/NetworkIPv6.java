@@ -35,7 +35,7 @@ import java.util.UUID;
 import org.openapitools.jackson.nullable.JsonNullable;
 
 /** Object that represents the IPv6 part of a network. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class NetworkIPv6 {
 	public static final String SERIALIZED_NAME_GATEWAY = "gateway";
 
