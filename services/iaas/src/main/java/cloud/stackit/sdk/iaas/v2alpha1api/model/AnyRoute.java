@@ -15,6 +15,7 @@ package cloud.stackit.sdk.iaas.v2alpha1api.model;
 import cloud.stackit.sdk.iaas.v2alpha1api.JSON;
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
 import com.google.gson.TypeAdapter;
 import com.google.gson.TypeAdapterFactory;
 import com.google.gson.reflect.TypeToken;
@@ -27,7 +28,7 @@ import java.util.Map;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.19.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class AnyRoute extends AbstractOpenApiSchema {
 	private static final Logger log = Logger.getLogger(AnyRoute.class.getName());
 
@@ -97,6 +98,47 @@ public class AnyRoute extends AbstractOpenApiSchema {
 						public AnyRoute read(JsonReader in) throws IOException {
 							Object deserialized = null;
 							JsonElement jsonElement = elementAdapter.read(in);
+
+							JsonObject jsonObject = jsonElement.getAsJsonObject();
+
+							// use discriminator value for faster oneOf lookup
+							AnyRoute newAnyRoute = new AnyRoute();
+							if (jsonObject.get("type") == null) {
+								log.log(
+										Level.WARNING,
+										"Failed to lookup discriminator value for AnyRoute as `type` was not found in the payload or the payload is empty.");
+							} else {
+								// look up the discriminator value in the field `type`
+								switch (jsonObject.get("type").getAsString()) {
+									case "dynamic":
+										deserialized =
+												adapterAnyRouteDynamic.fromJsonTree(jsonObject);
+										newAnyRoute.setActualInstance(deserialized);
+										return newAnyRoute;
+									case "service":
+										deserialized =
+												adapterAnyRouteService.fromJsonTree(jsonObject);
+										newAnyRoute.setActualInstance(deserialized);
+										return newAnyRoute;
+									case "static":
+										deserialized =
+												adapterAnyRouteStatic.fromJsonTree(jsonObject);
+										newAnyRoute.setActualInstance(deserialized);
+										return newAnyRoute;
+									case "system":
+										deserialized =
+												adapterAnyRouteSystem.fromJsonTree(jsonObject);
+										newAnyRoute.setActualInstance(deserialized);
+										return newAnyRoute;
+									default:
+										log.log(
+												Level.WARNING,
+												String.format(
+														java.util.Locale.ROOT,
+														"Failed to lookup discriminator value `%s` for AnyRoute. Possible values: dynamic service static system",
+														jsonObject.get("type").getAsString()));
+								}
+							}
 
 							int match = 0;
 							ArrayList<String> errorMessages = new ArrayList<>();
@@ -274,6 +316,7 @@ public class AnyRoute extends AbstractOpenApiSchema {
 	 * @return The actual instance of `AnyRouteStatic`
 	 * @throws ClassCastException if the instance is not `AnyRouteStatic`
 	 */
+	@SuppressWarnings("unchecked")
 	public AnyRouteStatic getAnyRouteStatic() throws ClassCastException {
 		return (AnyRouteStatic) super.getActualInstance();
 	}
@@ -285,6 +328,7 @@ public class AnyRoute extends AbstractOpenApiSchema {
 	 * @return The actual instance of `AnyRouteDynamic`
 	 * @throws ClassCastException if the instance is not `AnyRouteDynamic`
 	 */
+	@SuppressWarnings("unchecked")
 	public AnyRouteDynamic getAnyRouteDynamic() throws ClassCastException {
 		return (AnyRouteDynamic) super.getActualInstance();
 	}
@@ -296,6 +340,7 @@ public class AnyRoute extends AbstractOpenApiSchema {
 	 * @return The actual instance of `AnyRouteSystem`
 	 * @throws ClassCastException if the instance is not `AnyRouteSystem`
 	 */
+	@SuppressWarnings("unchecked")
 	public AnyRouteSystem getAnyRouteSystem() throws ClassCastException {
 		return (AnyRouteSystem) super.getActualInstance();
 	}
@@ -307,6 +352,7 @@ public class AnyRoute extends AbstractOpenApiSchema {
 	 * @return The actual instance of `AnyRouteService`
 	 * @throws ClassCastException if the instance is not `AnyRouteService`
 	 */
+	@SuppressWarnings("unchecked")
 	public AnyRouteService getAnyRouteService() throws ClassCastException {
 		return (AnyRouteService) super.getActualInstance();
 	}
@@ -321,6 +367,61 @@ public class AnyRoute extends AbstractOpenApiSchema {
 		// validate oneOf schemas one by one
 		int validCount = 0;
 		ArrayList<String> errorMessages = new ArrayList<>();
+		if (jsonElement.isJsonObject()) {
+			JsonObject jsonObject = jsonElement.getAsJsonObject();
+			JsonElement discriminatorElement = jsonObject.get("type");
+			if (discriminatorElement != null && discriminatorElement.isJsonPrimitive()) {
+				String discriminatorValue = discriminatorElement.getAsString();
+				if ("dynamic".equals(discriminatorValue)) {
+					try {
+						AnyRouteDynamic.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'AnyRouteDynamic'",
+								e);
+					}
+				}
+				if ("service".equals(discriminatorValue)) {
+					try {
+						AnyRouteService.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'AnyRouteService'",
+								e);
+					}
+				}
+				if ("static".equals(discriminatorValue)) {
+					try {
+						AnyRouteStatic.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'AnyRouteStatic'",
+								e);
+					}
+				}
+				if ("system".equals(discriminatorValue)) {
+					try {
+						AnyRouteSystem.validateJsonElement(jsonElement);
+						return;
+					} catch (IOException e) {
+						throw e;
+					} catch (Exception e) {
+						throw new IOException(
+								"Failed to validate against the discriminated schema 'AnyRouteSystem'",
+								e);
+					}
+				}
+			}
+		}
 		// validate the json string with AnyRouteStatic
 		try {
 			AnyRouteStatic.validateJsonElement(jsonElement);
