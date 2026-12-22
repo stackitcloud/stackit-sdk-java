@@ -35,7 +35,7 @@ import java.util.Objects;
 import java.util.Set;
 
 /** CreateFolderPayload */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class CreateFolderPayload {
 	public static final String SERIALIZED_NAME_CONTAINER_PARENT_ID = "containerParentId";
 
