@@ -33,7 +33,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** Object that represents a route to the internet. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class NexthopInternet {
 	/** Gets or Sets type */
 	@JsonAdapter(TypeEnum.Adapter.class)
@@ -242,14 +242,6 @@ public class NexthopInternet {
 							java.util.Locale.ROOT,
 							"Expected the field `type` to be a primitive type in the JSON string but got `%s`",
 							jsonObj.get("type").toString()));
-		}
-		// OVERRIDE: this if block fixes oneOf issues
-		if (!"internet".equals(jsonObj.get("type").getAsString())) {
-			throw new IllegalArgumentException(
-					String.format(
-							java.util.Locale.ROOT,
-							"Expectd the field `type` to have value `internet` but got `%s`",
-							jsonObj.get("type")));
 		}
 		// validate the required field `type`
 		TypeEnum.validateJsonElement(jsonObj.get("type"));

@@ -23,6 +23,8 @@ import cloud.stackit.sdk.iaas.v2alpha1api.model.AddRoutingTableToAreaPayload;
 import cloud.stackit.sdk.iaas.v2alpha1api.model.AddVPCRoutingTablePayload;
 import cloud.stackit.sdk.iaas.v2alpha1api.model.AddVPCStaticRoutePayload;
 import cloud.stackit.sdk.iaas.v2alpha1api.model.AllRouteListResponse;
+import cloud.stackit.sdk.iaas.v2alpha1api.model.CreateImageCompletePayload;
+import cloud.stackit.sdk.iaas.v2alpha1api.model.CreateImageImportRequestPayload;
 import cloud.stackit.sdk.iaas.v2alpha1api.model.CreateNetworkPayload;
 import cloud.stackit.sdk.iaas.v2alpha1api.model.CreateVPCNetworkRangePayload;
 import cloud.stackit.sdk.iaas.v2alpha1api.model.CreateVPCPayload;
@@ -47,10 +49,12 @@ import cloud.stackit.sdk.iaas.v2alpha1api.model.UpdateVPCNetworkRangePayload;
 import cloud.stackit.sdk.iaas.v2alpha1api.model.UpdateVPCRegionPayload;
 import cloud.stackit.sdk.iaas.v2alpha1api.model.UpdateVPCRoutingTablePayload;
 import cloud.stackit.sdk.iaas.v2alpha1api.model.UpdateVPCStaticRoutePayload;
+import cloud.stackit.sdk.iaas.v2alpha1api.model.V2ImageImportResponse;
 import cloud.stackit.sdk.iaas.v2alpha1api.model.VPC;
 import cloud.stackit.sdk.iaas.v2alpha1api.model.VPCList;
 import cloud.stackit.sdk.iaas.v2alpha1api.model.VPCNetworkRange;
 import cloud.stackit.sdk.iaas.v2alpha1api.model.VPCNetworkRangeList;
+import cloud.stackit.sdk.iaas.v2alpha1api.model.VPCNetworkRangeNetworkList;
 import cloud.stackit.sdk.iaas.v2alpha1api.model.VPCRoutingTable;
 import cloud.stackit.sdk.iaas.v2alpha1api.model.VPCRoutingTableList;
 import com.google.gson.reflect.TypeToken;
@@ -161,7 +165,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -308,7 +312,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -351,7 +355,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -397,7 +401,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -443,7 +447,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -573,7 +577,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -610,7 +614,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -649,7 +653,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -689,7 +693,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -820,7 +824,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -857,7 +861,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -897,7 +901,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -939,7 +943,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -1081,7 +1085,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -1120,7 +1124,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -1162,7 +1166,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -1190,6 +1194,479 @@ class DefaultApi {
 	}
 
 	/**
+	 * Build call for createImageComplete
+	 *
+	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
+	 * @param region The STACKIT Region of the resources. (required)
+	 * @param imageId The identifier (ID) of a STACKIT Image. (required)
+	 * @param createImageCompletePayload Complete image creation. (required)
+	 * @param _callback Callback for upload/download progress
+	 * @return Call to execute
+	 * @throws ApiException If fail to serialize the request body object
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> Completed multipart Image upload. </td><td>  -  </td></tr>
+	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
+	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public okhttp3.Call createImageCompleteCall(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID imageId,
+			@javax.annotation.Nonnull CreateImageCompletePayload createImageCompletePayload,
+			final ApiCallback _callback)
+			throws ApiException {
+		String basePath = null;
+		// Operation Servers
+		String[] localBasePaths = new String[] {};
+
+		// Determine Base Path to Use
+		if (localCustomBaseUrl != null) {
+			basePath = localCustomBaseUrl;
+		} else if (localBasePaths.length > 0) {
+			basePath = localBasePaths[localHostIndex];
+		} else {
+			basePath = null;
+		}
+
+		Object localVarPostBody = createImageCompletePayload;
+
+		// create path and map variables
+		String localVarPath =
+				"/v2alpha1/projects/{projectId}/regions/{region}/images/{imageId}/complete"
+						.replace(
+								"{" + "projectId" + "}",
+								localVarApiClient.escapeString(projectId.toString()))
+						.replace(
+								"{" + "region" + "}",
+								localVarApiClient.escapeString(region.toString()))
+						.replace(
+								"{" + "imageId" + "}",
+								localVarApiClient.escapeString(imageId.toString()));
+
+		List<Pair> localVarQueryParams = new ArrayList<Pair>();
+		List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+		Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+		Map<String, String> localVarCookieParams = new HashMap<String, String>();
+		Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+		final String[] localVarAccepts = {"application/json"};
+		final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+		if (localVarAccept != null) {
+			localVarHeaderParams.put("Accept", localVarAccept);
+		}
+
+		final String[] localVarContentTypes = {"application/json"};
+		final String localVarContentType =
+				localVarApiClient.selectHeaderContentType(localVarContentTypes);
+		if (localVarContentType != null) {
+			localVarHeaderParams.put("Content-Type", localVarContentType);
+		}
+
+		String[] localVarAuthNames = new String[] {};
+		return localVarApiClient.buildCall(
+				basePath,
+				localVarPath,
+				"POST",
+				localVarQueryParams,
+				localVarCollectionQueryParams,
+				localVarPostBody,
+				localVarHeaderParams,
+				localVarCookieParams,
+				localVarFormParams,
+				localVarAuthNames,
+				_callback);
+	}
+
+	@SuppressWarnings("rawtypes")
+	private okhttp3.Call createImageCompleteValidateBeforeCall(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID imageId,
+			@javax.annotation.Nonnull CreateImageCompletePayload createImageCompletePayload,
+			final ApiCallback _callback)
+			throws ApiException {
+		// verify the required parameter 'projectId' is set
+		if (projectId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'projectId' when calling createImageComplete(Async)");
+		}
+
+		// verify the required parameter 'region' is set
+		if (region == null) {
+			throw new ApiException(
+					"Missing the required parameter 'region' when calling createImageComplete(Async)");
+		}
+
+		// verify the required parameter 'imageId' is set
+		if (imageId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'imageId' when calling createImageComplete(Async)");
+		}
+
+		// verify the required parameter 'createImageCompletePayload' is set
+		if (createImageCompletePayload == null) {
+			throw new ApiException(
+					"Missing the required parameter 'createImageCompletePayload' when calling createImageComplete(Async)");
+		}
+
+		return createImageCompleteCall(
+				projectId, region, imageId, createImageCompletePayload, _callback);
+	}
+
+	/**
+	 * Complete Multipart Image Upload. Notifies the API that a multipart Image Upload is complete.
+	 *
+	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
+	 * @param region The STACKIT Region of the resources. (required)
+	 * @param imageId The identifier (ID) of a STACKIT Image. (required)
+	 * @param createImageCompletePayload Complete image creation. (required)
+	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+	 *     response body
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> Completed multipart Image upload. </td><td>  -  </td></tr>
+	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
+	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public void createImageComplete(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID imageId,
+			@javax.annotation.Nonnull CreateImageCompletePayload createImageCompletePayload)
+			throws ApiException {
+		createImageCompleteWithHttpInfo(projectId, region, imageId, createImageCompletePayload);
+	}
+
+	/**
+	 * Complete Multipart Image Upload. Notifies the API that a multipart Image Upload is complete.
+	 *
+	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
+	 * @param region The STACKIT Region of the resources. (required)
+	 * @param imageId The identifier (ID) of a STACKIT Image. (required)
+	 * @param createImageCompletePayload Complete image creation. (required)
+	 * @return ApiResponse&lt;Void&gt;
+	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+	 *     response body
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> Completed multipart Image upload. </td><td>  -  </td></tr>
+	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
+	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public ApiResponse<Void> createImageCompleteWithHttpInfo(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID imageId,
+			@javax.annotation.Nonnull CreateImageCompletePayload createImageCompletePayload)
+			throws ApiException {
+		okhttp3.Call localVarCall =
+				createImageCompleteValidateBeforeCall(
+						projectId, region, imageId, createImageCompletePayload, null);
+		return localVarApiClient.execute(localVarCall);
+	}
+
+	/**
+	 * Complete Multipart Image Upload. (asynchronously) Notifies the API that a multipart Image
+	 * Upload is complete.
+	 *
+	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
+	 * @param region The STACKIT Region of the resources. (required)
+	 * @param imageId The identifier (ID) of a STACKIT Image. (required)
+	 * @param createImageCompletePayload Complete image creation. (required)
+	 * @param _callback The callback to be executed when the API call finishes
+	 * @return The request call
+	 * @throws ApiException If fail to process the API call, e.g. serializing the request body
+	 *     object
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> Completed multipart Image upload. </td><td>  -  </td></tr>
+	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
+	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public okhttp3.Call createImageCompleteAsync(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID imageId,
+			@javax.annotation.Nonnull CreateImageCompletePayload createImageCompletePayload,
+			final ApiCallback<Void> _callback)
+			throws ApiException {
+
+		okhttp3.Call localVarCall =
+				createImageCompleteValidateBeforeCall(
+						projectId, region, imageId, createImageCompletePayload, _callback);
+		localVarApiClient.executeAsync(localVarCall, _callback);
+		return localVarCall;
+	}
+
+	/**
+	 * Build call for createImageImportRequest
+	 *
+	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
+	 * @param region The STACKIT Region of the resources. (required)
+	 * @param imageId The identifier (ID) of a STACKIT Image. (required)
+	 * @param createImageImportRequestPayload Set Image import mode. (required)
+	 * @param _callback Callback for upload/download progress
+	 * @return Call to execute
+	 * @throws ApiException If fail to serialize the request body object
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 201 </td><td> Image Import mode created. </td><td>  -  </td></tr>
+	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
+	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public okhttp3.Call createImageImportRequestCall(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID imageId,
+			@javax.annotation.Nonnull
+					CreateImageImportRequestPayload createImageImportRequestPayload,
+			final ApiCallback _callback)
+			throws ApiException {
+		String basePath = null;
+		// Operation Servers
+		String[] localBasePaths = new String[] {};
+
+		// Determine Base Path to Use
+		if (localCustomBaseUrl != null) {
+			basePath = localCustomBaseUrl;
+		} else if (localBasePaths.length > 0) {
+			basePath = localBasePaths[localHostIndex];
+		} else {
+			basePath = null;
+		}
+
+		Object localVarPostBody = createImageImportRequestPayload;
+
+		// create path and map variables
+		String localVarPath =
+				"/v2alpha1/projects/{projectId}/regions/{region}/images/{imageId}/import"
+						.replace(
+								"{" + "projectId" + "}",
+								localVarApiClient.escapeString(projectId.toString()))
+						.replace(
+								"{" + "region" + "}",
+								localVarApiClient.escapeString(region.toString()))
+						.replace(
+								"{" + "imageId" + "}",
+								localVarApiClient.escapeString(imageId.toString()));
+
+		List<Pair> localVarQueryParams = new ArrayList<Pair>();
+		List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+		Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+		Map<String, String> localVarCookieParams = new HashMap<String, String>();
+		Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+		final String[] localVarAccepts = {"application/json"};
+		final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+		if (localVarAccept != null) {
+			localVarHeaderParams.put("Accept", localVarAccept);
+		}
+
+		final String[] localVarContentTypes = {"application/json"};
+		final String localVarContentType =
+				localVarApiClient.selectHeaderContentType(localVarContentTypes);
+		if (localVarContentType != null) {
+			localVarHeaderParams.put("Content-Type", localVarContentType);
+		}
+
+		String[] localVarAuthNames = new String[] {};
+		return localVarApiClient.buildCall(
+				basePath,
+				localVarPath,
+				"POST",
+				localVarQueryParams,
+				localVarCollectionQueryParams,
+				localVarPostBody,
+				localVarHeaderParams,
+				localVarCookieParams,
+				localVarFormParams,
+				localVarAuthNames,
+				_callback);
+	}
+
+	@SuppressWarnings("rawtypes")
+	private okhttp3.Call createImageImportRequestValidateBeforeCall(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID imageId,
+			@javax.annotation.Nonnull
+					CreateImageImportRequestPayload createImageImportRequestPayload,
+			final ApiCallback _callback)
+			throws ApiException {
+		// verify the required parameter 'projectId' is set
+		if (projectId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'projectId' when calling createImageImportRequest(Async)");
+		}
+
+		// verify the required parameter 'region' is set
+		if (region == null) {
+			throw new ApiException(
+					"Missing the required parameter 'region' when calling createImageImportRequest(Async)");
+		}
+
+		// verify the required parameter 'imageId' is set
+		if (imageId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'imageId' when calling createImageImportRequest(Async)");
+		}
+
+		// verify the required parameter 'createImageImportRequestPayload' is set
+		if (createImageImportRequestPayload == null) {
+			throw new ApiException(
+					"Missing the required parameter 'createImageImportRequestPayload' when calling createImageImportRequest(Async)");
+		}
+
+		return createImageImportRequestCall(
+				projectId, region, imageId, createImageImportRequestPayload, _callback);
+	}
+
+	/**
+	 * Create Image data import mode. Creates an Image data import based on the requested mode.
+	 * Supports: [multipart].
+	 *
+	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
+	 * @param region The STACKIT Region of the resources. (required)
+	 * @param imageId The identifier (ID) of a STACKIT Image. (required)
+	 * @param createImageImportRequestPayload Set Image import mode. (required)
+	 * @return V2ImageImportResponse
+	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+	 *     response body
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 201 </td><td> Image Import mode created. </td><td>  -  </td></tr>
+	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
+	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public V2ImageImportResponse createImageImportRequest(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID imageId,
+			@javax.annotation.Nonnull
+					CreateImageImportRequestPayload createImageImportRequestPayload)
+			throws ApiException {
+		ApiResponse<V2ImageImportResponse> localVarResp =
+				createImageImportRequestWithHttpInfo(
+						projectId, region, imageId, createImageImportRequestPayload);
+		return localVarResp.getData();
+	}
+
+	/**
+	 * Create Image data import mode. Creates an Image data import based on the requested mode.
+	 * Supports: [multipart].
+	 *
+	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
+	 * @param region The STACKIT Region of the resources. (required)
+	 * @param imageId The identifier (ID) of a STACKIT Image. (required)
+	 * @param createImageImportRequestPayload Set Image import mode. (required)
+	 * @return ApiResponse&lt;V2ImageImportResponse&gt;
+	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+	 *     response body
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 201 </td><td> Image Import mode created. </td><td>  -  </td></tr>
+	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
+	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public ApiResponse<V2ImageImportResponse> createImageImportRequestWithHttpInfo(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID imageId,
+			@javax.annotation.Nonnull
+					CreateImageImportRequestPayload createImageImportRequestPayload)
+			throws ApiException {
+		okhttp3.Call localVarCall =
+				createImageImportRequestValidateBeforeCall(
+						projectId, region, imageId, createImageImportRequestPayload, null);
+		Type localVarReturnType = new TypeToken<V2ImageImportResponse>() {}.getType();
+		return localVarApiClient.execute(localVarCall, localVarReturnType);
+	}
+
+	/**
+	 * Create Image data import mode. (asynchronously) Creates an Image data import based on the
+	 * requested mode. Supports: [multipart].
+	 *
+	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
+	 * @param region The STACKIT Region of the resources. (required)
+	 * @param imageId The identifier (ID) of a STACKIT Image. (required)
+	 * @param createImageImportRequestPayload Set Image import mode. (required)
+	 * @param _callback The callback to be executed when the API call finishes
+	 * @return The request call
+	 * @throws ApiException If fail to process the API call, e.g. serializing the request body
+	 *     object
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 201 </td><td> Image Import mode created. </td><td>  -  </td></tr>
+	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
+	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public okhttp3.Call createImageImportRequestAsync(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID imageId,
+			@javax.annotation.Nonnull
+					CreateImageImportRequestPayload createImageImportRequestPayload,
+			final ApiCallback<V2ImageImportResponse> _callback)
+			throws ApiException {
+
+		okhttp3.Call localVarCall =
+				createImageImportRequestValidateBeforeCall(
+						projectId, region, imageId, createImageImportRequestPayload, _callback);
+		Type localVarReturnType = new TypeToken<V2ImageImportResponse>() {}.getType();
+		localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+		return localVarCall;
+	}
+
+	/**
 	 * Build call for createNetwork
 	 *
 	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
@@ -1207,7 +1684,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1325,7 +1802,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1360,7 +1837,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1397,7 +1874,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1629,7 +2106,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -1761,7 +2238,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -1800,7 +2277,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -1841,7 +2318,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -1882,7 +2359,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -2011,7 +2488,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -2047,7 +2524,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -2087,7 +2564,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -2126,7 +2603,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -2243,7 +2720,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -2273,7 +2750,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -2307,7 +2784,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -2320,224 +2797,6 @@ class DefaultApi {
 
 		okhttp3.Call localVarCall =
 				deleteNetworkValidateBeforeCall(projectId, region, networkId, _callback);
-		localVarApiClient.executeAsync(localVarCall, _callback);
-		return localVarCall;
-	}
-
-	/**
-	 * Build call for deletePrefixList
-	 *
-	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
-	 * @param region The STACKIT Region of the resources. (required)
-	 * @param prefixListId The identifier (ID) of a STACKIT Prefix List. (required)
-	 * @param _callback Callback for upload/download progress
-	 * @return Call to execute
-	 * @throws ApiException If fail to serialize the request body object
-	 * @http.response.details
-	 *     <table border="1">
-	 * <caption>Response Details</caption>
-	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
-	 * <tr><td> 204 </td><td> Delete request for prefix list has been accepted. </td><td>  -  </td></tr>
-	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
-	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
-	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
-	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
-	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
-	 * </table>
-	 */
-	public okhttp3.Call deletePrefixListCall(
-			@javax.annotation.Nonnull UUID projectId,
-			@javax.annotation.Nonnull String region,
-			@javax.annotation.Nonnull UUID prefixListId,
-			final ApiCallback _callback)
-			throws ApiException {
-		String basePath = null;
-		// Operation Servers
-		String[] localBasePaths = new String[] {};
-
-		// Determine Base Path to Use
-		if (localCustomBaseUrl != null) {
-			basePath = localCustomBaseUrl;
-		} else if (localBasePaths.length > 0) {
-			basePath = localBasePaths[localHostIndex];
-		} else {
-			basePath = null;
-		}
-
-		Object localVarPostBody = null;
-
-		// create path and map variables
-		String localVarPath =
-				"/v2alpha1/projects/{projectId}/regions/{region}/prefix-lists/{prefixListId}"
-						.replace(
-								"{" + "projectId" + "}",
-								localVarApiClient.escapeString(projectId.toString()))
-						.replace(
-								"{" + "region" + "}",
-								localVarApiClient.escapeString(region.toString()))
-						.replace(
-								"{" + "prefixListId" + "}",
-								localVarApiClient.escapeString(prefixListId.toString()));
-
-		List<Pair> localVarQueryParams = new ArrayList<Pair>();
-		List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
-		Map<String, String> localVarHeaderParams = new HashMap<String, String>();
-		Map<String, String> localVarCookieParams = new HashMap<String, String>();
-		Map<String, Object> localVarFormParams = new HashMap<String, Object>();
-
-		final String[] localVarAccepts = {"application/json"};
-		final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
-		if (localVarAccept != null) {
-			localVarHeaderParams.put("Accept", localVarAccept);
-		}
-
-		final String[] localVarContentTypes = {};
-		final String localVarContentType =
-				localVarApiClient.selectHeaderContentType(localVarContentTypes);
-		if (localVarContentType != null) {
-			localVarHeaderParams.put("Content-Type", localVarContentType);
-		}
-
-		String[] localVarAuthNames = new String[] {};
-		return localVarApiClient.buildCall(
-				basePath,
-				localVarPath,
-				"DELETE",
-				localVarQueryParams,
-				localVarCollectionQueryParams,
-				localVarPostBody,
-				localVarHeaderParams,
-				localVarCookieParams,
-				localVarFormParams,
-				localVarAuthNames,
-				_callback);
-	}
-
-	@SuppressWarnings("rawtypes")
-	private okhttp3.Call deletePrefixListValidateBeforeCall(
-			@javax.annotation.Nonnull UUID projectId,
-			@javax.annotation.Nonnull String region,
-			@javax.annotation.Nonnull UUID prefixListId,
-			final ApiCallback _callback)
-			throws ApiException {
-		// verify the required parameter 'projectId' is set
-		if (projectId == null) {
-			throw new ApiException(
-					"Missing the required parameter 'projectId' when calling deletePrefixList(Async)");
-		}
-
-		// verify the required parameter 'region' is set
-		if (region == null) {
-			throw new ApiException(
-					"Missing the required parameter 'region' when calling deletePrefixList(Async)");
-		}
-
-		// verify the required parameter 'prefixListId' is set
-		if (prefixListId == null) {
-			throw new ApiException(
-					"Missing the required parameter 'prefixListId' when calling deletePrefixList(Async)");
-		}
-
-		return deletePrefixListCall(projectId, region, prefixListId, _callback);
-	}
-
-	/**
-	 * Delete prefix list. Delete a prefix list. If the prefix list is still in use, the deletion
-	 * will fail.
-	 *
-	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
-	 * @param region The STACKIT Region of the resources. (required)
-	 * @param prefixListId The identifier (ID) of a STACKIT Prefix List. (required)
-	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
-	 *     response body
-	 * @http.response.details
-	 *     <table border="1">
-	 * <caption>Response Details</caption>
-	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
-	 * <tr><td> 204 </td><td> Delete request for prefix list has been accepted. </td><td>  -  </td></tr>
-	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
-	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
-	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
-	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
-	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
-	 * </table>
-	 */
-	public void deletePrefixList(
-			@javax.annotation.Nonnull UUID projectId,
-			@javax.annotation.Nonnull String region,
-			@javax.annotation.Nonnull UUID prefixListId)
-			throws ApiException {
-		deletePrefixListWithHttpInfo(projectId, region, prefixListId);
-	}
-
-	/**
-	 * Delete prefix list. Delete a prefix list. If the prefix list is still in use, the deletion
-	 * will fail.
-	 *
-	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
-	 * @param region The STACKIT Region of the resources. (required)
-	 * @param prefixListId The identifier (ID) of a STACKIT Prefix List. (required)
-	 * @return ApiResponse&lt;Void&gt;
-	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
-	 *     response body
-	 * @http.response.details
-	 *     <table border="1">
-	 * <caption>Response Details</caption>
-	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
-	 * <tr><td> 204 </td><td> Delete request for prefix list has been accepted. </td><td>  -  </td></tr>
-	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
-	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
-	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
-	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
-	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
-	 * </table>
-	 */
-	public ApiResponse<Void> deletePrefixListWithHttpInfo(
-			@javax.annotation.Nonnull UUID projectId,
-			@javax.annotation.Nonnull String region,
-			@javax.annotation.Nonnull UUID prefixListId)
-			throws ApiException {
-		okhttp3.Call localVarCall =
-				deletePrefixListValidateBeforeCall(projectId, region, prefixListId, null);
-		return localVarApiClient.execute(localVarCall);
-	}
-
-	/**
-	 * Delete prefix list. (asynchronously) Delete a prefix list. If the prefix list is still in
-	 * use, the deletion will fail.
-	 *
-	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
-	 * @param region The STACKIT Region of the resources. (required)
-	 * @param prefixListId The identifier (ID) of a STACKIT Prefix List. (required)
-	 * @param _callback The callback to be executed when the API call finishes
-	 * @return The request call
-	 * @throws ApiException If fail to process the API call, e.g. serializing the request body
-	 *     object
-	 * @http.response.details
-	 *     <table border="1">
-	 * <caption>Response Details</caption>
-	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
-	 * <tr><td> 204 </td><td> Delete request for prefix list has been accepted. </td><td>  -  </td></tr>
-	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
-	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
-	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
-	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
-	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
-	 * </table>
-	 */
-	public okhttp3.Call deletePrefixListAsync(
-			@javax.annotation.Nonnull UUID projectId,
-			@javax.annotation.Nonnull String region,
-			@javax.annotation.Nonnull UUID prefixListId,
-			final ApiCallback<Void> _callback)
-			throws ApiException {
-
-		okhttp3.Call localVarCall =
-				deletePrefixListValidateBeforeCall(projectId, region, prefixListId, _callback);
 		localVarApiClient.executeAsync(localVarCall, _callback);
 		return localVarCall;
 	}
@@ -3046,7 +3305,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -3153,7 +3412,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -3182,7 +3441,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -3213,7 +3472,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -3249,7 +3508,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -3381,7 +3640,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -3416,7 +3675,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -3455,7 +3714,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -3494,7 +3753,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -3614,7 +3873,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -3647,7 +3906,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -3683,7 +3942,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -6537,6 +6796,7 @@ class DefaultApi {
 	 * @param routingTableId The identifier (ID) of a STACKIT Routing Table. (required)
 	 * @param filter Filter resources by fields. A subset of expr-lang is supported. See
 	 *     https://expr-lang.org/docs/language-definition for usage details. (optional)
+	 * @param effective Return only effective routes. (optional, default to false)
 	 * @param _callback Callback for upload/download progress
 	 * @return Call to execute
 	 * @throws ApiException If fail to serialize the request body object
@@ -6558,6 +6818,7 @@ class DefaultApi {
 			@javax.annotation.Nonnull String region,
 			@javax.annotation.Nonnull UUID routingTableId,
 			@javax.annotation.Nullable String filter,
+			@javax.annotation.Nullable Boolean effective,
 			final ApiCallback _callback)
 			throws ApiException {
 		String basePath = null;
@@ -6601,6 +6862,10 @@ class DefaultApi {
 			localVarQueryParams.addAll(localVarApiClient.parameterToPair("filter", filter));
 		}
 
+		if (effective != null) {
+			localVarQueryParams.addAll(localVarApiClient.parameterToPair("effective", effective));
+		}
+
 		final String[] localVarAccepts = {"application/json"};
 		final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
 		if (localVarAccept != null) {
@@ -6636,6 +6901,7 @@ class DefaultApi {
 			@javax.annotation.Nonnull String region,
 			@javax.annotation.Nonnull UUID routingTableId,
 			@javax.annotation.Nullable String filter,
+			@javax.annotation.Nullable Boolean effective,
 			final ApiCallback _callback)
 			throws ApiException {
 		// verify the required parameter 'organizationId' is set
@@ -6663,7 +6929,7 @@ class DefaultApi {
 		}
 
 		return listAllRoutesOfRoutingTableCall(
-				organizationId, areaId, region, routingTableId, filter, _callback);
+				organizationId, areaId, region, routingTableId, filter, effective, _callback);
 	}
 
 	/**
@@ -6676,6 +6942,7 @@ class DefaultApi {
 	 * @param routingTableId The identifier (ID) of a STACKIT Routing Table. (required)
 	 * @param filter Filter resources by fields. A subset of expr-lang is supported. See
 	 *     https://expr-lang.org/docs/language-definition for usage details. (optional)
+	 * @param effective Return only effective routes. (optional, default to false)
 	 * @return AllRouteListResponse
 	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
 	 *     response body
@@ -6696,11 +6963,12 @@ class DefaultApi {
 			@javax.annotation.Nonnull UUID areaId,
 			@javax.annotation.Nonnull String region,
 			@javax.annotation.Nonnull UUID routingTableId,
-			@javax.annotation.Nullable String filter)
+			@javax.annotation.Nullable String filter,
+			@javax.annotation.Nullable Boolean effective)
 			throws ApiException {
 		ApiResponse<AllRouteListResponse> localVarResp =
 				listAllRoutesOfRoutingTableWithHttpInfo(
-						organizationId, areaId, region, routingTableId, filter);
+						organizationId, areaId, region, routingTableId, filter, effective);
 		return localVarResp.getData();
 	}
 
@@ -6714,6 +6982,7 @@ class DefaultApi {
 	 * @param routingTableId The identifier (ID) of a STACKIT Routing Table. (required)
 	 * @param filter Filter resources by fields. A subset of expr-lang is supported. See
 	 *     https://expr-lang.org/docs/language-definition for usage details. (optional)
+	 * @param effective Return only effective routes. (optional, default to false)
 	 * @return ApiResponse&lt;AllRouteListResponse&gt;
 	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
 	 *     response body
@@ -6734,11 +7003,12 @@ class DefaultApi {
 			@javax.annotation.Nonnull UUID areaId,
 			@javax.annotation.Nonnull String region,
 			@javax.annotation.Nonnull UUID routingTableId,
-			@javax.annotation.Nullable String filter)
+			@javax.annotation.Nullable String filter,
+			@javax.annotation.Nullable Boolean effective)
 			throws ApiException {
 		okhttp3.Call localVarCall =
 				listAllRoutesOfRoutingTableValidateBeforeCall(
-						organizationId, areaId, region, routingTableId, filter, null);
+						organizationId, areaId, region, routingTableId, filter, effective, null);
 		Type localVarReturnType = new TypeToken<AllRouteListResponse>() {}.getType();
 		return localVarApiClient.execute(localVarCall, localVarReturnType);
 	}
@@ -6753,6 +7023,7 @@ class DefaultApi {
 	 * @param routingTableId The identifier (ID) of a STACKIT Routing Table. (required)
 	 * @param filter Filter resources by fields. A subset of expr-lang is supported. See
 	 *     https://expr-lang.org/docs/language-definition for usage details. (optional)
+	 * @param effective Return only effective routes. (optional, default to false)
 	 * @param _callback The callback to be executed when the API call finishes
 	 * @return The request call
 	 * @throws ApiException If fail to process the API call, e.g. serializing the request body
@@ -6775,12 +7046,19 @@ class DefaultApi {
 			@javax.annotation.Nonnull String region,
 			@javax.annotation.Nonnull UUID routingTableId,
 			@javax.annotation.Nullable String filter,
+			@javax.annotation.Nullable Boolean effective,
 			final ApiCallback<AllRouteListResponse> _callback)
 			throws ApiException {
 
 		okhttp3.Call localVarCall =
 				listAllRoutesOfRoutingTableValidateBeforeCall(
-						organizationId, areaId, region, routingTableId, filter, _callback);
+						organizationId,
+						areaId,
+						region,
+						routingTableId,
+						filter,
+						effective,
+						_callback);
 		Type localVarReturnType = new TypeToken<AllRouteListResponse>() {}.getType();
 		localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
 		return localVarCall;
@@ -6792,6 +7070,8 @@ class DefaultApi {
 	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
 	 * @param region The STACKIT Region of the resources. (required)
 	 * @param labelSelector Filter resources by labels. (optional)
+	 * @param filter Filter resources by fields. A subset of expr-lang is supported. See
+	 *     https://expr-lang.org/docs/language-definition for usage details. (optional)
 	 * @param _callback Callback for upload/download progress
 	 * @return Call to execute
 	 * @throws ApiException If fail to serialize the request body object
@@ -6811,6 +7091,7 @@ class DefaultApi {
 			@javax.annotation.Nonnull UUID projectId,
 			@javax.annotation.Nonnull String region,
 			@javax.annotation.Nullable String labelSelector,
+			@javax.annotation.Nullable String filter,
 			final ApiCallback _callback)
 			throws ApiException {
 		String basePath = null;
@@ -6849,6 +7130,10 @@ class DefaultApi {
 					localVarApiClient.parameterToPair("label_selector", labelSelector));
 		}
 
+		if (filter != null) {
+			localVarQueryParams.addAll(localVarApiClient.parameterToPair("filter", filter));
+		}
+
 		final String[] localVarAccepts = {"application/json"};
 		final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
 		if (localVarAccept != null) {
@@ -6882,6 +7167,7 @@ class DefaultApi {
 			@javax.annotation.Nonnull UUID projectId,
 			@javax.annotation.Nonnull String region,
 			@javax.annotation.Nullable String labelSelector,
+			@javax.annotation.Nullable String filter,
 			final ApiCallback _callback)
 			throws ApiException {
 		// verify the required parameter 'projectId' is set
@@ -6896,7 +7182,7 @@ class DefaultApi {
 					"Missing the required parameter 'region' when calling listNetworks(Async)");
 		}
 
-		return listNetworksCall(projectId, region, labelSelector, _callback);
+		return listNetworksCall(projectId, region, labelSelector, filter, _callback);
 	}
 
 	/**
@@ -6905,6 +7191,8 @@ class DefaultApi {
 	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
 	 * @param region The STACKIT Region of the resources. (required)
 	 * @param labelSelector Filter resources by labels. (optional)
+	 * @param filter Filter resources by fields. A subset of expr-lang is supported. See
+	 *     https://expr-lang.org/docs/language-definition for usage details. (optional)
 	 * @return NetworkListResponse
 	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
 	 *     response body
@@ -6923,10 +7211,11 @@ class DefaultApi {
 	public NetworkListResponse listNetworks(
 			@javax.annotation.Nonnull UUID projectId,
 			@javax.annotation.Nonnull String region,
-			@javax.annotation.Nullable String labelSelector)
+			@javax.annotation.Nullable String labelSelector,
+			@javax.annotation.Nullable String filter)
 			throws ApiException {
 		ApiResponse<NetworkListResponse> localVarResp =
-				listNetworksWithHttpInfo(projectId, region, labelSelector);
+				listNetworksWithHttpInfo(projectId, region, labelSelector, filter);
 		return localVarResp.getData();
 	}
 
@@ -6936,6 +7225,8 @@ class DefaultApi {
 	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
 	 * @param region The STACKIT Region of the resources. (required)
 	 * @param labelSelector Filter resources by labels. (optional)
+	 * @param filter Filter resources by fields. A subset of expr-lang is supported. See
+	 *     https://expr-lang.org/docs/language-definition for usage details. (optional)
 	 * @return ApiResponse&lt;NetworkListResponse&gt;
 	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
 	 *     response body
@@ -6954,10 +7245,11 @@ class DefaultApi {
 	public ApiResponse<NetworkListResponse> listNetworksWithHttpInfo(
 			@javax.annotation.Nonnull UUID projectId,
 			@javax.annotation.Nonnull String region,
-			@javax.annotation.Nullable String labelSelector)
+			@javax.annotation.Nullable String labelSelector,
+			@javax.annotation.Nullable String filter)
 			throws ApiException {
 		okhttp3.Call localVarCall =
-				listNetworksValidateBeforeCall(projectId, region, labelSelector, null);
+				listNetworksValidateBeforeCall(projectId, region, labelSelector, filter, null);
 		Type localVarReturnType = new TypeToken<NetworkListResponse>() {}.getType();
 		return localVarApiClient.execute(localVarCall, localVarReturnType);
 	}
@@ -6969,6 +7261,8 @@ class DefaultApi {
 	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
 	 * @param region The STACKIT Region of the resources. (required)
 	 * @param labelSelector Filter resources by labels. (optional)
+	 * @param filter Filter resources by fields. A subset of expr-lang is supported. See
+	 *     https://expr-lang.org/docs/language-definition for usage details. (optional)
 	 * @param _callback The callback to be executed when the API call finishes
 	 * @return The request call
 	 * @throws ApiException If fail to process the API call, e.g. serializing the request body
@@ -6989,11 +7283,12 @@ class DefaultApi {
 			@javax.annotation.Nonnull UUID projectId,
 			@javax.annotation.Nonnull String region,
 			@javax.annotation.Nullable String labelSelector,
+			@javax.annotation.Nullable String filter,
 			final ApiCallback<NetworkListResponse> _callback)
 			throws ApiException {
 
 		okhttp3.Call localVarCall =
-				listNetworksValidateBeforeCall(projectId, region, labelSelector, _callback);
+				listNetworksValidateBeforeCall(projectId, region, labelSelector, filter, _callback);
 		Type localVarReturnType = new TypeToken<NetworkListResponse>() {}.getType();
 		localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
 		return localVarCall;
@@ -7709,6 +8004,281 @@ class DefaultApi {
 	}
 
 	/**
+	 * Build call for listRoutesOfRoutingTableVPC
+	 *
+	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
+	 * @param vpcId The unique identifier (ID) of the target STACKIT VPC in the request path.
+	 *     (required)
+	 * @param region The STACKIT Region of the resources. (required)
+	 * @param routingTableId The identifier (ID) of a STACKIT Routing Table. (required)
+	 * @param filter Filter resources by fields. A subset of expr-lang is supported. See
+	 *     https://expr-lang.org/docs/language-definition for usage details. (optional)
+	 * @param effective Return only effective routes. (optional, default to false)
+	 * @param _callback Callback for upload/download progress
+	 * @return Call to execute
+	 * @throws ApiException If fail to serialize the request body object
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> List routes of a VPC routing table including system, dynamic, service and static routes. </td><td>  -  </td></tr>
+	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
+	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public okhttp3.Call listRoutesOfRoutingTableVPCCall(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull UUID vpcId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID routingTableId,
+			@javax.annotation.Nullable String filter,
+			@javax.annotation.Nullable Boolean effective,
+			final ApiCallback _callback)
+			throws ApiException {
+		String basePath = null;
+		// Operation Servers
+		String[] localBasePaths = new String[] {};
+
+		// Determine Base Path to Use
+		if (localCustomBaseUrl != null) {
+			basePath = localCustomBaseUrl;
+		} else if (localBasePaths.length > 0) {
+			basePath = localBasePaths[localHostIndex];
+		} else {
+			basePath = null;
+		}
+
+		Object localVarPostBody = null;
+
+		// create path and map variables
+		String localVarPath =
+				"/v2alpha1/projects/{projectId}/vpcs/{vpcId}/regions/{region}/routing-tables/{routingTableId}/routes"
+						.replace(
+								"{" + "projectId" + "}",
+								localVarApiClient.escapeString(projectId.toString()))
+						.replace(
+								"{" + "vpcId" + "}",
+								localVarApiClient.escapeString(vpcId.toString()))
+						.replace(
+								"{" + "region" + "}",
+								localVarApiClient.escapeString(region.toString()))
+						.replace(
+								"{" + "routingTableId" + "}",
+								localVarApiClient.escapeString(routingTableId.toString()));
+
+		List<Pair> localVarQueryParams = new ArrayList<Pair>();
+		List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+		Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+		Map<String, String> localVarCookieParams = new HashMap<String, String>();
+		Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+		if (filter != null) {
+			localVarQueryParams.addAll(localVarApiClient.parameterToPair("filter", filter));
+		}
+
+		if (effective != null) {
+			localVarQueryParams.addAll(localVarApiClient.parameterToPair("effective", effective));
+		}
+
+		final String[] localVarAccepts = {"application/json"};
+		final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+		if (localVarAccept != null) {
+			localVarHeaderParams.put("Accept", localVarAccept);
+		}
+
+		final String[] localVarContentTypes = {};
+		final String localVarContentType =
+				localVarApiClient.selectHeaderContentType(localVarContentTypes);
+		if (localVarContentType != null) {
+			localVarHeaderParams.put("Content-Type", localVarContentType);
+		}
+
+		String[] localVarAuthNames = new String[] {};
+		return localVarApiClient.buildCall(
+				basePath,
+				localVarPath,
+				"GET",
+				localVarQueryParams,
+				localVarCollectionQueryParams,
+				localVarPostBody,
+				localVarHeaderParams,
+				localVarCookieParams,
+				localVarFormParams,
+				localVarAuthNames,
+				_callback);
+	}
+
+	@SuppressWarnings("rawtypes")
+	private okhttp3.Call listRoutesOfRoutingTableVPCValidateBeforeCall(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull UUID vpcId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID routingTableId,
+			@javax.annotation.Nullable String filter,
+			@javax.annotation.Nullable Boolean effective,
+			final ApiCallback _callback)
+			throws ApiException {
+		// verify the required parameter 'projectId' is set
+		if (projectId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'projectId' when calling listRoutesOfRoutingTableVPC(Async)");
+		}
+
+		// verify the required parameter 'vpcId' is set
+		if (vpcId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'vpcId' when calling listRoutesOfRoutingTableVPC(Async)");
+		}
+
+		// verify the required parameter 'region' is set
+		if (region == null) {
+			throw new ApiException(
+					"Missing the required parameter 'region' when calling listRoutesOfRoutingTableVPC(Async)");
+		}
+
+		// verify the required parameter 'routingTableId' is set
+		if (routingTableId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'routingTableId' when calling listRoutesOfRoutingTableVPC(Async)");
+		}
+
+		return listRoutesOfRoutingTableVPCCall(
+				projectId, vpcId, region, routingTableId, filter, effective, _callback);
+	}
+
+	/**
+	 * List routes of a routing table of a VPC. Get a list of routes in a VPC routing table
+	 * including system, dynamic, service and static routes.
+	 *
+	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
+	 * @param vpcId The unique identifier (ID) of the target STACKIT VPC in the request path.
+	 *     (required)
+	 * @param region The STACKIT Region of the resources. (required)
+	 * @param routingTableId The identifier (ID) of a STACKIT Routing Table. (required)
+	 * @param filter Filter resources by fields. A subset of expr-lang is supported. See
+	 *     https://expr-lang.org/docs/language-definition for usage details. (optional)
+	 * @param effective Return only effective routes. (optional, default to false)
+	 * @return AllRouteListResponse
+	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+	 *     response body
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> List routes of a VPC routing table including system, dynamic, service and static routes. </td><td>  -  </td></tr>
+	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
+	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public AllRouteListResponse listRoutesOfRoutingTableVPC(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull UUID vpcId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID routingTableId,
+			@javax.annotation.Nullable String filter,
+			@javax.annotation.Nullable Boolean effective)
+			throws ApiException {
+		ApiResponse<AllRouteListResponse> localVarResp =
+				listRoutesOfRoutingTableVPCWithHttpInfo(
+						projectId, vpcId, region, routingTableId, filter, effective);
+		return localVarResp.getData();
+	}
+
+	/**
+	 * List routes of a routing table of a VPC. Get a list of routes in a VPC routing table
+	 * including system, dynamic, service and static routes.
+	 *
+	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
+	 * @param vpcId The unique identifier (ID) of the target STACKIT VPC in the request path.
+	 *     (required)
+	 * @param region The STACKIT Region of the resources. (required)
+	 * @param routingTableId The identifier (ID) of a STACKIT Routing Table. (required)
+	 * @param filter Filter resources by fields. A subset of expr-lang is supported. See
+	 *     https://expr-lang.org/docs/language-definition for usage details. (optional)
+	 * @param effective Return only effective routes. (optional, default to false)
+	 * @return ApiResponse&lt;AllRouteListResponse&gt;
+	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+	 *     response body
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> List routes of a VPC routing table including system, dynamic, service and static routes. </td><td>  -  </td></tr>
+	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
+	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public ApiResponse<AllRouteListResponse> listRoutesOfRoutingTableVPCWithHttpInfo(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull UUID vpcId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID routingTableId,
+			@javax.annotation.Nullable String filter,
+			@javax.annotation.Nullable Boolean effective)
+			throws ApiException {
+		okhttp3.Call localVarCall =
+				listRoutesOfRoutingTableVPCValidateBeforeCall(
+						projectId, vpcId, region, routingTableId, filter, effective, null);
+		Type localVarReturnType = new TypeToken<AllRouteListResponse>() {}.getType();
+		return localVarApiClient.execute(localVarCall, localVarReturnType);
+	}
+
+	/**
+	 * List routes of a routing table of a VPC. (asynchronously) Get a list of routes in a VPC
+	 * routing table including system, dynamic, service and static routes.
+	 *
+	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
+	 * @param vpcId The unique identifier (ID) of the target STACKIT VPC in the request path.
+	 *     (required)
+	 * @param region The STACKIT Region of the resources. (required)
+	 * @param routingTableId The identifier (ID) of a STACKIT Routing Table. (required)
+	 * @param filter Filter resources by fields. A subset of expr-lang is supported. See
+	 *     https://expr-lang.org/docs/language-definition for usage details. (optional)
+	 * @param effective Return only effective routes. (optional, default to false)
+	 * @param _callback The callback to be executed when the API call finishes
+	 * @return The request call
+	 * @throws ApiException If fail to process the API call, e.g. serializing the request body
+	 *     object
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> List routes of a VPC routing table including system, dynamic, service and static routes. </td><td>  -  </td></tr>
+	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
+	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public okhttp3.Call listRoutesOfRoutingTableVPCAsync(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull UUID vpcId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID routingTableId,
+			@javax.annotation.Nullable String filter,
+			@javax.annotation.Nullable Boolean effective,
+			final ApiCallback<AllRouteListResponse> _callback)
+			throws ApiException {
+
+		okhttp3.Call localVarCall =
+				listRoutesOfRoutingTableVPCValidateBeforeCall(
+						projectId, vpcId, region, routingTableId, filter, effective, _callback);
+		Type localVarReturnType = new TypeToken<AllRouteListResponse>() {}.getType();
+		localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+		return localVarCall;
+	}
+
+	/**
 	 * Build call for listRoutingTablesOfArea
 	 *
 	 * @param organizationId The identifier (ID) of a STACKIT Organization. (required)
@@ -7940,6 +8510,253 @@ class DefaultApi {
 				listRoutingTablesOfAreaValidateBeforeCall(
 						organizationId, areaId, region, labelSelector, _callback);
 		Type localVarReturnType = new TypeToken<RoutingTableListResponse>() {}.getType();
+		localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+		return localVarCall;
+	}
+
+	/**
+	 * Build call for listVPCNetworkRangeNetworks
+	 *
+	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
+	 * @param vpcId The unique identifier (ID) of the target STACKIT VPC in the request path.
+	 *     (required)
+	 * @param region The STACKIT Region of the resources. (required)
+	 * @param networkRangeId The identifier (ID) of a STACKIT Network Range. (required)
+	 * @param _callback Callback for upload/download progress
+	 * @return Call to execute
+	 * @throws ApiException If fail to serialize the request body object
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> List all networks of a network range. </td><td>  -  </td></tr>
+	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
+	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
+	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public okhttp3.Call listVPCNetworkRangeNetworksCall(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull UUID vpcId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID networkRangeId,
+			final ApiCallback _callback)
+			throws ApiException {
+		String basePath = null;
+		// Operation Servers
+		String[] localBasePaths = new String[] {};
+
+		// Determine Base Path to Use
+		if (localCustomBaseUrl != null) {
+			basePath = localCustomBaseUrl;
+		} else if (localBasePaths.length > 0) {
+			basePath = localBasePaths[localHostIndex];
+		} else {
+			basePath = null;
+		}
+
+		Object localVarPostBody = null;
+
+		// create path and map variables
+		String localVarPath =
+				"/v2alpha1/projects/{projectId}/vpcs/{vpcId}/regions/{region}/network-ranges/{networkRangeId}/networks"
+						.replace(
+								"{" + "projectId" + "}",
+								localVarApiClient.escapeString(projectId.toString()))
+						.replace(
+								"{" + "vpcId" + "}",
+								localVarApiClient.escapeString(vpcId.toString()))
+						.replace(
+								"{" + "region" + "}",
+								localVarApiClient.escapeString(region.toString()))
+						.replace(
+								"{" + "networkRangeId" + "}",
+								localVarApiClient.escapeString(networkRangeId.toString()));
+
+		List<Pair> localVarQueryParams = new ArrayList<Pair>();
+		List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+		Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+		Map<String, String> localVarCookieParams = new HashMap<String, String>();
+		Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+		final String[] localVarAccepts = {"application/json"};
+		final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+		if (localVarAccept != null) {
+			localVarHeaderParams.put("Accept", localVarAccept);
+		}
+
+		final String[] localVarContentTypes = {};
+		final String localVarContentType =
+				localVarApiClient.selectHeaderContentType(localVarContentTypes);
+		if (localVarContentType != null) {
+			localVarHeaderParams.put("Content-Type", localVarContentType);
+		}
+
+		String[] localVarAuthNames = new String[] {};
+		return localVarApiClient.buildCall(
+				basePath,
+				localVarPath,
+				"GET",
+				localVarQueryParams,
+				localVarCollectionQueryParams,
+				localVarPostBody,
+				localVarHeaderParams,
+				localVarCookieParams,
+				localVarFormParams,
+				localVarAuthNames,
+				_callback);
+	}
+
+	@SuppressWarnings("rawtypes")
+	private okhttp3.Call listVPCNetworkRangeNetworksValidateBeforeCall(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull UUID vpcId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID networkRangeId,
+			final ApiCallback _callback)
+			throws ApiException {
+		// verify the required parameter 'projectId' is set
+		if (projectId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'projectId' when calling listVPCNetworkRangeNetworks(Async)");
+		}
+
+		// verify the required parameter 'vpcId' is set
+		if (vpcId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'vpcId' when calling listVPCNetworkRangeNetworks(Async)");
+		}
+
+		// verify the required parameter 'region' is set
+		if (region == null) {
+			throw new ApiException(
+					"Missing the required parameter 'region' when calling listVPCNetworkRangeNetworks(Async)");
+		}
+
+		// verify the required parameter 'networkRangeId' is set
+		if (networkRangeId == null) {
+			throw new ApiException(
+					"Missing the required parameter 'networkRangeId' when calling listVPCNetworkRangeNetworks(Async)");
+		}
+
+		return listVPCNetworkRangeNetworksCall(projectId, vpcId, region, networkRangeId, _callback);
+	}
+
+	/**
+	 * List networks of a regional network range. Get a list of all networks with their CIDRs
+	 * allocated from a network range of a VPC in this region.
+	 *
+	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
+	 * @param vpcId The unique identifier (ID) of the target STACKIT VPC in the request path.
+	 *     (required)
+	 * @param region The STACKIT Region of the resources. (required)
+	 * @param networkRangeId The identifier (ID) of a STACKIT Network Range. (required)
+	 * @return VPCNetworkRangeNetworkList
+	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+	 *     response body
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> List all networks of a network range. </td><td>  -  </td></tr>
+	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
+	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
+	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public VPCNetworkRangeNetworkList listVPCNetworkRangeNetworks(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull UUID vpcId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID networkRangeId)
+			throws ApiException {
+		ApiResponse<VPCNetworkRangeNetworkList> localVarResp =
+				listVPCNetworkRangeNetworksWithHttpInfo(projectId, vpcId, region, networkRangeId);
+		return localVarResp.getData();
+	}
+
+	/**
+	 * List networks of a regional network range. Get a list of all networks with their CIDRs
+	 * allocated from a network range of a VPC in this region.
+	 *
+	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
+	 * @param vpcId The unique identifier (ID) of the target STACKIT VPC in the request path.
+	 *     (required)
+	 * @param region The STACKIT Region of the resources. (required)
+	 * @param networkRangeId The identifier (ID) of a STACKIT Network Range. (required)
+	 * @return ApiResponse&lt;VPCNetworkRangeNetworkList&gt;
+	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
+	 *     response body
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> List all networks of a network range. </td><td>  -  </td></tr>
+	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
+	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
+	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public ApiResponse<VPCNetworkRangeNetworkList> listVPCNetworkRangeNetworksWithHttpInfo(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull UUID vpcId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID networkRangeId)
+			throws ApiException {
+		okhttp3.Call localVarCall =
+				listVPCNetworkRangeNetworksValidateBeforeCall(
+						projectId, vpcId, region, networkRangeId, null);
+		Type localVarReturnType = new TypeToken<VPCNetworkRangeNetworkList>() {}.getType();
+		return localVarApiClient.execute(localVarCall, localVarReturnType);
+	}
+
+	/**
+	 * List networks of a regional network range. (asynchronously) Get a list of all networks with
+	 * their CIDRs allocated from a network range of a VPC in this region.
+	 *
+	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
+	 * @param vpcId The unique identifier (ID) of the target STACKIT VPC in the request path.
+	 *     (required)
+	 * @param region The STACKIT Region of the resources. (required)
+	 * @param networkRangeId The identifier (ID) of a STACKIT Network Range. (required)
+	 * @param _callback The callback to be executed when the API call finishes
+	 * @return The request call
+	 * @throws ApiException If fail to process the API call, e.g. serializing the request body
+	 *     object
+	 * @http.response.details
+	 *     <table border="1">
+	 * <caption>Response Details</caption>
+	 * <tr><td> Status Code </td><td> Description </td><td> Response Headers </td></tr>
+	 * <tr><td> 200 </td><td> List all networks of a network range. </td><td>  -  </td></tr>
+	 * <tr><td> 400 </td><td> A bad request. </td><td>  -  </td></tr>
+	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
+	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
+	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
+	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
+	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
+	 * </table>
+	 */
+	public okhttp3.Call listVPCNetworkRangeNetworksAsync(
+			@javax.annotation.Nonnull UUID projectId,
+			@javax.annotation.Nonnull UUID vpcId,
+			@javax.annotation.Nonnull String region,
+			@javax.annotation.Nonnull UUID networkRangeId,
+			final ApiCallback<VPCNetworkRangeNetworkList> _callback)
+			throws ApiException {
+
+		okhttp3.Call localVarCall =
+				listVPCNetworkRangeNetworksValidateBeforeCall(
+						projectId, vpcId, region, networkRangeId, _callback);
+		Type localVarReturnType = new TypeToken<VPCNetworkRangeNetworkList>() {}.getType();
 		localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
 		return localVarCall;
 	}
@@ -9596,6 +10413,7 @@ class DefaultApi {
 	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
 	 * @param region The STACKIT Region of the resources. (required)
 	 * @param volumeId The identifier (ID) of a STACKIT Volume. (required)
+	 * @param dryrun Test run without applying changes. (optional, default to false)
 	 * @param retypeVolumePayload Request a volume retype. (optional)
 	 * @param _callback Callback for upload/download progress
 	 * @return Call to execute
@@ -9609,7 +10427,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -9617,6 +10435,7 @@ class DefaultApi {
 			@javax.annotation.Nonnull UUID projectId,
 			@javax.annotation.Nonnull String region,
 			@javax.annotation.Nonnull UUID volumeId,
+			@javax.annotation.Nullable Boolean dryrun,
 			@javax.annotation.Nullable RetypeVolumePayload retypeVolumePayload,
 			final ApiCallback _callback)
 			throws ApiException {
@@ -9654,6 +10473,10 @@ class DefaultApi {
 		Map<String, String> localVarCookieParams = new HashMap<String, String>();
 		Map<String, Object> localVarFormParams = new HashMap<String, Object>();
 
+		if (dryrun != null) {
+			localVarQueryParams.addAll(localVarApiClient.parameterToPair("dryrun", dryrun));
+		}
+
 		final String[] localVarAccepts = {"application/json"};
 		final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
 		if (localVarAccept != null) {
@@ -9687,6 +10510,7 @@ class DefaultApi {
 			@javax.annotation.Nonnull UUID projectId,
 			@javax.annotation.Nonnull String region,
 			@javax.annotation.Nonnull UUID volumeId,
+			@javax.annotation.Nullable Boolean dryrun,
 			@javax.annotation.Nullable RetypeVolumePayload retypeVolumePayload,
 			final ApiCallback _callback)
 			throws ApiException {
@@ -9708,7 +10532,8 @@ class DefaultApi {
 					"Missing the required parameter 'volumeId' when calling retypeVolume(Async)");
 		}
 
-		return retypeVolumeCall(projectId, region, volumeId, retypeVolumePayload, _callback);
+		return retypeVolumeCall(
+				projectId, region, volumeId, dryrun, retypeVolumePayload, _callback);
 	}
 
 	/**
@@ -9720,6 +10545,7 @@ class DefaultApi {
 	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
 	 * @param region The STACKIT Region of the resources. (required)
 	 * @param volumeId The identifier (ID) of a STACKIT Volume. (required)
+	 * @param dryrun Test run without applying changes. (optional, default to false)
 	 * @param retypeVolumePayload Request a volume retype. (optional)
 	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
 	 *     response body
@@ -9732,7 +10558,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -9740,9 +10566,10 @@ class DefaultApi {
 			@javax.annotation.Nonnull UUID projectId,
 			@javax.annotation.Nonnull String region,
 			@javax.annotation.Nonnull UUID volumeId,
+			@javax.annotation.Nullable Boolean dryrun,
 			@javax.annotation.Nullable RetypeVolumePayload retypeVolumePayload)
 			throws ApiException {
-		retypeVolumeWithHttpInfo(projectId, region, volumeId, retypeVolumePayload);
+		retypeVolumeWithHttpInfo(projectId, region, volumeId, dryrun, retypeVolumePayload);
 	}
 
 	/**
@@ -9754,6 +10581,7 @@ class DefaultApi {
 	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
 	 * @param region The STACKIT Region of the resources. (required)
 	 * @param volumeId The identifier (ID) of a STACKIT Volume. (required)
+	 * @param dryrun Test run without applying changes. (optional, default to false)
 	 * @param retypeVolumePayload Request a volume retype. (optional)
 	 * @return ApiResponse&lt;Void&gt;
 	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
@@ -9767,7 +10595,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -9775,11 +10603,12 @@ class DefaultApi {
 			@javax.annotation.Nonnull UUID projectId,
 			@javax.annotation.Nonnull String region,
 			@javax.annotation.Nonnull UUID volumeId,
+			@javax.annotation.Nullable Boolean dryrun,
 			@javax.annotation.Nullable RetypeVolumePayload retypeVolumePayload)
 			throws ApiException {
 		okhttp3.Call localVarCall =
 				retypeVolumeValidateBeforeCall(
-						projectId, region, volumeId, retypeVolumePayload, null);
+						projectId, region, volumeId, dryrun, retypeVolumePayload, null);
 		return localVarApiClient.execute(localVarCall);
 	}
 
@@ -9792,6 +10621,7 @@ class DefaultApi {
 	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
 	 * @param region The STACKIT Region of the resources. (required)
 	 * @param volumeId The identifier (ID) of a STACKIT Volume. (required)
+	 * @param dryrun Test run without applying changes. (optional, default to false)
 	 * @param retypeVolumePayload Request a volume retype. (optional)
 	 * @param _callback The callback to be executed when the API call finishes
 	 * @return The request call
@@ -9806,7 +10636,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -9814,13 +10644,14 @@ class DefaultApi {
 			@javax.annotation.Nonnull UUID projectId,
 			@javax.annotation.Nonnull String region,
 			@javax.annotation.Nonnull UUID volumeId,
+			@javax.annotation.Nullable Boolean dryrun,
 			@javax.annotation.Nullable RetypeVolumePayload retypeVolumePayload,
 			final ApiCallback<Void> _callback)
 			throws ApiException {
 
 		okhttp3.Call localVarCall =
 				retypeVolumeValidateBeforeCall(
-						projectId, region, volumeId, retypeVolumePayload, _callback);
+						projectId, region, volumeId, dryrun, retypeVolumePayload, _callback);
 		localVarApiClient.executeAsync(localVarCall, _callback);
 		return localVarCall;
 	}
@@ -10429,7 +11260,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -10571,7 +11402,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -10610,7 +11441,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -10657,7 +11488,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -10704,7 +11535,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -10837,7 +11668,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -10877,7 +11708,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -10920,7 +11751,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 424 </td><td> The region of the vpc is not enabled. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
