@@ -15,6 +15,7 @@ package cloud.stackit.sdk.iaas.v2alpha1api.model;
 import cloud.stackit.sdk.iaas.v2alpha1api.JSON;
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
+import com.google.gson.JsonNull;
 import com.google.gson.JsonObject;
 import com.google.gson.TypeAdapter;
 import com.google.gson.TypeAdapterFactory;
@@ -30,9 +31,10 @@ import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 import java.util.UUID;
+import org.openapitools.jackson.nullable.JsonNullable;
 
 /** Object that represents the request body for a network update. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.19.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class PartialUpdateNetworkPayload {
 	public static final String SERIALIZED_NAME_DESCRIPTION = "description";
 
@@ -82,7 +84,8 @@ public class PartialUpdateNetworkPayload {
 	}
 
 	/**
-	 * Description Object. Allows string up to 255 Characters.
+	 * Description Object. Allows string up to 255 Characters. If &#39;null&#39; or an empty string
+	 * is sent, the description will be removed.
 	 *
 	 * @return description
 	 */
@@ -301,6 +304,15 @@ public class PartialUpdateNetworkPayload {
 						partialUpdateNetworkPayload.additionalProperties);
 	}
 
+	private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
+		return a == b
+				|| (a != null
+						&& b != null
+						&& a.isPresent()
+						&& b.isPresent()
+						&& Objects.deepEquals(a.get(), b.get()));
+	}
+
 	@Override
 	public int hashCode() {
 		return Objects.hash(
@@ -313,6 +325,13 @@ public class PartialUpdateNetworkPayload {
 				routed,
 				routingTableId,
 				additionalProperties);
+	}
+
+	private static <T> int hashCodeNullable(JsonNullable<T> a) {
+		if (a == null) {
+			return 1;
+		}
+		return a.isPresent() ? Arrays.deepHashCode(new Object[] {a.get()}) : 31;
 	}
 
 	@Override
@@ -339,10 +358,7 @@ public class PartialUpdateNetworkPayload {
 	 * line).
 	 */
 	private String toIndentedString(Object o) {
-		if (o == null) {
-			return "null";
-		}
-		return o.toString().replace("\n", "\n    ");
+		return o == null ? "null" : o.toString().replace("\n", "\n    ");
 	}
 
 	public static HashSet<String> openapiFields;
@@ -453,7 +469,9 @@ public class PartialUpdateNetworkPayload {
 												entry.getKey(), (Character) entry.getValue());
 									else {
 										JsonElement jsonElement = gson.toJsonTree(entry.getValue());
-										if (jsonElement.isJsonArray()) {
+										if (jsonElement.isJsonNull()) {
+											obj.add(entry.getKey(), JsonNull.INSTANCE);
+										} else if (jsonElement.isJsonArray()) {
 											obj.add(entry.getKey(), jsonElement.getAsJsonArray());
 										} else {
 											obj.add(entry.getKey(), jsonElement.getAsJsonObject());
