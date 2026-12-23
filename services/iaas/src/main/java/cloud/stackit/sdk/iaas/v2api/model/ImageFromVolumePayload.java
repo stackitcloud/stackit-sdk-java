@@ -35,7 +35,7 @@ import java.util.Objects;
  * Object that represents the upload request of an image to a volume. Used for creating an image
  * from a volume.
  */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class ImageFromVolumePayload {
 	public static final String SERIALIZED_NAME_DISK_FORMAT = "diskFormat";
 
