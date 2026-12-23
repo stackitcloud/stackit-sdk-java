@@ -32,8 +32,10 @@ import java.text.DateFormat;
 import java.text.ParseException;
 import java.text.ParsePosition;
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 import java.time.OffsetDateTime;
 import java.time.format.DateTimeFormatter;
+import java.time.format.DateTimeParseException;
 import java.util.Date;
 import java.util.HashMap;
 import java.util.Map;
@@ -53,6 +55,8 @@ public class JSON {
 	private static OffsetDateTimeTypeAdapter offsetDateTimeTypeAdapter =
 			new OffsetDateTimeTypeAdapter();
 	private static LocalDateTypeAdapter localDateTypeAdapter = new LocalDateTypeAdapter();
+	private static LocalDateTimeTypeAdapter localDateTimeTypeAdapter =
+			new LocalDateTimeTypeAdapter();
 	private static ByteArrayAdapter byteArrayAdapter = new ByteArrayAdapter();
 
 	@SuppressWarnings("unchecked")
@@ -81,6 +85,10 @@ public class JSON {
 												"cidrv6",
 												cloud.stackit.sdk.iaas.v2alpha1api.model
 														.DestinationCIDRv6.class);
+										classByDiscriminatorValue.put(
+												"prefixlist",
+												cloud.stackit.sdk.iaas.v2alpha1api.model
+														.DestinationPrefixList.class);
 										classByDiscriminatorValue.put(
 												"AddVPCStaticRoutePayload_destination",
 												cloud.stackit.sdk.iaas.v2alpha1api.model
@@ -168,6 +176,33 @@ public class JSON {
 								})
 						.registerTypeSelector(
 								cloud.stackit.sdk.iaas.v2alpha1api.model
+										.CreateImageImportRequestPayload.class,
+								new TypeSelector<
+										cloud.stackit.sdk.iaas.v2alpha1api.model
+												.CreateImageImportRequestPayload>() {
+									@Override
+									public Class<
+													? extends
+															cloud.stackit.sdk.iaas.v2alpha1api.model
+																	.CreateImageImportRequestPayload>
+											getClassForElement(JsonElement readElement) {
+										Map<String, Class> classByDiscriminatorValue =
+												new HashMap<String, Class>();
+										classByDiscriminatorValue.put(
+												"MULTIPART",
+												cloud.stackit.sdk.iaas.v2alpha1api.model
+														.ImageMultipartUpload.class);
+										classByDiscriminatorValue.put(
+												"CreateImageImportRequestPayload",
+												cloud.stackit.sdk.iaas.v2alpha1api.model
+														.CreateImageImportRequestPayload.class);
+										return getClassByDiscriminator(
+												classByDiscriminatorValue,
+												getDiscriminatorValue(readElement, "mode"));
+									}
+								})
+						.registerTypeSelector(
+								cloud.stackit.sdk.iaas.v2alpha1api.model
 										.CreateVPCNetworkRangePayload.class,
 								new TypeSelector<
 										cloud.stackit.sdk.iaas.v2alpha1api.model
@@ -214,6 +249,10 @@ public class JSON {
 												"cidrv6",
 												cloud.stackit.sdk.iaas.v2alpha1api.model
 														.DestinationCIDRv6.class);
+										classByDiscriminatorValue.put(
+												"prefixlist",
+												cloud.stackit.sdk.iaas.v2alpha1api.model
+														.DestinationPrefixList.class);
 										classByDiscriminatorValue.put(
 												"Route_destination",
 												cloud.stackit.sdk.iaas.v2alpha1api.model
@@ -288,6 +327,33 @@ public class JSON {
 									}
 								})
 						.registerTypeSelector(
+								cloud.stackit.sdk.iaas.v2alpha1api.model.V2ImageImportResponse
+										.class,
+								new TypeSelector<
+										cloud.stackit.sdk.iaas.v2alpha1api.model
+												.V2ImageImportResponse>() {
+									@Override
+									public Class<
+													? extends
+															cloud.stackit.sdk.iaas.v2alpha1api.model
+																	.V2ImageImportResponse>
+											getClassForElement(JsonElement readElement) {
+										Map<String, Class> classByDiscriminatorValue =
+												new HashMap<String, Class>();
+										classByDiscriminatorValue.put(
+												"MULTIPART",
+												cloud.stackit.sdk.iaas.v2alpha1api.model
+														.V2ImageImportMultipartResponse.class);
+										classByDiscriminatorValue.put(
+												"v2ImageImportResponse",
+												cloud.stackit.sdk.iaas.v2alpha1api.model
+														.V2ImageImportResponse.class);
+										return getClassByDiscriminator(
+												classByDiscriminatorValue,
+												getDiscriminatorValue(readElement, "mode"));
+									}
+								})
+						.registerTypeSelector(
 								cloud.stackit.sdk.iaas.v2alpha1api.model.VPCNetworkRange.class,
 								new TypeSelector<
 										cloud.stackit.sdk.iaas.v2alpha1api.model
@@ -355,6 +421,7 @@ public class JSON {
 		gsonBuilder.registerTypeAdapter(java.sql.Date.class, sqlDateTypeAdapter);
 		gsonBuilder.registerTypeAdapter(OffsetDateTime.class, offsetDateTimeTypeAdapter);
 		gsonBuilder.registerTypeAdapter(LocalDate.class, localDateTypeAdapter);
+		gsonBuilder.registerTypeAdapter(LocalDateTime.class, localDateTimeTypeAdapter);
 		gsonBuilder.registerTypeAdapter(byte[].class, byteArrayAdapter);
 		gsonBuilder.registerTypeAdapterFactory(
 				new cloud.stackit.sdk.iaas.v2alpha1api.model.AddRoutesToRoutingTablePayload
@@ -400,6 +467,12 @@ public class JSON {
 		gsonBuilder.registerTypeAdapterFactory(
 				new cloud.stackit.sdk.iaas.v2alpha1api.model.BaseRoute.CustomTypeAdapterFactory());
 		gsonBuilder.registerTypeAdapterFactory(
+				new cloud.stackit.sdk.iaas.v2alpha1api.model.CreateImageCompletePayload
+						.CustomTypeAdapterFactory());
+		gsonBuilder.registerTypeAdapterFactory(
+				new cloud.stackit.sdk.iaas.v2alpha1api.model.CreateImageImportRequestPayload
+						.CustomTypeAdapterFactory());
+		gsonBuilder.registerTypeAdapterFactory(
 				new cloud.stackit.sdk.iaas.v2alpha1api.model.CreateNetworkIPv4
 						.CustomTypeAdapterFactory());
 		gsonBuilder.registerTypeAdapterFactory(
@@ -436,7 +509,13 @@ public class JSON {
 				new cloud.stackit.sdk.iaas.v2alpha1api.model.DestinationCIDRv6
 						.CustomTypeAdapterFactory());
 		gsonBuilder.registerTypeAdapterFactory(
+				new cloud.stackit.sdk.iaas.v2alpha1api.model.DestinationPrefixList
+						.CustomTypeAdapterFactory());
+		gsonBuilder.registerTypeAdapterFactory(
 				new cloud.stackit.sdk.iaas.v2alpha1api.model.Error.CustomTypeAdapterFactory());
+		gsonBuilder.registerTypeAdapterFactory(
+				new cloud.stackit.sdk.iaas.v2alpha1api.model.ImageMultipartUpload
+						.CustomTypeAdapterFactory());
 		gsonBuilder.registerTypeAdapterFactory(
 				new cloud.stackit.sdk.iaas.v2alpha1api.model.Network.CustomTypeAdapterFactory());
 		gsonBuilder.registerTypeAdapterFactory(
@@ -471,6 +550,9 @@ public class JSON {
 						.CustomTypeAdapterFactory());
 		gsonBuilder.registerTypeAdapterFactory(
 				new cloud.stackit.sdk.iaas.v2alpha1api.model.PrefixEntries
+						.CustomTypeAdapterFactory());
+		gsonBuilder.registerTypeAdapterFactory(
+				new cloud.stackit.sdk.iaas.v2alpha1api.model.PrefixEntriesEntriesInner
 						.CustomTypeAdapterFactory());
 		gsonBuilder.registerTypeAdapterFactory(
 				new cloud.stackit.sdk.iaas.v2alpha1api.model.PrefixList.CustomTypeAdapterFactory());
@@ -531,7 +613,18 @@ public class JSON {
 				new cloud.stackit.sdk.iaas.v2alpha1api.model.UpdateVPCStaticRoutePayload
 						.CustomTypeAdapterFactory());
 		gsonBuilder.registerTypeAdapterFactory(
+				new cloud.stackit.sdk.iaas.v2alpha1api.model.UploadPart.CustomTypeAdapterFactory());
+		gsonBuilder.registerTypeAdapterFactory(
+				new cloud.stackit.sdk.iaas.v2alpha1api.model.UploadPartResponse
+						.CustomTypeAdapterFactory());
+		gsonBuilder.registerTypeAdapterFactory(
 				new cloud.stackit.sdk.iaas.v2alpha1api.model.V1UpdateVPCNetworkRangeIPv4
+						.CustomTypeAdapterFactory());
+		gsonBuilder.registerTypeAdapterFactory(
+				new cloud.stackit.sdk.iaas.v2alpha1api.model.V2ImageImportMultipartResponse
+						.CustomTypeAdapterFactory());
+		gsonBuilder.registerTypeAdapterFactory(
+				new cloud.stackit.sdk.iaas.v2alpha1api.model.V2ImageImportResponse
 						.CustomTypeAdapterFactory());
 		gsonBuilder.registerTypeAdapterFactory(
 				new cloud.stackit.sdk.iaas.v2alpha1api.model.VPC.CustomTypeAdapterFactory());
@@ -551,6 +644,12 @@ public class JSON {
 						.CustomTypeAdapterFactory());
 		gsonBuilder.registerTypeAdapterFactory(
 				new cloud.stackit.sdk.iaas.v2alpha1api.model.VPCNetworkRangeList
+						.CustomTypeAdapterFactory());
+		gsonBuilder.registerTypeAdapterFactory(
+				new cloud.stackit.sdk.iaas.v2alpha1api.model.VPCNetworkRangeNetwork
+						.CustomTypeAdapterFactory());
+		gsonBuilder.registerTypeAdapterFactory(
+				new cloud.stackit.sdk.iaas.v2alpha1api.model.VPCNetworkRangeNetworkList
 						.CustomTypeAdapterFactory());
 		gsonBuilder.registerTypeAdapterFactory(
 				new cloud.stackit.sdk.iaas.v2alpha1api.model.VPCRoutingTable
@@ -755,12 +854,63 @@ public class JSON {
 		}
 	}
 
+	/** Gson TypeAdapter for JSR310 LocalDateTime type */
+	public static class LocalDateTimeTypeAdapter extends TypeAdapter<LocalDateTime> {
+
+		private DateTimeFormatter formatter;
+
+		public LocalDateTimeTypeAdapter() {
+			this(DateTimeFormatter.ISO_LOCAL_DATE_TIME);
+		}
+
+		public LocalDateTimeTypeAdapter(DateTimeFormatter formatter) {
+			this.formatter = formatter;
+		}
+
+		public void setFormat(DateTimeFormatter dateFormat) {
+			this.formatter = dateFormat;
+		}
+
+		@Override
+		public void write(JsonWriter out, LocalDateTime date) throws IOException {
+			if (date == null) {
+				out.nullValue();
+			} else {
+				out.value(formatter.format(date));
+			}
+		}
+
+		@Override
+		public LocalDateTime read(JsonReader in) throws IOException {
+			switch (in.peek()) {
+				case NULL:
+					in.nextNull();
+					return null;
+				default:
+					String date = in.nextString();
+					try {
+						return LocalDateTime.parse(date, formatter);
+					} catch (DateTimeParseException e) {
+						if (date.length() > 10 && date.charAt(10) == ' ') {
+							date = date.substring(0, 10) + 'T' + date.substring(11);
+							return LocalDateTime.parse(date, formatter);
+						}
+						throw e;
+					}
+			}
+		}
+	}
+
 	public static void setOffsetDateTimeFormat(DateTimeFormatter dateFormat) {
 		offsetDateTimeTypeAdapter.setFormat(dateFormat);
 	}
 
 	public static void setLocalDateFormat(DateTimeFormatter dateFormat) {
 		localDateTypeAdapter.setFormat(dateFormat);
+	}
+
+	public static void setLocalDateTimeFormat(DateTimeFormatter dateFormat) {
+		localDateTimeTypeAdapter.setFormat(dateFormat);
 	}
 
 	/**

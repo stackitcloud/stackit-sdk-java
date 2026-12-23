@@ -34,7 +34,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** Security group rule list response. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class SecurityGroupRuleListResponse {
 	public static final String SERIALIZED_NAME_ITEMS = "items";
 

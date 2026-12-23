@@ -33,7 +33,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** Object that represents the public key of an SSH keypair and its name. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class CreateKeyPairPayload {
 	public static final String SERIALIZED_NAME_CREATED_AT = "createdAt";
 
