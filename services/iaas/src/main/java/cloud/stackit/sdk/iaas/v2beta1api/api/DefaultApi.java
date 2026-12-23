@@ -450,7 +450,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -579,7 +579,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -611,7 +611,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -647,7 +647,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -684,7 +684,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -813,7 +813,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -845,7 +845,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -881,7 +881,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -921,7 +921,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1067,7 +1067,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1109,7 +1109,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1155,7 +1155,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1201,7 +1201,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1331,7 +1331,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1368,7 +1368,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1407,7 +1407,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1446,7 +1446,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1576,7 +1576,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1608,7 +1608,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1645,7 +1645,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1683,7 +1683,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1814,7 +1814,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1849,7 +1849,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1887,7 +1887,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -1927,7 +1927,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -2061,7 +2061,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -2098,7 +2098,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -2138,7 +2138,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -2839,7 +2839,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -2957,7 +2957,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -2991,7 +2991,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -3028,7 +3028,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -3063,7 +3063,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -3157,7 +3157,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -3188,7 +3188,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -3221,7 +3221,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -3255,7 +3255,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -3373,7 +3373,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -3408,7 +3408,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -3445,7 +3445,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -3680,7 +3680,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -3810,7 +3810,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -3847,7 +3847,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -3886,7 +3886,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -3925,7 +3925,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -4053,7 +4053,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -4088,7 +4088,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -4126,7 +4126,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -4165,7 +4165,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 429 </td><td> Too Many Requests. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -4293,7 +4293,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 429 </td><td> Too Many Requests. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -4328,7 +4328,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 429 </td><td> Too Many Requests. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -4365,7 +4365,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 429 </td><td> Too Many Requests. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -5290,7 +5290,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 413 </td><td> The request entity is too large. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -5408,7 +5408,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 413 </td><td> The request entity is too large. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -5443,7 +5443,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 413 </td><td> The request entity is too large. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -5480,7 +5480,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 413 </td><td> The request entity is too large. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -5517,7 +5517,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -5635,7 +5635,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -5666,7 +5666,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -5700,7 +5700,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -6996,7 +6996,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -7113,7 +7113,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -7143,7 +7143,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -7177,7 +7177,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -7211,7 +7211,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -7317,7 +7317,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -7345,7 +7345,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -7376,7 +7376,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -7411,7 +7411,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -7542,7 +7542,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -7575,7 +7575,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -7612,7 +7612,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -8805,7 +8805,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -8922,7 +8922,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -8952,7 +8952,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -8985,7 +8985,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -9466,7 +9466,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -9591,7 +9591,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -9624,7 +9624,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -9660,7 +9660,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -15632,7 +15632,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -15741,7 +15741,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -15773,7 +15773,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -15806,7 +15806,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -17895,6 +17895,8 @@ class DefaultApi {
 	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
 	 * @param region The STACKIT Region of the resources. (required)
 	 * @param labelSelector Filter resources by labels. (optional)
+	 * @param filter Filter resources by fields. A subset of expr-lang is supported. See
+	 *     https://expr-lang.org/docs/language-definition for usage details. (optional)
 	 * @param _callback Callback for upload/download progress
 	 * @return Call to execute
 	 * @throws ApiException If fail to serialize the request body object
@@ -17914,6 +17916,7 @@ class DefaultApi {
 			@javax.annotation.Nonnull UUID projectId,
 			@javax.annotation.Nonnull String region,
 			@javax.annotation.Nullable String labelSelector,
+			@javax.annotation.Nullable String filter,
 			final ApiCallback _callback)
 			throws ApiException {
 		String basePath = null;
@@ -17952,6 +17955,10 @@ class DefaultApi {
 					localVarApiClient.parameterToPair("label_selector", labelSelector));
 		}
 
+		if (filter != null) {
+			localVarQueryParams.addAll(localVarApiClient.parameterToPair("filter", filter));
+		}
+
 		final String[] localVarAccepts = {"application/json"};
 		final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
 		if (localVarAccept != null) {
@@ -17985,6 +17992,7 @@ class DefaultApi {
 			@javax.annotation.Nonnull UUID projectId,
 			@javax.annotation.Nonnull String region,
 			@javax.annotation.Nullable String labelSelector,
+			@javax.annotation.Nullable String filter,
 			final ApiCallback _callback)
 			throws ApiException {
 		// verify the required parameter 'projectId' is set
@@ -17999,7 +18007,7 @@ class DefaultApi {
 					"Missing the required parameter 'region' when calling listNetworks(Async)");
 		}
 
-		return listNetworksCall(projectId, region, labelSelector, _callback);
+		return listNetworksCall(projectId, region, labelSelector, filter, _callback);
 	}
 
 	/**
@@ -18008,6 +18016,8 @@ class DefaultApi {
 	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
 	 * @param region The STACKIT Region of the resources. (required)
 	 * @param labelSelector Filter resources by labels. (optional)
+	 * @param filter Filter resources by fields. A subset of expr-lang is supported. See
+	 *     https://expr-lang.org/docs/language-definition for usage details. (optional)
 	 * @return NetworkListResponse
 	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
 	 *     response body
@@ -18026,10 +18036,11 @@ class DefaultApi {
 	public NetworkListResponse listNetworks(
 			@javax.annotation.Nonnull UUID projectId,
 			@javax.annotation.Nonnull String region,
-			@javax.annotation.Nullable String labelSelector)
+			@javax.annotation.Nullable String labelSelector,
+			@javax.annotation.Nullable String filter)
 			throws ApiException {
 		ApiResponse<NetworkListResponse> localVarResp =
-				listNetworksWithHttpInfo(projectId, region, labelSelector);
+				listNetworksWithHttpInfo(projectId, region, labelSelector, filter);
 		return localVarResp.getData();
 	}
 
@@ -18039,6 +18050,8 @@ class DefaultApi {
 	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
 	 * @param region The STACKIT Region of the resources. (required)
 	 * @param labelSelector Filter resources by labels. (optional)
+	 * @param filter Filter resources by fields. A subset of expr-lang is supported. See
+	 *     https://expr-lang.org/docs/language-definition for usage details. (optional)
 	 * @return ApiResponse&lt;NetworkListResponse&gt;
 	 * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the
 	 *     response body
@@ -18057,10 +18070,11 @@ class DefaultApi {
 	public ApiResponse<NetworkListResponse> listNetworksWithHttpInfo(
 			@javax.annotation.Nonnull UUID projectId,
 			@javax.annotation.Nonnull String region,
-			@javax.annotation.Nullable String labelSelector)
+			@javax.annotation.Nullable String labelSelector,
+			@javax.annotation.Nullable String filter)
 			throws ApiException {
 		okhttp3.Call localVarCall =
-				listNetworksValidateBeforeCall(projectId, region, labelSelector, null);
+				listNetworksValidateBeforeCall(projectId, region, labelSelector, filter, null);
 		Type localVarReturnType = new TypeToken<NetworkListResponse>() {}.getType();
 		return localVarApiClient.execute(localVarCall, localVarReturnType);
 	}
@@ -18072,6 +18086,8 @@ class DefaultApi {
 	 * @param projectId The identifier (ID) of a STACKIT Project. (required)
 	 * @param region The STACKIT Region of the resources. (required)
 	 * @param labelSelector Filter resources by labels. (optional)
+	 * @param filter Filter resources by fields. A subset of expr-lang is supported. See
+	 *     https://expr-lang.org/docs/language-definition for usage details. (optional)
 	 * @param _callback The callback to be executed when the API call finishes
 	 * @return The request call
 	 * @throws ApiException If fail to process the API call, e.g. serializing the request body
@@ -18092,11 +18108,12 @@ class DefaultApi {
 			@javax.annotation.Nonnull UUID projectId,
 			@javax.annotation.Nonnull String region,
 			@javax.annotation.Nullable String labelSelector,
+			@javax.annotation.Nullable String filter,
 			final ApiCallback<NetworkListResponse> _callback)
 			throws ApiException {
 
 		okhttp3.Call localVarCall =
-				listNetworksValidateBeforeCall(projectId, region, labelSelector, _callback);
+				listNetworksValidateBeforeCall(projectId, region, labelSelector, filter, _callback);
 		Type localVarReturnType = new TypeToken<NetworkListResponse>() {}.getType();
 		localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
 		return localVarCall;
@@ -21593,7 +21610,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -21719,7 +21736,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -21753,7 +21770,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -21790,7 +21807,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -22292,7 +22309,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The server or public IP was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -22421,7 +22438,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The server or public IP was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -22453,7 +22470,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The server or public IP was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -22490,7 +22507,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The server or public IP was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -22528,7 +22545,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -22658,7 +22675,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -22690,7 +22707,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -22727,7 +22744,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -22765,7 +22782,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -22896,7 +22913,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -22931,7 +22948,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -22969,7 +22986,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -23008,7 +23025,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -23137,7 +23154,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -23169,7 +23186,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -23206,7 +23223,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -23244,7 +23261,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -23372,7 +23389,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -23406,7 +23423,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -23444,7 +23461,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -23482,7 +23499,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -23608,7 +23625,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -23640,7 +23657,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -23676,7 +23693,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -23714,7 +23731,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -23835,7 +23852,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -23868,7 +23885,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -23905,7 +23922,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -24394,7 +24411,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -24511,7 +24528,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -24541,7 +24558,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -24575,7 +24592,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -24610,7 +24627,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -24729,7 +24746,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -24761,7 +24778,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -24795,7 +24812,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -24830,7 +24847,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -24948,7 +24965,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -24979,7 +24996,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -25013,7 +25030,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -25971,7 +25988,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -26111,7 +26128,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -26148,7 +26165,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -26188,7 +26205,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -27511,7 +27528,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -27642,7 +27659,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -27679,7 +27696,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -27723,7 +27740,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -27766,7 +27783,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 413 </td><td> The request entity is too large. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -27883,7 +27900,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 413 </td><td> The request entity is too large. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -27916,7 +27933,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 413 </td><td> The request entity is too large. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -27952,7 +27969,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 413 </td><td> The request entity is too large. </td><td>  -  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
@@ -27990,7 +28007,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -28108,7 +28125,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -28139,7 +28156,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -28174,7 +28191,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -29504,7 +29521,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -29635,7 +29652,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -29672,7 +29689,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */
@@ -29715,7 +29732,7 @@ class DefaultApi {
 	 * <tr><td> 401 </td><td> A request which was not authorized. </td><td>  -  </td></tr>
 	 * <tr><td> 403 </td><td> A request which was forbidden. </td><td>  -  </td></tr>
 	 * <tr><td> 404 </td><td> The object was not found. </td><td>  -  </td></tr>
-	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  -  </td></tr>
+	 * <tr><td> 409 </td><td> A conflict has occurred. </td><td>  * Retry-After - Delay in seconds to wait before retrying. <br>  </td></tr>
 	 * <tr><td> 500 </td><td> Internal Server Error, returns a 500 if something is broken on IaaS API Side. </td><td>  -  </td></tr>
 	 * </table>
 	 */

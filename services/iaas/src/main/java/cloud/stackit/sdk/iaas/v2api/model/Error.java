@@ -24,6 +24,7 @@ import com.google.gson.reflect.TypeToken;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
+import java.time.OffsetDateTime;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -32,7 +33,7 @@ import java.util.Map;
 import java.util.Objects;
 
 /** Error with HTTP error code and an error message. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class Error {
 	public static final String SERIALIZED_NAME_CODE = "code";
 
@@ -45,6 +46,11 @@ public class Error {
 	@SerializedName(SERIALIZED_NAME_MSG)
 	@javax.annotation.Nonnull
 	private String msg;
+
+	public static final String SERIALIZED_NAME_RETRY_AFTER = "retryAfter";
+
+	@SerializedName(SERIALIZED_NAME_RETRY_AFTER)
+	@javax.annotation.Nullable private OffsetDateTime retryAfter;
 
 	public Error() {}
 
@@ -84,6 +90,24 @@ public class Error {
 
 	public void setMsg(@javax.annotation.Nonnull String msg) {
 		this.msg = msg;
+	}
+
+	public Error retryAfter(@javax.annotation.Nullable OffsetDateTime retryAfter) {
+		this.retryAfter = retryAfter;
+		return this;
+	}
+
+	/**
+	 * Date-time when the request can be retried.
+	 *
+	 * @return retryAfter
+	 */
+	@javax.annotation.Nullable public OffsetDateTime getRetryAfter() {
+		return retryAfter;
+	}
+
+	public void setRetryAfter(@javax.annotation.Nullable OffsetDateTime retryAfter) {
+		this.retryAfter = retryAfter;
 	}
 
 	/**
@@ -141,12 +165,13 @@ public class Error {
 		Error error = (Error) o;
 		return Objects.equals(this.code, error.code)
 				&& Objects.equals(this.msg, error.msg)
+				&& Objects.equals(this.retryAfter, error.retryAfter)
 				&& Objects.equals(this.additionalProperties, error.additionalProperties);
 	}
 
 	@Override
 	public int hashCode() {
-		return Objects.hash(code, msg, additionalProperties);
+		return Objects.hash(code, msg, retryAfter, additionalProperties);
 	}
 
 	@Override
@@ -155,6 +180,7 @@ public class Error {
 		sb.append("class Error {\n");
 		sb.append("    code: ").append(toIndentedString(code)).append("\n");
 		sb.append("    msg: ").append(toIndentedString(msg)).append("\n");
+		sb.append("    retryAfter: ").append(toIndentedString(retryAfter)).append("\n");
 		sb.append("    additionalProperties: ")
 				.append(toIndentedString(additionalProperties))
 				.append("\n");
@@ -175,7 +201,7 @@ public class Error {
 
 	static {
 		// a set of all properties/fields (JSON key names)
-		openapiFields = new HashSet<String>(Arrays.asList("code", "msg"));
+		openapiFields = new HashSet<String>(Arrays.asList("code", "msg", "retryAfter"));
 
 		// a set of required properties/fields (JSON key names)
 		openapiRequiredFields = new HashSet<String>(Arrays.asList("code", "msg"));
