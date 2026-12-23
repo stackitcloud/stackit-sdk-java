@@ -34,7 +34,7 @@ import java.util.Objects;
 import java.util.UUID;
 
 /** Object that represents a snapshot. */
-@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "JavaGenerator", comments = "Generator version: 7.28.0")
 public class V2beta1CreateSnapshotPayload {
 	public static final String SERIALIZED_NAME_AVAILABILITY_ZONE = "availabilityZone";
 
